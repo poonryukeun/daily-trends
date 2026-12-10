@@ -1,0 +1,36 @@
+{
+  "timeZone": "Asia/Singapore",
+  "updateHour": 8,
+  "maxTopics": 32,
+  "historyDays": 90,
+  "sources": {
+    "baidu": {
+      "name": "百度热搜",
+      "enabled": true,
+      "limit": 12,
+      "weight": 1.0,
+      "description": "综合搜索热度与新闻摘要"
+    },
+    "weibo": {
+      "name": "微博热搜",
+      "enabled": true,
+      "limit": 12,
+      "weight": 0.96,
+      "description": "公开讨论与实时话题"
+    },
+    "toutiao": {
+      "name": "头条热榜",
+      "enabled": true,
+      "limit": 10,
+      "weight": 0.9,
+      "description": "新闻事件与大众关注"
+    },
+    "bilibili": {
+      "name": "B 站热门",
+      "enabled": true,
+      "limit": 6,
+      "weight": 0.72,
+      "description": "视频内容与年轻用户兴趣"
+    }
+  }
+}
