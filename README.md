@@ -4,12 +4,28 @@
 
 ## 页面包含什么
 
-- 百度热搜、微博热搜、头条热榜、B 站公开排行榜
+- 百度热搜、微博热搜、头条热榜、B 站公开排行榜、小红书推荐流
 - 跨来源精确去重与综合排序
 - 今日新上榜、持续在榜、再次上榜和排名变化
 - 最近 7 日在榜记录与每日历史归档
 - AI 辅助解释；模型不可用时自动回退到公开摘要
 - 来源级别的超时、重试与失败状态，单个来源异常不会中断整期更新
+
+### 小红书采集
+
+小红书没有无需登录的稳定公开热榜 API，因此使用两种方式：
+
+1. 本机安装了 OpenCLI，并且现有 Chrome 会话能访问小红书时，采集器通过只读推荐流实时刷新。
+2. GitHub Actions 没有你的浏览器会话时，使用 `data/xiaohongshu-cache.json` 中最近一次核验的数据，并在网页来源状态中明确显示“缓存数据”和缓存日期。
+
+实时刷新小红书缓存：
+
+```bash
+opencli xiaohongshu feed --window background -f json --limit 20
+python3 collector.py --no-llm --verbose
+```
+
+采集器不会替用户登录，也不会读取浏览器 Cookie。需要更新缓存时，请在已有小红书登录态的 Chrome 会话中手动运行上述命令；其他四个来源仍由 GitHub Actions 每天自动刷新。
 
 ## 部署到 GitHub Pages
 
@@ -72,6 +88,7 @@ site/index.html             静态页面
 site/data.json              最新一期
 site/history/YYYY-MM-DD.json 每日归档
 site/history/index.json     归档目录
+data/xiaohongshu-cache.json 小红书最近一次公开数据缓存
 ```
 
 调整来源数量、权重或停用来源时编辑 `config.json`。公开榜单接口和页面结构可能变化；每次更新前会跑测试，生成的 JSON 也会经过结构校验。所有来源都失败时保留上一版页面，不使用空白数据覆盖。

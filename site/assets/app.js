@@ -206,11 +206,19 @@
       const name = createElement("span", "health-name", source.name);
       const statusText = {
         ok: "正常",
+        cached: "缓存数据",
         empty: "暂无条目",
         error: "抓取失败",
         disabled: "已停用",
       }[source.status] || source.status;
-      const detail = createElement("small", "", `${statusText} · ${source.description || ""}`);
+      const cachedAt = source.status === "cached" && source.cacheFetchedAt
+        ? ` · 缓存于 ${source.cacheFetchedAt.slice(0, 10)}`
+        : "";
+      const detail = createElement(
+        "small",
+        "",
+        `${statusText}${cachedAt} · ${source.description || ""}`,
+      );
       name.append(detail);
 
       const count = createElement(

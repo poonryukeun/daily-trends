@@ -33,6 +33,9 @@ jobs:
       - name: Validate committed snapshot
         run: python scripts/validate_snapshot.py site/data.json
 
+      - name: Validate Xiaohongshu cache
+        run: python -m json.tool data/xiaohongshu-cache.json
+
       - name: Check static asset references
         shell: bash
         run: |

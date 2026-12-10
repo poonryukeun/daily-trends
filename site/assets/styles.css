@@ -416,6 +416,10 @@ main {
   border: 0;
 }
 
+.select-field > span {
+  white-space: nowrap;
+}
+
 .reset-button,
 .error-state button {
   min-height: 48px;
@@ -525,6 +529,10 @@ main {
 
 .health-dot.ok {
   background: var(--signal);
+}
+
+.health-dot.cached {
+  background: var(--warning);
 }
 
 .health-dot.error {

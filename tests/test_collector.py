@@ -1,6 +1,7 @@
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -88,6 +89,70 @@ class AdapterTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             collector.parse_bilibili({"code": -1, "message": "bad"}, {"name": "B 站热门"})
 
+    def test_xiaohongshu_opencli_payload(self):
+        payload = [
+            {
+                "id": "note-1",
+                "title": "周末城市散步路线",
+                "author": "测试作者",
+                "likes": "1.2万",
+                "type": "normal",
+                "url": "https://www.xiaohongshu.com/explore/note-1?xsec_token=test",
+            }
+        ]
+        items = collector.parse_xiaohongshu(payload, {"name": "小红书推荐"})
+        self.assertEqual(items[0]["id"], "xiaohongshu")
+        self.assertEqual(items[0]["rank"], 1)
+        self.assertIn("测试作者", items[0]["excerpt"])
+        self.assertEqual(items[0]["hotness"], "1.2万 赞")
+
+    def test_xiaohongshu_explanation_is_not_called_a_ranking(self):
+        item = collector.source_item(
+            "xiaohongshu",
+            "小红书推荐",
+            "周末城市散步",
+            "https://www.xiaohongshu.com/explore/test",
+            1,
+            "小红书图文笔记；作者：测试作者；公开点赞：100",
+            "100 赞",
+        )
+        explanation, why = collector.fallback_explanation(
+            {"term": item["title"], "sources": [item]}
+        )
+        self.assertIn("推荐流", explanation)
+        self.assertIn("不等同于全站热榜", why)
+
+    def test_xiaohongshu_cache_is_used_when_live_read_fails(self):
+        cached_item = collector.source_item(
+            "xiaohongshu",
+            "小红书推荐",
+            "缓存笔记",
+            "https://www.xiaohongshu.com/explore/cache",
+            1,
+            "公开摘要",
+        )
+        with tempfile.TemporaryDirectory() as temp_dir:
+            cache_path = Path(temp_dir) / "xiaohongshu-cache.json"
+            collector.atomic_write_json(
+                cache_path,
+                {"fetchedAt": "2026-12-10T08:00:00+08:00", "items": [cached_item]},
+            )
+            with (
+                patch.object(collector, "XHS_CACHE_PATH", cache_path),
+                patch.object(
+                    collector,
+                    "fetch_xiaohongshu",
+                    side_effect=RuntimeError("session unavailable"),
+                ),
+            ):
+                items, metadata = collector.collect_xiaohongshu(
+                    {"limit": 6},
+                    "2026-12-11T08:00:00+08:00",
+                )
+        self.assertEqual(items[0]["title"], "缓存笔记")
+        self.assertEqual(metadata["status"], "cached")
+        self.assertIn("session unavailable", metadata["error"])
+
 
 class DataLogicTests(unittest.TestCase):
     def setUp(self):
@@ -149,6 +214,39 @@ class DataLogicTests(unittest.TestCase):
         after = datetime(2026, 12, 10, 8, 30, tzinfo=zone)
         self.assertEqual(collector.next_update(before, 8).day, 10)
         self.assertEqual(collector.next_update(after, 8).day, 11)
+
+    def test_source_quota_reserves_low_scoring_source(self):
+        config = {
+            "maxTopics": 3,
+            "sources": {
+                "baidu": {"enabled": True, "minTopics": 1},
+                "xiaohongshu": {"enabled": True, "minTopics": 1},
+            },
+        }
+        topics = [
+            {
+                "id": "a",
+                "score": 100,
+                "sources": [{"id": "baidu"}],
+            },
+            {
+                "id": "b",
+                "score": 99,
+                "sources": [{"id": "baidu"}],
+            },
+            {
+                "id": "c",
+                "score": 98,
+                "sources": [{"id": "baidu"}],
+            },
+            {
+                "id": "d",
+                "score": 60,
+                "sources": [{"id": "xiaohongshu"}],
+            },
+        ]
+        selected = collector.apply_source_quotas(topics, config)
+        self.assertEqual([topic["id"] for topic in selected], ["a", "b", "d"])
 
     def test_extract_json_from_fence(self):
         value = '```json\n[{"id":"abc","explanation":"解释"}]\n```'

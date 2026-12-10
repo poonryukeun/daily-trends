@@ -8,6 +8,7 @@
       "name": "百度热搜",
       "enabled": true,
       "limit": 12,
+      "minTopics": 6,
       "weight": 1.0,
       "description": "综合搜索热度与新闻摘要"
     },
@@ -15,6 +16,7 @@
       "name": "微博热搜",
       "enabled": true,
       "limit": 12,
+      "minTopics": 4,
       "weight": 0.96,
       "description": "公开讨论与实时话题"
     },
@@ -22,6 +24,7 @@
       "name": "头条热榜",
       "enabled": true,
       "limit": 10,
+      "minTopics": 4,
       "weight": 0.9,
       "description": "新闻事件与大众关注"
     },
@@ -29,8 +32,17 @@
       "name": "B 站热门",
       "enabled": true,
       "limit": 6,
+      "minTopics": 2,
       "weight": 0.72,
       "description": "视频内容与年轻用户兴趣"
+    },
+    "xiaohongshu": {
+      "name": "小红书推荐",
+      "enabled": true,
+      "limit": 6,
+      "minTopics": 2,
+      "weight": 0.7,
+      "description": "公开笔记与生活方式趋势"
     }
   }
 }

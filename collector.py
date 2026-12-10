@@ -10,6 +10,8 @@ import json
 import logging
 import os
 import re
+import shutil
+import subprocess
 import tempfile
 import time
 import unicodedata
@@ -26,6 +28,7 @@ BASE_DIR = Path(__file__).resolve().parent
 PUBLIC_DIR = BASE_DIR / "site"
 HISTORY_DIR = PUBLIC_DIR / "history"
 CONFIG_PATH = BASE_DIR / "config.json"
+XHS_CACHE_PATH = BASE_DIR / "data" / "xiaohongshu-cache.json"
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
     "AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -243,6 +246,133 @@ def parse_bilibili(payload: dict[str, Any], source: dict[str, Any]) -> list[dict
     return items
 
 
+def parse_xiaohongshu(payload: Any, source: dict[str, Any]) -> list[dict[str, Any]]:
+    if isinstance(payload, dict):
+        payload = (
+            payload.get("items")
+            or payload.get("data")
+            or payload.get("feeds")
+            or []
+        )
+    if not isinstance(payload, list):
+        raise RuntimeError("小红书返回格式无法识别")
+
+    items = []
+    for index, entry in enumerate(payload, start=1):
+        if not isinstance(entry, dict):
+            continue
+        term = clean_text(entry.get("title") or entry.get("display_title"))
+        url = clean_text(entry.get("url") or entry.get("link"))
+        if not term or not url.startswith(("http://", "https://")):
+            continue
+        author = clean_text(entry.get("author") or entry.get("nickname"))
+        likes = clean_text(entry.get("likes") or entry.get("liked_count"))
+        note_type = "视频笔记" if entry.get("type") == "video" else "图文笔记"
+        context_parts = [f"小红书{note_type}"]
+        if author:
+            context_parts.append(f"作者：{author}")
+        if likes:
+            context_parts.append(f"公开点赞：{likes}")
+        items.append(
+            source_item(
+                "xiaohongshu",
+                source["name"],
+                term,
+                url,
+                index,
+                "；".join(context_parts),
+                f"{likes} 赞" if likes else "",
+            )
+        )
+    return items
+
+
+def fetch_xiaohongshu(source: dict[str, Any]) -> list[dict[str, Any]]:
+    executable = shutil.which("opencli")
+    if not executable:
+        raise RuntimeError("OpenCLI 未安装；需要现有 Chrome 小红书会话")
+    command = [
+        executable,
+        "xiaohongshu",
+        "feed",
+        "--window",
+        "background",
+        "-f",
+        "json",
+        "--limit",
+        str(int(source.get("limit", 6))),
+    ]
+    try:
+        completed = subprocess.run(
+            command,
+            capture_output=True,
+            text=True,
+            timeout=75,
+            check=False,
+        )
+    except subprocess.TimeoutExpired as exc:
+        raise RuntimeError("OpenCLI 小红书读取超时") from exc
+    if completed.returncode != 0:
+        detail = clean_text(completed.stderr or completed.stdout, 220)
+        raise RuntimeError(f"OpenCLI 读取失败：{detail or completed.returncode}")
+    try:
+        payload = json.loads(completed.stdout)
+    except json.JSONDecodeError as exc:
+        raise RuntimeError("OpenCLI 没有返回有效 JSON") from exc
+    return parse_xiaohongshu(payload, source)
+
+
+def load_xhs_cache(path: Path | None = None) -> dict[str, Any]:
+    path = path or XHS_CACHE_PATH
+    if not path.exists():
+        return {}
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        LOGGER.warning("Skipping unreadable Xiaohongshu cache: %s", exc)
+        return {}
+    return payload if isinstance(payload, dict) else {}
+
+
+def collect_xiaohongshu(
+    source: dict[str, Any], checked_at: str
+) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    limit = int(source.get("limit", 6))
+    try:
+        items = fetch_xiaohongshu(source)[:limit]
+        if not items:
+            raise RuntimeError("OpenCLI 返回空推荐流")
+        atomic_write_json(
+            XHS_CACHE_PATH,
+            {
+                "fetchedAt": checked_at,
+                "items": items,
+            },
+        )
+        return items, {
+            "status": "ok",
+            "error": "",
+            "cacheFetchedAt": checked_at,
+        }
+    except Exception as exc:
+        live_error = clean_text(exc, 180)
+        cache = load_xhs_cache()
+        cached_items = cache.get("items", [])
+        if isinstance(cached_items, list) and cached_items:
+            LOGGER.warning("Using Xiaohongshu cache: %s", live_error)
+            return cached_items[:limit], {
+                "status": "cached",
+                "error": f"实时读取不可用，使用最近缓存：{live_error}",
+                "cacheFetchedAt": clean_text(cache.get("fetchedAt"), 40),
+            }
+        LOGGER.warning("Xiaohongshu unavailable: %s", live_error)
+        return [], {
+            "status": "error",
+            "error": live_error,
+            "cacheFetchedAt": "",
+        }
+
+
 SOURCE_DEFINITIONS: dict[str, tuple[str, dict[str, str], Callable[[dict[str, Any], dict[str, Any]], list[dict[str, Any]]]]] = {
     "baidu": (
         "https://top.baidu.com/api/board?platform=pc&tab=realtime",
@@ -291,6 +421,23 @@ def collect_sources(config: dict[str, Any]) -> tuple[list[dict[str, Any]], list[
                     "itemCount": 0,
                     "checkedAt": checked_at,
                     "error": "",
+                }
+            )
+            continue
+
+        if source_id == "xiaohongshu":
+            items, metadata = collect_xiaohongshu(source, checked_at)
+            all_items.extend(items)
+            statuses.append(
+                {
+                    "id": source_id,
+                    "name": source["name"],
+                    "description": source.get("description", ""),
+                    "status": metadata["status"],
+                    "itemCount": len(items),
+                    "checkedAt": checked_at,
+                    "error": metadata["error"],
+                    "cacheFetchedAt": metadata["cacheFetchedAt"],
                 }
             )
             continue
@@ -410,6 +557,18 @@ def fallback_explanation(cluster: dict[str, Any]) -> tuple[str, str]:
             -int(item.get("rank", 99)),
         ),
     )
+
+    if best["id"] == "xiaohongshu":
+        explanation = (
+            f"这是小红书推荐流中的公开笔记，标题关注“{cluster['term']}”。"
+            "公开信息只包含标题、作者和互动数据，具体语境需查看原文。"
+        )
+        why = (
+            f"该笔记是小红书推荐流中的第 {best['rank']} 个样本"
+            + (f"，公开点赞为 {best['hotness']}。" if best.get("hotness") else "。")
+            + "推荐流会因账号而异，不等同于全站热榜。"
+        )
+        return explanation, why
 
     if len(best_excerpt) >= 45:
         explanation = clean_text(best_excerpt, 220)
@@ -621,7 +780,7 @@ def build_topics(
         )
 
     topics.sort(key=lambda topic: (-topic["score"], topic["term"]))
-    topics = topics[: int(config.get("maxTopics", 32))]
+    topics = apply_source_quotas(topics, config)
     for rank, topic in enumerate(topics, start=1):
         topic["rank"] = rank
         if topic["rankDelta"] is None:
@@ -639,6 +798,59 @@ def build_topics(
             int(previous) - int(topic["rank"]) if isinstance(previous, int) else None
         )
     return topics
+
+
+def apply_source_quotas(
+    topics: list[dict[str, Any]], config: dict[str, Any]
+) -> list[dict[str, Any]]:
+    """Keep every configured source visible without overwhelming the edition."""
+    limit = int(config.get("maxTopics", 32))
+    selected = topics[:limit]
+    order = {topic["id"]: index for index, topic in enumerate(topics)}
+    requirements = {
+        source_id: int(source.get("minTopics", 0))
+        for source_id, source in config["sources"].items()
+        if source.get("enabled", False) and int(source.get("minTopics", 0)) > 0
+    }
+
+    def count_source(selection: list[dict[str, Any]], source_id: str) -> int:
+        return sum(
+            any(source["id"] == source_id for source in topic["sources"])
+            for topic in selection
+        )
+
+    for source_id, required in requirements.items():
+        while count_source(selected, source_id) < required:
+            candidate = next(
+                (
+                    topic
+                    for topic in topics
+                    if topic not in selected
+                    and any(source["id"] == source_id for source in topic["sources"])
+                ),
+                None,
+            )
+            if candidate is None or len(selected) < limit:
+                if candidate is not None:
+                    selected.append(candidate)
+                break
+
+            removable = None
+            for topic in reversed(selected):
+                affected = {
+                    source["id"]
+                    for source in topic["sources"]
+                    if source["id"] in requirements
+                }
+                if all(count_source(selected, affected_id) > requirements[affected_id] for affected_id in affected):
+                    removable = topic
+                    break
+            if removable is None:
+                break
+            selected.remove(removable)
+            selected.append(candidate)
+            selected.sort(key=lambda topic: order[topic["id"]])
+    return selected
 
 
 def history_for_previous_rank(
@@ -782,6 +994,15 @@ DEMO_SOURCE_ITEMS = [
         "UP 主演示老照片修复流程，评论区讨论工具选择。",
         "91.2 万 播放",
     ),
+    source_item(
+        "xiaohongshu",
+        "小红书推荐",
+        "周末城市散步路线",
+        "https://www.xiaohongshu.com/",
+        1,
+        "小红书图文笔记；作者：城市散步；公开点赞：1.8 万",
+        "1.8 万 赞",
+    ),
 ]
 
 
@@ -814,10 +1035,10 @@ def demo_snapshot(config: dict[str, Any]) -> dict[str, Any]:
         "isDemo": True,
         "summary": {
             "topicCount": len(topics),
-            "sourceCount": 4,
+            "sourceCount": sum(status["itemCount"] > 0 for status in statuses),
             "newCount": len(topics),
             "ongoingCount": 0,
-            "newSourceCount": 4,
+            "newSourceCount": sum(status["status"] == "ok" for status in statuses),
         },
         "explanation": {
             "mode": "source",
