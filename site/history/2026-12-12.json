@@ -1,0 +1,1069 @@
+{
+  "version": 1,
+  "edition": "2026-12-12",
+  "generatedAt": "2026-12-12T21:34:13+08:00",
+  "nextUpdateAt": "2026-12-13T08:00:00+08:00",
+  "timeZone": "Asia/Singapore",
+  "isDemo": false,
+  "summary": {
+    "topicCount": 32,
+    "sourceCount": 5,
+    "newCount": 28,
+    "ongoingCount": 4,
+    "newSourceCount": 4
+  },
+  "explanation": {
+    "mode": "source",
+    "aiUpdated": 0,
+    "note": "部分或全部解释已自动回退到公开摘要；AI 整理错误：Expecting value: line 1 column 1 (char 0)"
+  },
+  "sources": [
+    {
+      "id": "baidu",
+      "name": "百度热搜",
+      "description": "综合搜索热度与新闻摘要",
+      "status": "ok",
+      "itemCount": 12,
+      "checkedAt": "2026-12-12T21:34:13+08:00",
+      "error": ""
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "description": "公开讨论与实时话题",
+      "status": "ok",
+      "itemCount": 12,
+      "checkedAt": "2026-12-12T21:34:14+08:00",
+      "error": ""
+    },
+    {
+      "id": "toutiao",
+      "name": "头条热榜",
+      "description": "新闻事件与大众关注",
+      "status": "ok",
+      "itemCount": 10,
+      "checkedAt": "2026-12-12T21:34:16+08:00",
+      "error": ""
+    },
+    {
+      "id": "bilibili",
+      "name": "B 站热门",
+      "description": "视频内容与年轻用户兴趣",
+      "status": "ok",
+      "itemCount": 6,
+      "checkedAt": "2026-12-12T21:34:16+08:00",
+      "error": ""
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书推荐",
+      "description": "公开笔记与生活方式趋势",
+      "status": "cached",
+      "itemCount": 6,
+      "checkedAt": "2026-12-12T21:34:17+08:00",
+      "error": "实时读取不可用，使用最近缓存：OpenCLI 未安装；需要现有 Chrome 小红书会话",
+      "cacheFetchedAt": "2026-12-10T17:04:09+08:00"
+    }
+  ],
+  "topics": [
+    {
+      "id": "47d71bd17166",
+      "term": "塞尔维亚爆炸：14名中国公民留院治疗",
+      "normalized": "塞尔维亚爆炸14名中国公民留院治疗",
+      "score": 100.0,
+      "heatLabel": "780.9 万",
+      "category": "社会民生",
+      "explanation": "据中国驻塞尔维亚大使馆12日消息，受当天凌晨发生在塞尔维亚首都贝尔格莱德郊区的军工厂爆炸事故波及，目前有14名中国公民留院治疗。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 1 名，处于当前榜单最前列。 公开热度为 780.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "塞尔维亚爆炸：14名中国公民留院治疗",
+          "url": "https://www.baidu.com/s?wd=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%EF%BC%9A14%E5%90%8D%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E7%95%99%E9%99%A2%E6%B2%BB%E7%96%97",
+          "rank": 1,
+          "excerpt": "据中国驻塞尔维亚大使馆12日消息，受当天凌晨发生在塞尔维亚首都贝尔格莱德郊区的军工厂爆炸事故波及，目前有14名中国公民留院治疗。",
+          "hotness": "780.9 万"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "id": "eb0e8edea8b8",
+      "term": "国补还在 但变了",
+      "normalized": "国补还在但变了",
+      "score": 98.2,
+      "heatLabel": "771.2 万",
+      "category": "财经商业",
+      "explanation": "近日中央经济工作会议提出优化消费品以旧换新政策，2027年国补将延续但转向定向引导。政策调整在供给端精简品类，资金向一级能效产品集中，以倒逼产业提质、整治内卷。同时资金规模调减，转向财政金融协同，并强调提高居民收入以托底消费信心。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 2 名，处于当前榜单最前列。 公开热度为 771.2 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "国补还在 但变了",
+          "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E8%A1%A5%E8%BF%98%E5%9C%A8+%E4%BD%86%E5%8F%98%E4%BA%86",
+          "rank": 2,
+          "excerpt": "近日中央经济工作会议提出优化消费品以旧换新政策，2027年国补将延续但转向定向引导。政策调整在供给端精简品类，资金向一级能效产品集中，以倒逼产业提质、整治内卷。同时资金规模调减，转向财政金融协同，并强调提高居民收入以托底消费信心。",
+          "hotness": "771.2 万"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "id": "9d6d5561f41a",
+      "term": "追雪航线火了",
+      "normalized": "追雪航线火了",
+      "score": 96.4,
+      "heatLabel": "761.6 万",
+      "category": "财经商业",
+      "explanation": "12月，民航市场进入传统出行淡季，冰雪游却让滑雪航线热度不减。旅客提前锁定雪季行程，航司忙着加密运力、打包产品。淡季不淡的背后，一张张飞往雪区的机票，正成为观察冬日消费活力的窗口。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 3 名，处于当前榜单最前列。 公开热度为 761.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "追雪航线火了",
+          "url": "https://www.baidu.com/s?wd=%E8%BF%BD%E9%9B%AA%E8%88%AA%E7%BA%BF%E7%81%AB%E4%BA%86",
+          "rank": 3,
+          "excerpt": "12月，民航市场进入传统出行淡季，冰雪游却让滑雪航线热度不减。旅客提前锁定雪季行程，航司忙着加密运力、打包产品。淡季不淡的背后，一张张飞往雪区的机票，正成为观察冬日消费活力的窗口。",
+          "hotness": "761.6 万"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "id": "cf2dc5493eaf",
+      "term": "六级答案",
+      "normalized": "六级答案",
+      "score": 96.0,
+      "heatLabel": "111.1 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 1 名，处于当前榜单最前列。 公开热度为 111.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "六级答案",
+          "url": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7%E7%AD%94%E6%A1%88",
+          "rank": 1,
+          "excerpt": "热搜标记：",
+          "hotness": "111.1 万"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "id": "8486fc52ecb3",
+      "term": "打虎！卢小青被查",
+      "normalized": "打虎卢小青被查",
+      "score": 94.6,
+      "heatLabel": "752.3 万",
+      "category": "社会民生",
+      "explanation": "12月12日，中央纪委国家监委通报，江西省委原常委、宣传部原部长卢小青涉嫌严重违纪违法，目前正接受纪律审查和监察调查。此前，她曾任江西省副省长等职，于今年11月卸任。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 4 名。 公开热度为 752.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "打虎！卢小青被查",
+          "url": "https://www.baidu.com/s?wd=%E6%89%93%E8%99%8E%EF%BC%81%E5%8D%A2%E5%B0%8F%E9%9D%92%E8%A2%AB%E6%9F%A5",
+          "rank": 4,
+          "excerpt": "12月12日，中央纪委国家监委通报，江西省委原常委、宣传部原部长卢小青涉嫌严重违纪违法，目前正接受纪律审查和监察调查。此前，她曾任江西省副省长等职，于今年11月卸任。",
+          "hotness": "752.3 万"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "id": "e69f59363012",
+      "term": "坐飞机带充电宝要求再升级",
+      "normalized": "坐飞机带充电宝要求再升级",
+      "score": 94.3,
+      "heatLabel": "82.0 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 2 名，处于当前榜单最前列。 公开热度为 82.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "坐飞机带充电宝要求再升级",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7%23",
+          "rank": 2,
+          "excerpt": "热搜标记：新",
+          "hotness": "82.0 万"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "id": "d4969026e3ac",
+      "term": "塞尔维亚军工厂几乎被夷为平地",
+      "normalized": "塞尔维亚军工厂几乎被夷为平地",
+      "score": 92.8,
+      "heatLabel": "742.7 万",
+      "category": "其他",
+      "explanation": "12月12日凌晨塞尔维亚首都西南郊区一家军工企业发生爆炸，爆炸瞬间被拍下。画面显示，强光乍现浓烟腾起，现场传出一声巨响，拍摄者惊呼躲避。爆炸导致军工厂几乎被夷为平地，周边大量民房严重受损，部分房屋坍塌。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 5 名。 公开热度为 742.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "塞尔维亚军工厂几乎被夷为平地",
+          "url": "https://www.baidu.com/s?wd=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E5%87%A0%E4%B9%8E%E8%A2%AB%E5%A4%B7%E4%B8%BA%E5%B9%B3%E5%9C%B0",
+          "rank": 5,
+          "excerpt": "12月12日凌晨塞尔维亚首都西南郊区一家军工企业发生爆炸，爆炸瞬间被拍下。画面显示，强光乍现浓烟腾起，现场传出一声巨响，拍摄者惊呼躲避。爆炸导致军工厂几乎被夷为平地，周边大量民房严重受损，部分房屋坍塌。",
+          "hotness": "742.7 万"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "id": "fb322875870a",
+      "term": "中央经济工作会议民生看点",
+      "normalized": "中央经济工作会议民生看点",
+      "score": 92.5,
+      "heatLabel": "61.3 万",
+      "category": "财经商业",
+      "explanation": "该话题进入微博热搜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 3 名，处于当前榜单最前列。 公开热度为 61.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "中央经济工作会议民生看点",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E6%B0%91%E7%94%9F%E7%9C%8B%E7%82%B9%23",
+          "rank": 3,
+          "excerpt": "热搜标记：新",
+          "hotness": "61.3 万"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "id": "b849707eac28",
+      "term": "鱼生 肝吸虫",
+      "normalized": "鱼生肝吸虫",
+      "score": 91.0,
+      "heatLabel": "733.0 万",
+      "category": "其他",
+      "explanation": "近日，《中国疾病预防控制中心周报》发布报告显示，在河南郑州，5人聚餐食用生淡水鱼后全部确诊肝吸虫病，其中4人出现肝功能损伤，所幸经驱虫治疗后均已痊愈。肝吸虫可在人体内存活10年以上，对肝脏和胆道系统造成持续损伤，预防关键在于避免生食或半生食淡水鱼虾。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 6 名。 公开热度为 733.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "鱼生 肝吸虫",
+          "url": "https://www.baidu.com/s?wd=%E9%B1%BC%E7%94%9F+%E8%82%9D%E5%90%B8%E8%99%AB",
+          "rank": 6,
+          "excerpt": "近日，《中国疾病预防控制中心周报》发布报告显示，在河南郑州，5人聚餐食用生淡水鱼后全部确诊肝吸虫病，其中4人出现肝功能损伤，所幸经驱虫治疗后均已痊愈。肝吸虫可在人体内存活10年以上，对肝脏和胆道系统造成持续损伤，预防关键在于避免生食或半生食淡水鱼虾。",
+          "hotness": "733.0 万"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "id": "808710e3df2e",
+      "term": "王嘉尔演唱会取消",
+      "normalized": "王嘉尔演唱会取消",
+      "score": 90.8,
+      "heatLabel": "60.4 万",
+      "category": "文娱体育",
+      "explanation": "该话题进入微博热搜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 4 名。 公开热度为 60.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "王嘉尔演唱会取消",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%98%89%E5%B0%94%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8F%96%E6%B6%88",
+          "rank": 4,
+          "excerpt": "热搜标记：热",
+          "hotness": "60.4 万"
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "id": "9addb96fa353",
+      "term": "塞尔维亚爆炸致14名中国公民留院治疗",
+      "normalized": "塞尔维亚爆炸致14名中国公民留院治疗",
+      "score": 90.0,
+      "heatLabel": "1419.9 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 1 名，处于当前榜单最前列。 公开热度为 1419.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "塞尔维亚爆炸致14名中国公民留院治疗",
+          "url": "https://www.toutiao.com/trending/7718384026360221220/",
+          "rank": 1,
+          "excerpt": "热榜标签：recentProgress",
+          "hotness": "1419.9 万"
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "id": "bb4bff865a1a",
+      "term": "央视曝光康养水骗局",
+      "normalized": "央视曝光康养水骗局",
+      "score": 89.2,
+      "heatLabel": "723.4 万",
+      "category": "财经商业",
+      "explanation": "近日，央视曝光象山县一水站“康养水”骗局，当地市场监管部门已依法查处。此前，该水站以约4元一袋向老人兜售“富氢水”，宣称可治病解酒。执法人员排查发现，其水源实为市政自来水，仅经净水设备过滤。专家提醒，水不能代替药物。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 7 名。 公开热度为 723.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "央视曝光康养水骗局",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%BA%B7%E5%85%BB%E6%B0%B4%E9%AA%97%E5%B1%80",
+          "rank": 7,
+          "excerpt": "近日，央视曝光象山县一水站“康养水”骗局，当地市场监管部门已依法查处。此前，该水站以约4元一袋向老人兜售“富氢水”，宣称可治病解酒。执法人员排查发现，其水源实为市政自来水，仅经净水设备过滤。专家提醒，水不能代替药物。",
+          "hotness": "723.4 万"
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "id": "1e82d0235cca",
+      "term": "塞尔维亚爆炸已超1000人受伤",
+      "normalized": "塞尔维亚爆炸已超1000人受伤",
+      "score": 89.1,
+      "heatLabel": "53.7 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 5 名。 公开热度为 53.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "塞尔维亚爆炸已超1000人受伤",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%E5%B7%B2%E8%B6%851000%E4%BA%BA%E5%8F%97%E4%BC%A4%23",
+          "rank": 5,
+          "excerpt": "热搜标记：",
+          "hotness": "53.7 万"
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "id": "4d9cc403d1c8",
+      "term": "女副部卢小青被查",
+      "normalized": "女副部卢小青被查",
+      "score": 88.4,
+      "heatLabel": "1284.8 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 2 名，处于当前榜单最前列。 公开热度为 1284.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "女副部卢小青被查",
+          "url": "https://www.toutiao.com/trending/7716844462827343402/",
+          "rank": 2,
+          "excerpt": "热榜标签：hot",
+          "hotness": "1284.8 万"
+        }
+      ],
+      "rank": 14
+    },
+    {
+      "id": "7763190b29bf",
+      "term": "一涨再涨 “牛肉自由”没了吗",
+      "normalized": "一涨再涨牛肉自由没了吗",
+      "score": 87.4,
+      "heatLabel": "713.9 万",
+      "category": "财经商业",
+      "explanation": "12月1日，新牛肉质量分级标准开始实施。此前11月底全国牛肉批发均价涨至74.5元/公斤，部分火锅店因成本上调套餐价格。事件起因是两年前低价进口牛肉冲击市场，致超六成养殖户亏损并集中淘汰母牛，影响当前供应。同时，2026年起中国对超配额进口牛肉加征55%关税，进口成本上涨进一步推高肉价。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 8 名。 公开热度为 713.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "一涨再涨 “牛肉自由”没了吗",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%80%E6%B6%A8%E5%86%8D%E6%B6%A8+%E2%80%9C%E7%89%9B%E8%82%89%E8%87%AA%E7%94%B1%E2%80%9D%E6%B2%A1%E4%BA%86%E5%90%97",
+          "rank": 8,
+          "excerpt": "12月1日，新牛肉质量分级标准开始实施。此前11月底全国牛肉批发均价涨至74.5元/公斤，部分火锅店因成本上调套餐价格。事件起因是两年前低价进口牛肉冲击市场，致超六成养殖户亏损并集中淘汰母牛，影响当前供应。同时，2026年起中国对超配额进口牛肉加征55%关税，进口成本上涨进一步推高肉价。",
+          "hotness": "713.9 万"
+        }
+      ],
+      "rank": 15
+    },
+    {
+      "id": "defc63ec6864",
+      "term": "喜人3玩梗防弹少年团引争议",
+      "normalized": "喜人3玩梗防弹少年团引争议",
+      "score": 87.4,
+      "heatLabel": "46.9 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 6 名。 公开热度为 46.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "喜人3玩梗防弹少年团引争议",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%96%9C%E4%BA%BA3%E7%8E%A9%E6%A2%97%E9%98%B2%E5%BC%B9%E5%B0%91%E5%B9%B4%E5%9B%A2%E5%BC%95%E4%BA%89%E8%AE%AE%23",
+          "rank": 6,
+          "excerpt": "热搜标记：",
+          "hotness": "46.9 万"
+        }
+      ],
+      "rank": 16
+    },
+    {
+      "id": "651a61c80a26",
+      "term": "培育和激发内需潜力，我们有底气",
+      "normalized": "培育和激发内需潜力我们有底气",
+      "score": 86.8,
+      "heatLabel": "1162.5 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 3 名，处于当前榜单最前列。 公开热度为 1162.5 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "培育和激发内需潜力，我们有底气",
+          "url": "https://www.toutiao.com/trending/7717297215131123753/",
+          "rank": 3,
+          "excerpt": "",
+          "hotness": "1162.5 万"
+        }
+      ],
+      "rank": 17
+    },
+    {
+      "id": "3e159300ed03",
+      "term": "河南暴雪多名主播一头扎进菜地",
+      "normalized": "河南暴雪多名主播一头扎进菜地",
+      "score": 85.6,
+      "heatLabel": "36.3 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 7 名。 公开热度为 36.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "河南暴雪多名主播一头扎进菜地",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%B3%E5%8D%97%E6%9A%B4%E9%9B%AA%E5%A4%9A%E5%90%8D%E4%B8%BB%E6%92%AD%E4%B8%80%E5%A4%B4%E6%89%8E%E8%BF%9B%E8%8F%9C%E5%9C%B0%23",
+          "rank": 7,
+          "excerpt": "热搜标记：新",
+          "hotness": "36.3 万"
+        }
+      ],
+      "rank": 18
+    },
+    {
+      "id": "7501e2ca1dfb",
+      "term": "空军女飞行员视角感受御剑飞行",
+      "normalized": "空军女飞行员视角感受御剑飞行",
+      "score": 85.6,
+      "heatLabel": "704.3 万",
+      "category": "其他",
+      "explanation": "空军女飞行员佩戴专业头盔沉着操控战机，在高空大角度侧身盘旋，太飒了！一起用女飞行员视角感受御剑飞行。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 9 名。 公开热度为 704.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "空军女飞行员视角感受御剑飞行",
+          "url": "https://www.baidu.com/s?wd=%E7%A9%BA%E5%86%9B%E5%A5%B3%E9%A3%9E%E8%A1%8C%E5%91%98%E8%A7%86%E8%A7%92%E6%84%9F%E5%8F%97%E5%BE%A1%E5%89%91%E9%A3%9E%E8%A1%8C",
+          "rank": 9,
+          "excerpt": "空军女飞行员佩戴专业头盔沉着操控战机，在高空大角度侧身盘旋，太飒了！一起用女飞行员视角感受御剑飞行。",
+          "hotness": "704.3 万"
+        }
+      ],
+      "rank": 19
+    },
+    {
+      "id": "bc4591a9330f",
+      "term": "航拍塞尔维亚爆炸现场",
+      "normalized": "航拍塞尔维亚爆炸现场",
+      "score": 85.1,
+      "heatLabel": "1051.9 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 4 名。 公开热度为 1051.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "航拍塞尔维亚爆炸现场",
+          "url": "https://www.toutiao.com/trending/7718270749114662975/",
+          "rank": 4,
+          "excerpt": "热榜标签：hot",
+          "hotness": "1051.9 万"
+        }
+      ],
+      "rank": 20
+    },
+    {
+      "id": "18fc4166e69d",
+      "term": "深圳野猪闯入肯德基被击毙",
+      "normalized": "深圳野猪闯入肯德基被击毙",
+      "score": 83.9,
+      "heatLabel": "29.0 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 8 名。 公开热度为 29.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "深圳野猪闯入肯德基被击毙",
+          "url": "https://s.weibo.com/weibo?q=%E6%B7%B1%E5%9C%B3%E9%87%8E%E7%8C%AA%E9%97%AF%E5%85%A5%E8%82%AF%E5%BE%B7%E5%9F%BA%E8%A2%AB%E5%87%BB%E6%AF%99",
+          "rank": 8,
+          "excerpt": "热搜标记：新",
+          "hotness": "29.0 万"
+        }
+      ],
+      "rank": 21
+    },
+    {
+      "id": "64aa732703d0",
+      "term": "王嘉尔突发身体不适取消演唱会",
+      "normalized": "王嘉尔突发身体不适取消演唱会",
+      "score": 83.8,
+      "heatLabel": "695.4 万",
+      "category": "文娱体育",
+      "explanation": "12月12日，队王音乐官方发布取消公告：因王嘉尔突发身体不适，经医生诊断需留医观察，原定当晚在成都举行的巡演取消。官方表示，演出票款将全额原路退回，且将承担观众机票及酒店损失。此前，王嘉尔已抵达场馆完成彩排，但身体状况始终未达演出条件。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 10 名。 公开热度为 695.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "王嘉尔突发身体不适取消演唱会",
+          "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E7%AA%81%E5%8F%91%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82%E5%8F%96%E6%B6%88%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "rank": 10,
+          "excerpt": "12月12日，队王音乐官方发布取消公告：因王嘉尔突发身体不适，经医生诊断需留医观察，原定当晚在成都举行的巡演取消。官方表示，演出票款将全额原路退回，且将承担观众机票及酒店损失。此前，王嘉尔已抵达场馆完成彩排，但身体状况始终未达演出条件。",
+          "hotness": "695.4 万"
+        }
+      ],
+      "rank": 22
+    },
+    {
+      "id": "c3179c5d408d",
+      "term": "男子偷帮舍友报四六级临考才告知",
+      "normalized": "男子偷帮舍友报四六级临考才告知",
+      "score": 83.5,
+      "heatLabel": "951.8 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 5 名。 公开热度为 951.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "男子偷帮舍友报四六级临考才告知",
+          "url": "https://www.toutiao.com/trending/7718231456246596147/",
+          "rank": 5,
+          "excerpt": "",
+          "hotness": "951.8 万"
+        }
+      ],
+      "rank": 23
+    },
+    {
+      "id": "f5aa050dae55",
+      "term": "六级作文 轻轻松松写跑题",
+      "normalized": "六级作文轻轻松松写跑题",
+      "score": 82.2,
+      "heatLabel": "29.0 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 9 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 9 名。 公开热度为 29.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "六级作文 轻轻松松写跑题",
+          "url": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87%20%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E5%86%99%E8%B7%91%E9%A2%98",
+          "rank": 9,
+          "excerpt": "热搜标记：新",
+          "hotness": "29.0 万"
+        }
+      ],
+      "rank": 24
+    },
+    {
+      "id": "7aad360dd890",
+      "term": "铁路畅行积分不会12月31日统一清零",
+      "normalized": "铁路畅行积分不会12月31日统一清零",
+      "score": 82.0,
+      "heatLabel": "685.7 万",
+      "category": "其他",
+      "explanation": "临近年底，网传“铁路畅行会员积分将于12月31日统一清零”，引发旅客集中兑换。积分实行滚动有效期，自入账之日起连续12个月有效，不按自然年统一失效。此外，积分首次满10000分才具备兑换资格，目前暂无统一主动推送的到期提醒。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 11 名。 公开热度为 685.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "铁路畅行积分不会12月31日统一清零",
+          "url": "https://www.baidu.com/s?wd=%E9%93%81%E8%B7%AF%E7%95%85%E8%A1%8C%E7%A7%AF%E5%88%86%E4%B8%8D%E4%BC%9A12%E6%9C%8831%E6%97%A5%E7%BB%9F%E4%B8%80%E6%B8%85%E9%9B%B6",
+          "rank": 11,
+          "excerpt": "临近年底，网传“铁路畅行会员积分将于12月31日统一清零”，引发旅客集中兑换。积分实行滚动有效期，自入账之日起连续12个月有效，不按自然年统一失效。此外，积分首次满10000分才具备兑换资格，目前暂无统一主动推送的到期提醒。",
+          "hotness": "685.7 万"
+        }
+      ],
+      "rank": 25
+    },
+    {
+      "id": "0c03a3348f10",
+      "term": "中纪委回应一周打6虎",
+      "normalized": "中纪委回应一周打6虎",
+      "score": 81.9,
+      "heatLabel": "861.2 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 6 名。 公开热度为 861.2 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "中纪委回应一周打6虎",
+          "url": "https://www.toutiao.com/trending/7718394511973502502/",
+          "rank": 6,
+          "excerpt": "热榜标签：new",
+          "hotness": "861.2 万"
+        }
+      ],
+      "rank": 26
+    },
+    {
+      "id": "1da6bb87e089",
+      "term": "六级作文 没看懂",
+      "normalized": "六级作文没看懂",
+      "score": 80.4,
+      "heatLabel": "28.9 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 10 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 10 名。 公开热度为 28.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "六级作文 没看懂",
+          "url": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87%20%E6%B2%A1%E7%9C%8B%E6%87%82",
+          "rank": 10,
+          "excerpt": "热搜标记：",
+          "hotness": "28.9 万"
+        }
+      ],
+      "rank": 27
+    },
+    {
+      "id": "6f06dff6e964",
+      "term": "国防科工局：坚决拥护党中央决定",
+      "normalized": "国防科工局坚决拥护党中央决定",
+      "score": 80.3,
+      "heatLabel": "779.3 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 7 名。 公开热度为 779.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "国防科工局：坚决拥护党中央决定",
+          "url": "https://www.toutiao.com/trending/7718240628976206386/",
+          "rank": 7,
+          "excerpt": "",
+          "hotness": "779.3 万"
+        }
+      ],
+      "rank": 28
+    },
+    {
+      "id": "fae40ab14f85",
+      "term": "沈腾·斯内普在霍格沃茨的第一堂课",
+      "normalized": "沈腾斯内普在霍格沃茨的第一堂课",
+      "score": 72.0,
+      "heatLabel": "976.8 万 播放",
+      "category": "科技数码",
+      "explanation": "UP 主：岩罗Crv。AI二创，仅供娱乐 原素材来源：电影《哈利波特与魔法石》00:53:19-00:56:46 斯内普的魔药课片段 这期做的是剧情二创，希望大家喜欢！",
+      "explanationBasis": "source",
+      "whyTrending": "位列B 站热门第 1 名，处于当前榜单最前列。 公开热度为 976.8 万 播放。",
+      "status": "ongoing",
+      "rankDelta": 0,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 3,
+      "history": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "bilibili",
+          "name": "B 站热门",
+          "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+          "url": "https://b23.tv/BV1uPCvzzEGC",
+          "rank": 1,
+          "excerpt": "UP 主：岩罗Crv。AI二创，仅供娱乐 原素材来源：电影《哈利波特与魔法石》00:53:19-00:56:46 斯内普的魔药课片段 这期做的是剧情二创，希望大家喜欢！",
+          "hotness": "976.8 万 播放"
+        }
+      ],
+      "rank": 29
+    },
+    {
+      "id": "e5161f5dabb8",
+      "term": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+      "normalized": "原神安娜丝塔夏角色pv一夜安眠",
+      "score": 70.7,
+      "heatLabel": "312.5 万 播放",
+      "category": "科技数码",
+      "explanation": "UP 主：原神。极夜如未融冰，折射着遥远黎明的光。 为那些徘徊在苦寒与仇恨之中的生命，带来一夜安眠。 中文CV： 「丑角」皮耶罗——符冲 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 「丑角」皮耶罗——间宫康弘 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www.biligame.com/detail…。",
+      "explanationBasis": "source",
+      "whyTrending": "位列B 站热门第 2 名，处于当前榜单最前列。 公开热度为 312.5 万 播放。",
+      "status": "ongoing",
+      "rankDelta": 0,
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 2,
+      "history": [
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "bilibili",
+          "name": "B 站热门",
+          "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+          "url": "https://b23.tv/BV15dCizXEmN",
+          "rank": 2,
+          "excerpt": "UP 主：原神。极夜如未融冰，折射着遥远黎明的光。 为那些徘徊在苦寒与仇恨之中的生命，带来一夜安眠。 中文CV： 「丑角」皮耶罗——符冲 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 「丑角」皮耶罗——间宫康弘 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www.biligame.com/detail…",
+          "hotness": "312.5 万 播放"
+        }
+      ],
+      "rank": 30
+    },
+    {
+      "id": "e533dfa55100",
+      "term": "决定生孩子的人根本没准备好承担风险",
+      "normalized": "决定生孩子的人根本没准备好承担风险",
+      "score": 70.0,
+      "heatLabel": "4.6万 赞",
+      "category": "其他",
+      "explanation": "这是小红书推荐流中的公开笔记，标题关注“决定生孩子的人根本没准备好承担风险”。公开信息只包含标题、作者和互动数据，具体语境需查看原文。",
+      "explanationBasis": "source",
+      "whyTrending": "该笔记是小红书推荐流中的第 1 个样本，公开点赞为 4.6万 赞。推荐流会因账号而异，不等同于全站热榜。",
+      "status": "ongoing",
+      "rankDelta": 0,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 3,
+      "history": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "xiaohongshu",
+          "name": "小红书推荐",
+          "title": "决定生孩子的人根本没准备好承担风险",
+          "url": "https://www.xiaohongshu.com/explore/6af3de21000000002b033703?xsec_token=ABieq4n7a9gPYqQpfFvTUKCK4bA46RC4woXGl1G5QIArs%3D&xsec_source=",
+          "rank": 1,
+          "excerpt": "小红书图文笔记；作者：momo；公开点赞：4.6万",
+          "hotness": "4.6万 赞"
+        }
+      ],
+      "rank": 31
+    },
+    {
+      "id": "960c4c1456b1",
+      "term": "这是正经小动物乐团吗 孙膑宝宝",
+      "normalized": "这是正经小动物乐团吗孙膑宝宝",
+      "score": 68.7,
+      "heatLabel": "2.8万 赞",
+      "category": "文娱体育",
+      "explanation": "这是小红书推荐流中的公开笔记，标题关注“这是正经小动物乐团吗 孙膑宝宝”。公开信息只包含标题、作者和互动数据，具体语境需查看原文。",
+      "explanationBasis": "source",
+      "whyTrending": "该笔记是小红书推荐流中的第 2 个样本，公开点赞为 2.8万 赞。推荐流会因账号而异，不等同于全站热榜。",
+      "status": "ongoing",
+      "rankDelta": 0,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-12",
+      "appearanceCount": 3,
+      "history": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "sources": [
+        {
+          "id": "xiaohongshu",
+          "name": "小红书推荐",
+          "title": "这是正经小动物乐团吗 孙膑宝宝",
+          "url": "https://www.xiaohongshu.com/explore/6af91dde000000002a024205?xsec_token=ABTbqZ-Bjli_Xh5FaHLRNHfSVUSmd9N4REVIwKmCgEfo4%3D&xsec_source=",
+          "rank": 2,
+          "excerpt": "小红书视频笔记；作者：疯狂星期一；公开点赞：2.8万",
+          "hotness": "2.8万 赞"
+        }
+      ],
+      "rank": 32
+    }
+  ]
+}
