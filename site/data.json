@@ -1,14 +1,14 @@
 {
   "version": 1,
   "edition": "2026-12-16",
-  "generatedAt": "2026-12-16T02:09:18+08:00",
-  "nextUpdateAt": "2026-12-16T08:00:00+08:00",
+  "generatedAt": "2026-12-16T18:55:46+08:00",
+  "nextUpdateAt": "2026-12-17T08:00:00+08:00",
   "timeZone": "Asia/Singapore",
   "isDemo": false,
   "summary": {
     "topicCount": 32,
     "sourceCount": 5,
-    "newCount": 29,
+    "newCount": 30,
     "ongoingCount": 0,
     "newSourceCount": 4
   },
@@ -24,7 +24,7 @@
       "description": "综合搜索热度与新闻摘要",
       "status": "ok",
       "itemCount": 12,
-      "checkedAt": "2026-12-16T02:09:18+08:00",
+      "checkedAt": "2026-12-16T18:55:46+08:00",
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
       "description": "公开讨论与实时话题",
       "status": "ok",
       "itemCount": 12,
-      "checkedAt": "2026-12-16T02:09:20+08:00",
+      "checkedAt": "2026-12-16T18:55:48+08:00",
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
       "description": "新闻事件与大众关注",
       "status": "ok",
       "itemCount": 10,
-      "checkedAt": "2026-12-16T02:09:21+08:00",
+      "checkedAt": "2026-12-16T18:55:49+08:00",
       "error": ""
     },
     {
@@ -51,7 +51,7 @@
       "description": "视频内容与年轻用户兴趣",
       "status": "ok",
       "itemCount": 6,
-      "checkedAt": "2026-12-16T02:09:22+08:00",
+      "checkedAt": "2026-12-16T18:55:50+08:00",
       "error": ""
     },
     {
@@ -60,20 +60,20 @@
       "description": "公开笔记与生活方式趋势",
       "status": "cached",
       "itemCount": 6,
-      "checkedAt": "2026-12-16T02:09:23+08:00",
+      "checkedAt": "2026-12-16T18:55:51+08:00",
       "error": "实时读取不可用，使用最近缓存：OpenCLI 未安装；需要现有 Chrome 小红书会话",
       "cacheFetchedAt": "2026-12-10T17:04:09+08:00"
     }
   ],
   "topics": [
     {
-      "id": "64571b56706f",
-      "term": "习近平出席G20峰会第二阶段会议",
-      "normalized": "习近平出席g20峰会第二阶段会议",
+      "id": "bc5de69b8c3c",
+      "term": "毛宁发布中美元首合照",
+      "normalized": "毛宁发布中美元首合照",
       "score": 100.0,
       "heatLabel": "780.8 万",
       "category": "国际时事",
-      "explanation": "当地时间12月15日上午，国家主席习近平在美国迈阿密出席二十国集团领导人第二十一次峰会第二阶段会议。",
+      "explanation": "12月16日，中国外交部发言人毛宁在社交媒体发布国家主席习近平同美国总统特朗普的合照。她在发文中称，国家主席习近平在迈阿密同美国总统特朗普举行会晤。这已是2026年中美元首第四次面对面会晤，“创造了历史”。",
       "explanationBasis": "source",
       "whyTrending": "位列百度热搜第 1 名，处于当前榜单最前列。 公开热度为 780.8 万。",
       "status": "new",
@@ -88,25 +88,25 @@
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "习近平出席G20峰会第二阶段会议",
-          "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E4%BC%9A%E8%AE%AE",
+          "title": "毛宁发布中美元首合照",
+          "url": "https://www.baidu.com/s?wd=%E6%AF%9B%E5%AE%81%E5%8F%91%E5%B8%83%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E5%90%88%E7%85%A7",
           "rank": 1,
-          "excerpt": "当地时间12月15日上午，国家主席习近平在美国迈阿密出席二十国集团领导人第二十一次峰会第二阶段会议。",
+          "excerpt": "12月16日，中国外交部发言人毛宁在社交媒体发布国家主席习近平同美国总统特朗普的合照。她在发文中称，国家主席习近平在迈阿密同美国总统特朗普举行会晤。这已是2026年中美元首第四次面对面会晤，“创造了历史”。",
           "hotness": "780.8 万"
         }
       ],
       "rank": 1
     },
     {
-      "id": "036629faad75",
-      "term": "宇树科技：拟用35亿闲置资金理财",
-      "normalized": "宇树科技拟用35亿闲置资金理财",
+      "id": "ad299ab92608",
+      "term": "男子零下25度穿短袖游长白山雪岭",
+      "normalized": "男子零下25度穿短袖游长白山雪岭",
       "score": 100.0,
-      "heatLabel": "771.3 万",
+      "heatLabel": "713.9 万",
       "category": "其他",
-      "explanation": "12月15日晚，宇树科技发布公告称，将对不超过35亿元闲置募集资金进行阶段性现金管理，购买保本型产品。此前，宇树科技于今年8月19日登陆科创板，募资净额为59.17亿元。",
+      "explanation": "近日，在零下25摄氏度的长白山雪岭，一位延吉大哥穿短袖游玩引发关注。面对询问，其表示不冷，身上没起鸡皮疙瘩，雪落上也不化。",
       "explanationBasis": "source",
-      "whyTrending": "同一话题同时出现在百度热搜、微博热搜，跨平台关注度较高。 公开热度为 771.3 万。",
+      "whyTrending": "同一话题同时出现在百度热搜、头条热榜，跨平台关注度较高。 公开热度为 713.9 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -119,32 +119,63 @@
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "宇树科技：拟用35亿闲置资金理财",
-          "url": "https://www.baidu.com/s?wd=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%EF%BC%9A%E6%8B%9F%E7%94%A835%E4%BA%BF%E9%97%B2%E7%BD%AE%E8%B5%84%E9%87%91%E7%90%86%E8%B4%A2",
-          "rank": 2,
-          "excerpt": "12月15日晚，宇树科技发布公告称，将对不超过35亿元闲置募集资金进行阶段性现金管理，购买保本型产品。此前，宇树科技于今年8月19日登陆科创板，募资净额为59.17亿元。",
-          "hotness": "771.3 万"
+          "title": "男子零下25度穿短袖游长白山雪岭",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E9%9B%B6%E4%B8%8B25%E5%BA%A6%E7%A9%BF%E7%9F%AD%E8%A2%96%E6%B8%B8%E9%95%BF%E7%99%BD%E5%B1%B1%E9%9B%AA%E5%B2%AD",
+          "rank": 8,
+          "excerpt": "近日，在零下25摄氏度的长白山雪岭，一位延吉大哥穿短袖游玩引发关注。面对询问，其表示不冷，身上没起鸡皮疙瘩，雪落上也不化。",
+          "hotness": "713.9 万"
         },
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "宇树科技拟用35亿闲置资金理财",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E6%8B%9F%E7%94%A835%E4%BA%BF%E9%97%B2%E7%BD%AE%E8%B5%84%E9%87%91%E7%90%86%E8%B4%A2%23",
-          "rank": 9,
-          "excerpt": "热搜标记：",
-          "hotness": "16.2 万"
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "男子零下25度穿短袖游长白山雪岭",
+          "url": "https://www.toutiao.com/trending/7719492821250048521/",
+          "rank": 10,
+          "excerpt": "",
+          "hotness": "1030.9 万"
         }
       ],
       "rank": 2
     },
     {
-      "id": "61eff0c913e2",
-      "term": "消费税新政落地带来哪些变化",
-      "normalized": "消费税新政落地带来哪些变化",
+      "id": "231a68e07db6",
+      "term": "高市被提醒想想蘑菇云下曾发生什么",
+      "normalized": "高市被提醒想想蘑菇云下曾发生什么",
+      "score": 98.2,
+      "heatLabel": "771.3 万",
+      "category": "国际时事",
+      "explanation": "当地时间12月15日，日本长崎县71个民间团体在长崎市召开记者会，联合发表声明反对修订安保三文件时写入无核三原则例外条款，并反对日本拥有核潜艇。该声明已邮寄给高市早苗等人，要求不得设置例外情况。团体代表强调拥有攻击性武器只会挑起军备竞赛，呼吁行动时要想一想蘑菇云下曾发生过什么。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 2 名，处于当前榜单最前列。 公开热度为 771.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-16"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "高市被提醒想想蘑菇云下曾发生什么",
+          "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E8%A2%AB%E6%8F%90%E9%86%92%E6%83%B3%E6%83%B3%E8%98%91%E8%8F%87%E4%BA%91%E4%B8%8B%E6%9B%BE%E5%8F%91%E7%94%9F%E4%BB%80%E4%B9%88",
+          "rank": 2,
+          "excerpt": "当地时间12月15日，日本长崎县71个民间团体在长崎市召开记者会，联合发表声明反对修订安保三文件时写入无核三原则例外条款，并反对日本拥有核潜艇。该声明已邮寄给高市早苗等人，要求不得设置例外情况。团体代表强调拥有攻击性武器只会挑起军备竞赛，呼吁行动时要想一想蘑菇云下曾发生过什么。",
+          "hotness": "771.3 万"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "id": "39518f2c5051",
+      "term": "经济全球化仍是时代大势",
+      "normalized": "经济全球化仍是时代大势",
       "score": 96.4,
       "heatLabel": "761.6 万",
       "category": "财经商业",
-      "explanation": "买车、买首饰、过年放烟花……这些和生活息息相关的消费将迎来一项税收变化。财政部、海关总署、税务总局14日联合发布公告，自明年1月1日起对部分消费税应税消费品的征收环节、税目和税率作出调整。",
+      "explanation": "近期，德国波恩大学学者发文指出，尽管单边主义抬头、地缘博弈加剧致经济全球化遇阻，但这并非全球化终结。分析称，个别国家将相互依存武器化为主因，但优化资源配置的内在动力仍在呼唤全球化。部分国家贫富差距扩大系内部分配机制失灵，不应归咎于全球化。作者呼吁G20发挥协调作用，欧中相向而行实现互利共赢。",
       "explanationBasis": "source",
       "whyTrending": "位列百度热搜第 3 名，处于当前榜单最前列。 公开热度为 761.6 万。",
       "status": "new",
@@ -159,56 +190,25 @@
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "消费税新政落地带来哪些变化",
-          "url": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96",
+          "title": "经济全球化仍是时代大势",
+          "url": "https://www.baidu.com/s?wd=%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96%E4%BB%8D%E6%98%AF%E6%97%B6%E4%BB%A3%E5%A4%A7%E5%8A%BF",
           "rank": 3,
-          "excerpt": "买车、买首饰、过年放烟花……这些和生活息息相关的消费将迎来一项税收变化。财政部、海关总署、税务总局14日联合发布公告，自明年1月1日起对部分消费税应税消费品的征收环节、税目和税率作出调整。",
+          "excerpt": "近期，德国波恩大学学者发文指出，尽管单边主义抬头、地缘博弈加剧致经济全球化遇阻，但这并非全球化终结。分析称，个别国家将相互依存武器化为主因，但优化资源配置的内在动力仍在呼唤全球化。部分国家贫富差距扩大系内部分配机制失灵，不应归咎于全球化。作者呼吁G20发挥协调作用，欧中相向而行实现互利共赢。",
           "hotness": "761.6 万"
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "id": "dae4c63f4bd0",
-      "term": "新国标充电宝卖到400元",
-      "normalized": "新国标充电宝卖到400元",
-      "score": 96.0,
-      "heatLabel": "24.0 万",
-      "category": "其他",
-      "explanation": "该话题进入微博热搜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
-      "explanationBasis": "source",
-      "whyTrending": "位列微博热搜第 1 名，处于当前榜单最前列。 公开热度为 24.0 万。",
-      "status": "new",
-      "rankDelta": null,
-      "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
-      "appearanceCount": 1,
-      "history": [
-        "2026-12-16"
-      ],
-      "sources": [
-        {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "新国标充电宝卖到400元",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E5%8D%96%E5%88%B0400%E5%85%83%23",
-          "rank": 1,
-          "excerpt": "热搜标记：",
-          "hotness": "24.0 万"
         }
       ],
       "rank": 4
     },
     {
-      "id": "953136975795",
-      "term": "新疆塔克拉玛干沙漠下雪了",
-      "normalized": "新疆塔克拉玛干沙漠下雪了",
-      "score": 94.6,
-      "heatLabel": "752.4 万",
+      "id": "cba316dbbbe0",
+      "term": "特朗普突然结束发言说我要走了",
+      "normalized": "特朗普突然结束发言说我要走了",
+      "score": 96.0,
+      "heatLabel": "113.2 万",
       "category": "其他",
-      "explanation": "近日，塔克拉玛干沙漠公路沿线迎来今冬首场降雪。黄沙与白雪交织，沙丘宛如铺上一层“奶盖”。积雪能锁住水分，融化后渗入沙地，利于来年植被生长。",
+      "explanation": "该话题进入微博热搜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 4 名。 公开热度为 752.4 万。",
+      "whyTrending": "位列微博热搜第 1 名，处于当前榜单最前列。 公开热度为 113.2 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -219,27 +219,27 @@
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "新疆塔克拉玛干沙漠下雪了",
-          "url": "https://www.baidu.com/s?wd=%E6%96%B0%E7%96%86%E5%A1%94%E5%85%8B%E6%8B%89%E7%8E%9B%E5%B9%B2%E6%B2%99%E6%BC%A0%E4%B8%8B%E9%9B%AA%E4%BA%86",
-          "rank": 4,
-          "excerpt": "近日，塔克拉玛干沙漠公路沿线迎来今冬首场降雪。黄沙与白雪交织，沙丘宛如铺上一层“奶盖”。积雪能锁住水分，融化后渗入沙地，利于来年植被生长。",
-          "hotness": "752.4 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "特朗普突然结束发言说我要走了",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%AA%81%E7%84%B6%E7%BB%93%E6%9D%9F%E5%8F%91%E8%A8%80%E8%AF%B4%E6%88%91%E8%A6%81%E8%B5%B0%E4%BA%86%23",
+          "rank": 1,
+          "excerpt": "热搜标记：",
+          "hotness": "113.2 万"
         }
       ],
       "rank": 5
     },
     {
-      "id": "f81e49aa9921",
-      "term": "穿羽绒服两层比穿多层更暖",
-      "normalized": "穿羽绒服两层比穿多层更暖",
-      "score": 94.3,
-      "heatLabel": "17.3 万",
+      "id": "a998e7bee84e",
+      "term": "60万的保时捷卖13万都没人要",
+      "normalized": "60万的保时捷卖13万都没人要",
+      "score": 95.9,
+      "heatLabel": "676.0 万",
       "category": "其他",
-      "explanation": "该话题进入微博热搜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "近期，豪车价格出现大跳水。原价60万的保时捷降至13万，依然无人问津；仅4年的宝马5系29万跌到19万，同样没人要。",
       "explanationBasis": "source",
-      "whyTrending": "位列微博热搜第 2 名，处于当前榜单最前列。 公开热度为 17.3 万。",
+      "whyTrending": "同一话题同时出现在百度热搜、头条热榜，跨平台关注度较高。 公开热度为 676.0 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -250,27 +250,36 @@
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "穿羽绒服两层比穿多层更暖",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%A9%BF%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%B8%A4%E5%B1%82%E6%AF%94%E7%A9%BF%E5%A4%9A%E5%B1%82%E6%9B%B4%E6%9A%96%23",
-          "rank": 2,
-          "excerpt": "热搜标记：",
-          "hotness": "17.3 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "60万的保时捷卖13万都没人要",
+          "url": "https://www.baidu.com/s?wd=60%E4%B8%87%E7%9A%84%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%8D%9613%E4%B8%87%E9%83%BD%E6%B2%A1%E4%BA%BA%E8%A6%81",
+          "rank": 12,
+          "excerpt": "近期，豪车价格出现大跳水。原价60万的保时捷降至13万，依然无人问津；仅4年的宝马5系29万跌到19万，同样没人要。",
+          "hotness": "676.0 万"
+        },
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "60万的保时捷卖13万都没人要",
+          "url": "https://www.toutiao.com/trending/7719693310842978867/",
+          "rank": 6,
+          "excerpt": "",
+          "hotness": "1538.0 万"
         }
       ],
       "rank": 6
     },
     {
-      "id": "cbbc579321c6",
-      "term": "普京：俄罗斯已准备好实现和平",
-      "normalized": "普京俄罗斯已准备好实现和平",
-      "score": 92.8,
-      "heatLabel": "742.4 万",
-      "category": "文娱体育",
-      "explanation": "俄罗斯总统普京在G20峰会上发表视频讲话，再次强调俄罗斯已准备好实现和平。他表示，愿和乌克兰、美国和欧洲对话，因为除对话外根本没有其他选择，其他选择极其可怕。",
+      "id": "ef59a71dcf0b",
+      "term": "特朗普点名赖清德 “台独”遭暴击",
+      "normalized": "特朗普点名赖清德台独遭暴击",
+      "score": 94.6,
+      "heatLabel": "752.2 万",
+      "category": "其他",
+      "explanation": "当地时间12月15日晚，特朗普在出席晚宴时强调“不支持台湾地区领导人的想法和举动”，首次公开点名反对。此前，特朗普于今年5月及11月多次重申不支持“台独”。文章指出，此举是对赖清德及“台独”势力的暴击，奉劝其丢掉幻想、悬崖勒马。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 5 名。 公开热度为 742.4 万。",
+      "whyTrending": "当前位列百度热搜第 4 名。 公开热度为 752.2 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -283,25 +292,25 @@
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "普京：俄罗斯已准备好实现和平",
-          "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E4%BF%84%E7%BD%97%E6%96%AF%E5%B7%B2%E5%87%86%E5%A4%87%E5%A5%BD%E5%AE%9E%E7%8E%B0%E5%92%8C%E5%B9%B3",
-          "rank": 5,
-          "excerpt": "俄罗斯总统普京在G20峰会上发表视频讲话，再次强调俄罗斯已准备好实现和平。他表示，愿和乌克兰、美国和欧洲对话，因为除对话外根本没有其他选择，其他选择极其可怕。",
-          "hotness": "742.4 万"
+          "title": "特朗普点名赖清德 “台独”遭暴击",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E8%B5%96%E6%B8%85%E5%BE%B7+%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D%E9%81%AD%E6%9A%B4%E5%87%BB",
+          "rank": 4,
+          "excerpt": "当地时间12月15日晚，特朗普在出席晚宴时强调“不支持台湾地区领导人的想法和举动”，首次公开点名反对。此前，特朗普于今年5月及11月多次重申不支持“台独”。文章指出，此举是对赖清德及“台独”势力的暴击，奉劝其丢掉幻想、悬崖勒马。",
+          "hotness": "752.2 万"
         }
       ],
       "rank": 7
     },
     {
-      "id": "2ee86866c87f",
-      "term": "中国农产品进口的G20朋友圈",
-      "normalized": "中国农产品进口的g20朋友圈",
-      "score": 92.5,
-      "heatLabel": "16.7 万",
+      "id": "4f5541caf762",
+      "term": "中美元首晚宴现场",
+      "normalized": "中美元首晚宴现场",
+      "score": 94.3,
+      "heatLabel": "79.9 万",
       "category": "其他",
-      "explanation": "该话题进入微博热搜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入微博热搜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "位列微博热搜第 3 名，处于当前榜单最前列。 公开热度为 16.7 万。",
+      "whyTrending": "位列微博热搜第 2 名，处于当前榜单最前列。 公开热度为 79.9 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -314,25 +323,25 @@
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "中国农产品进口的G20朋友圈",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%86%9C%E4%BA%A7%E5%93%81%E8%BF%9B%E5%8F%A3%E7%9A%84G20%E6%9C%8B%E5%8F%8B%E5%9C%88%23",
-          "rank": 3,
+          "title": "中美元首晚宴现场",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E7%8E%B0%E5%9C%BA%23",
+          "rank": 2,
           "excerpt": "热搜标记：",
-          "hotness": "16.7 万"
+          "hotness": "79.9 万"
         }
       ],
       "rank": 8
     },
     {
-      "id": "44e749a913e6",
-      "term": "六大行集体发声",
-      "normalized": "六大行集体发声",
-      "score": 91.0,
-      "heatLabel": "732.7 万",
-      "category": "财经商业",
-      "explanation": "12月15日消息，工、农、中、建、交、邮储六大行近日集体召开会议，传达学习中央经济工作会议精神并部署贯彻落实举措。各行会议提出，要当好服务实体经济的主力军，加力支持扩大内需、民营及中小微企业，服务构建房地产发展新模式，并稳妥有序防范化解重点领域风险，全力维护金融稳定。",
+      "id": "b5884d63b2c7",
+      "term": "世界那么大我想去看看辞职老师现状",
+      "normalized": "世界那么大我想去看看辞职老师现状",
+      "score": 92.8,
+      "heatLabel": "742.8 万",
+      "category": "生活健康",
+      "explanation": "据报道，顾少强在郑州做家庭教育与心理科普直播。2015年，她因写下“世界那么大，我想去看看”的辞职信走红，并在街子古镇开民宿成家。此前在2021年，因女儿落户上学遭遇困境，她选择重回郑州，遭“向现实妥协”质疑。如今她拒绝百万广告邀约，不为流量裹挟，回归心理学本行，帮助化解亲子困局，寻得新价值。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 6 名。 公开热度为 732.7 万。",
+      "whyTrending": "当前位列百度热搜第 5 名。 公开热度为 742.8 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -345,25 +354,25 @@
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "六大行集体发声",
-          "url": "https://www.baidu.com/s?wd=%E5%85%AD%E5%A4%A7%E8%A1%8C%E9%9B%86%E4%BD%93%E5%8F%91%E5%A3%B0",
-          "rank": 6,
-          "excerpt": "12月15日消息，工、农、中、建、交、邮储六大行近日集体召开会议，传达学习中央经济工作会议精神并部署贯彻落实举措。各行会议提出，要当好服务实体经济的主力军，加力支持扩大内需、民营及中小微企业，服务构建房地产发展新模式，并稳妥有序防范化解重点领域风险，全力维护金融稳定。",
-          "hotness": "732.7 万"
+          "title": "世界那么大我想去看看辞职老师现状",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E9%82%A3%E4%B9%88%E5%A4%A7%E6%88%91%E6%83%B3%E5%8E%BB%E7%9C%8B%E7%9C%8B%E8%BE%9E%E8%81%8C%E8%80%81%E5%B8%88%E7%8E%B0%E7%8A%B6",
+          "rank": 5,
+          "excerpt": "据报道，顾少强在郑州做家庭教育与心理科普直播。2015年，她因写下“世界那么大，我想去看看”的辞职信走红，并在街子古镇开民宿成家。此前在2021年，因女儿落户上学遭遇困境，她选择重回郑州，遭“向现实妥协”质疑。如今她拒绝百万广告邀约，不为流量裹挟，回归心理学本行，帮助化解亲子困局，寻得新价值。",
+          "hotness": "742.8 万"
         }
       ],
       "rank": 9
     },
     {
-      "id": "8b98d15212ba",
-      "term": "金晨现在就出发的口碑",
-      "normalized": "金晨现在就出发的口碑",
-      "score": 90.8,
-      "heatLabel": "16.5 万",
+      "id": "d7cf7a893e23",
+      "term": "三个始终有利于为智能技术发展明方向",
+      "normalized": "三个始终有利于为智能技术发展明方向",
+      "score": 92.5,
+      "heatLabel": "67.3 万",
       "category": "其他",
-      "explanation": "该话题进入微博热搜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入微博热搜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 4 名。 公开热度为 16.5 万。",
+      "whyTrending": "位列微博热搜第 3 名，处于当前榜单最前列。 公开热度为 67.3 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -376,25 +385,25 @@
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "金晨现在就出发的口碑",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%E7%9A%84%E5%8F%A3%E7%A2%91%23",
-          "rank": 4,
-          "excerpt": "热搜标记：热",
-          "hotness": "16.5 万"
+          "title": "三个始终有利于为智能技术发展明方向",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%89%E4%B8%AA%E5%A7%8B%E7%BB%88%E6%9C%89%E5%88%A9%E4%BA%8E%E4%B8%BA%E6%99%BA%E8%83%BD%E6%8A%80%E6%9C%AF%E5%8F%91%E5%B1%95%E6%98%8E%E6%96%B9%E5%90%91%23",
+          "rank": 3,
+          "excerpt": "热搜标记：",
+          "hotness": "67.3 万"
         }
       ],
       "rank": 10
     },
     {
-      "id": "67aa738f9408",
-      "term": "G20“合照热”",
-      "normalized": "g20合照热",
-      "score": 90.0,
-      "heatLabel": "4155.4 万",
-      "category": "其他",
-      "explanation": "该话题进入头条热榜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "id": "824f1bf3ef76",
+      "term": "小伙甲状腺术后狂飙英文 医生：正常",
+      "normalized": "小伙甲状腺术后狂飙英文医生正常",
+      "score": 91.0,
+      "heatLabel": "732.8 万",
+      "category": "生活健康",
+      "explanation": "近日，在南京医科大学第二附属医院，梁先生做完甲状腺全麻手术，从手术室被推往病房过程中，全程飙英文。医生表示，麻醉后说胡话是一个正常现象，大脑皮层分不同的区，在麻醉恢复期，不同的区恢复有一个先后顺序，主管语言、情绪的区域先恢复了，意识还没有恢复，就会出现说话、情绪不受控制的现象。",
       "explanationBasis": "source",
-      "whyTrending": "位列头条热榜第 1 名，处于当前榜单最前列。 公开热度为 4155.4 万。",
+      "whyTrending": "当前位列百度热搜第 6 名。 公开热度为 732.8 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -405,27 +414,27 @@
       ],
       "sources": [
         {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "G20“合照热”",
-          "url": "https://www.toutiao.com/trending/7719348065236418602/",
-          "rank": 1,
-          "excerpt": "热榜标签：hot",
-          "hotness": "4155.4 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "小伙甲状腺术后狂飙英文 医生：正常",
+          "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E4%BC%99%E7%94%B2%E7%8A%B6%E8%85%BA%E6%9C%AF%E5%90%8E%E7%8B%82%E9%A3%99%E8%8B%B1%E6%96%87+%E5%8C%BB%E7%94%9F%EF%BC%9A%E6%AD%A3%E5%B8%B8",
+          "rank": 6,
+          "excerpt": "近日，在南京医科大学第二附属医院，梁先生做完甲状腺全麻手术，从手术室被推往病房过程中，全程飙英文。医生表示，麻醉后说胡话是一个正常现象，大脑皮层分不同的区，在麻醉恢复期，不同的区恢复有一个先后顺序，主管语言、情绪的区域先恢复了，意识还没有恢复，就会出现说话、情绪不受控制的现象。",
+          "hotness": "732.8 万"
         }
       ],
       "rank": 11
     },
     {
-      "id": "17edd3a0c825",
-      "term": "G20会场上的这个细节 寓意十分深远",
-      "normalized": "g20会场上的这个细节寓意十分深远",
-      "score": 89.2,
-      "heatLabel": "723.9 万",
-      "category": "科技数码",
-      "explanation": "二十国集团（G20）领导人第二十一次峰会正在美国迈阿密举行。全球舆论高度瞩目，会场内外的各种细节持续在社交平台刷屏。有网友发现，在第一阶段会议结束后，多国领导人在各自的社交账号上晒出与习近平主席的合照。在海外社交平台上有网友称，与中国领导人合照似乎成了“标配”。",
+      "id": "e8215de84819",
+      "term": "中方回应巴西拒绝联署G20宣言",
+      "normalized": "中方回应巴西拒绝联署g20宣言",
+      "score": 90.8,
+      "heatLabel": "34.6 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 7 名。 公开热度为 723.9 万。",
+      "whyTrending": "当前位列微博热搜第 4 名。 公开热度为 34.6 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -436,27 +445,27 @@
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "G20会场上的这个细节 寓意十分深远",
-          "url": "https://www.baidu.com/s?wd=G20%E4%BC%9A%E5%9C%BA%E4%B8%8A%E7%9A%84%E8%BF%99%E4%B8%AA%E7%BB%86%E8%8A%82+%E5%AF%93%E6%84%8F%E5%8D%81%E5%88%86%E6%B7%B1%E8%BF%9C",
-          "rank": 7,
-          "excerpt": "二十国集团（G20）领导人第二十一次峰会正在美国迈阿密举行。全球舆论高度瞩目，会场内外的各种细节持续在社交平台刷屏。有网友发现，在第一阶段会议结束后，多国领导人在各自的社交账号上晒出与习近平主席的合照。在海外社交平台上有网友称，与中国领导人合照似乎成了“标配”。",
-          "hotness": "723.9 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "中方回应巴西拒绝联署G20宣言",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E5%B7%B4%E8%A5%BF%E6%8B%92%E7%BB%9D%E8%81%94%E7%BD%B2G20%E5%AE%A3%E8%A8%80%23",
+          "rank": 4,
+          "excerpt": "热搜标记：",
+          "hotness": "34.6 万"
         }
       ],
       "rank": 12
     },
     {
-      "id": "ce5f84af7539",
-      "term": "AI或让癌症3年内迎来突破",
-      "normalized": "ai或让癌症3年内迎来突破",
-      "score": 89.1,
-      "heatLabel": "16.4 万",
-      "category": "科技数码",
-      "explanation": "该话题进入微博热搜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "id": "7ed7beb78880",
+      "term": "特朗普：不支持台湾地区领导人的举动",
+      "normalized": "特朗普不支持台湾地区领导人的举动",
+      "score": 90.0,
+      "heatLabel": "2535.7 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 5 名。 公开热度为 16.4 万。",
+      "whyTrending": "位列头条热榜第 1 名，处于当前榜单最前列。 公开热度为 2535.7 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -467,27 +476,27 @@
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "AI或让癌症3年内迎来突破",
-          "url": "https://s.weibo.com/weibo?q=AI%E6%88%96%E8%AE%A9%E7%99%8C%E7%97%873%E5%B9%B4%E5%86%85%E8%BF%8E%E6%9D%A5%E7%AA%81%E7%A0%B4",
-          "rank": 5,
-          "excerpt": "热搜标记：",
-          "hotness": "16.4 万"
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "特朗普：不支持台湾地区领导人的举动",
+          "url": "https://www.toutiao.com/trending/7719751470836518410/",
+          "rank": 1,
+          "excerpt": "热榜标签：hot",
+          "hotness": "2535.7 万"
         }
       ],
       "rank": 13
     },
     {
-      "id": "17b39aef7bf7",
-      "term": "明年稳楼市方向明确",
-      "normalized": "明年稳楼市方向明确",
-      "score": 88.4,
-      "heatLabel": "3760.0 万",
-      "category": "财经商业",
-      "explanation": "该话题进入头条热榜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "id": "65a4b6eed6b7",
+      "term": "中方回应中日领导人在G20简短交谈",
+      "normalized": "中方回应中日领导人在g20简短交谈",
+      "score": 89.2,
+      "heatLabel": "723.2 万",
+      "category": "国际时事",
+      "explanation": "12月16日，外交部发言人郭嘉昆就中日领导人在G20峰会期间简短交谈一事作出回应。他表示，中方关于中日关系的立场是明确的。关于中美元首互动，中方已经发布了有关消息稿，我没有要补充的信息。",
       "explanationBasis": "source",
-      "whyTrending": "位列头条热榜第 2 名，处于当前榜单最前列。 公开热度为 3760.0 万。",
+      "whyTrending": "当前位列百度热搜第 7 名。 公开热度为 723.2 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -498,27 +507,27 @@
       ],
       "sources": [
         {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "明年稳楼市方向明确",
-          "url": "https://www.toutiao.com/trending/7719515042449722943/",
-          "rank": 2,
-          "excerpt": "",
-          "hotness": "3760.0 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "中方回应中日领导人在G20简短交谈",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B8%AD%E6%97%A5%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%9C%A8G20%E7%AE%80%E7%9F%AD%E4%BA%A4%E8%B0%88",
+          "rank": 7,
+          "excerpt": "12月16日，外交部发言人郭嘉昆就中日领导人在G20峰会期间简短交谈一事作出回应。他表示，中方关于中日关系的立场是明确的。关于中美元首互动，中方已经发布了有关消息稿，我没有要补充的信息。",
+          "hotness": "723.2 万"
         }
       ],
       "rank": 14
     },
     {
-      "id": "c62f79e3b20c",
-      "term": "娜然不和宾客握手霍启山头都大了",
-      "normalized": "娜然不和宾客握手霍启山头都大了",
-      "score": 87.4,
-      "heatLabel": "16.4 万",
+      "id": "5101f26d0c59",
+      "term": "国剧盛典红毯",
+      "normalized": "国剧盛典红毯",
+      "score": 89.1,
+      "heatLabel": "32.7 万",
       "category": "其他",
-      "explanation": "该话题进入微博热搜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入微博热搜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 6 名。 公开热度为 16.4 万。",
+      "whyTrending": "当前位列微博热搜第 5 名。 公开热度为 32.7 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -531,25 +540,25 @@
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "娜然不和宾客握手霍启山头都大了",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%A8%9C%E7%84%B6%E4%B8%8D%E5%92%8C%E5%AE%BE%E5%AE%A2%E6%8F%A1%E6%89%8B%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A4%B4%E9%83%BD%E5%A4%A7%E4%BA%86%23",
-          "rank": 6,
-          "excerpt": "热搜标记：热",
-          "hotness": "16.4 万"
+          "title": "国剧盛典红毯",
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%89%A7%E7%9B%9B%E5%85%B8%E7%BA%A2%E6%AF%AF",
+          "rank": 5,
+          "excerpt": "热搜标记：",
+          "hotness": "32.7 万"
         }
       ],
       "rank": 15
     },
     {
-      "id": "90dc00c38f97",
-      "term": "武汉市委组织部发布最新通知",
-      "normalized": "武汉市委组织部发布最新通知",
-      "score": 87.4,
-      "heatLabel": "713.6 万",
-      "category": "生活健康",
-      "explanation": "12月15日，武汉市委组织部发布通知，要求在防范应对低温雨雪冰冻天气中充分发挥基层党组织和党员作用。近日，武汉市迎来低温雨雪冰冻天气，致灾风险高，通知要求各级领导干部扛牢责任、靠前指挥，基层党组织迅速行动、守护群众生命财产安全，广大党员冲锋在前，全力保障城市运行有序。",
+      "id": "6a44c3bb06b1",
+      "term": "高市被提醒想想蘑菇云下曾发生过啥",
+      "normalized": "高市被提醒想想蘑菇云下曾发生过啥",
+      "score": 88.4,
+      "heatLabel": "2294.4 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 8 名。 公开热度为 713.6 万。",
+      "whyTrending": "位列头条热榜第 2 名，处于当前榜单最前列。 公开热度为 2294.4 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -560,27 +569,27 @@
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "武汉市委组织部发布最新通知",
-          "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E5%B8%82%E5%A7%94%E7%BB%84%E7%BB%87%E9%83%A8%E5%8F%91%E5%B8%83%E6%9C%80%E6%96%B0%E9%80%9A%E7%9F%A5",
-          "rank": 8,
-          "excerpt": "12月15日，武汉市委组织部发布通知，要求在防范应对低温雨雪冰冻天气中充分发挥基层党组织和党员作用。近日，武汉市迎来低温雨雪冰冻天气，致灾风险高，通知要求各级领导干部扛牢责任、靠前指挥，基层党组织迅速行动、守护群众生命财产安全，广大党员冲锋在前，全力保障城市运行有序。",
-          "hotness": "713.6 万"
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "高市被提醒想想蘑菇云下曾发生过啥",
+          "url": "https://www.toutiao.com/trending/7719428126085877284/",
+          "rank": 2,
+          "excerpt": "",
+          "hotness": "2294.4 万"
         }
       ],
       "rank": 16
     },
     {
-      "id": "db32f7c13a53",
-      "term": "回顾展望G20贸易投资",
-      "normalized": "回顾展望g20贸易投资",
-      "score": 86.8,
-      "heatLabel": "3402.2 万",
+      "id": "4bc4ffcb422c",
+      "term": "贾冰路人缘",
+      "normalized": "贾冰路人缘",
+      "score": 87.4,
+      "heatLabel": "31.3 万",
       "category": "其他",
-      "explanation": "该话题进入头条热榜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入微博热搜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "位列头条热榜第 3 名，处于当前榜单最前列。 公开热度为 3402.2 万。",
+      "whyTrending": "当前位列微博热搜第 6 名。 公开热度为 31.3 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -591,27 +600,27 @@
       ],
       "sources": [
         {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "回顾展望G20贸易投资",
-          "url": "https://www.toutiao.com/trending/7719364686739177535/",
-          "rank": 3,
-          "excerpt": "",
-          "hotness": "3402.2 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "贾冰路人缘",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E5%86%B0%E8%B7%AF%E4%BA%BA%E7%BC%98%23",
+          "rank": 6,
+          "excerpt": "热搜标记：新",
+          "hotness": "31.3 万"
         }
       ],
       "rank": 17
     },
     {
-      "id": "b8b0f1e71e31",
-      "term": "井柏然没有否认有老婆",
-      "normalized": "井柏然没有否认有老婆",
-      "score": 85.6,
-      "heatLabel": "16.3 万",
+      "id": "99afb74b8cc4",
+      "term": "全国用电突破历史 电力供应平稳",
+      "normalized": "全国用电突破历史电力供应平稳",
+      "score": 86.8,
+      "heatLabel": "2076.1 万",
       "category": "其他",
-      "explanation": "该话题进入微博热搜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入头条热榜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 7 名。 公开热度为 16.3 万。",
+      "whyTrending": "位列头条热榜第 3 名，处于当前榜单最前列。 公开热度为 2076.1 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -622,27 +631,27 @@
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "井柏然没有否认有老婆",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%95%E6%9F%8F%E7%84%B6%E6%B2%A1%E6%9C%89%E5%90%A6%E8%AE%A4%E6%9C%89%E8%80%81%E5%A9%86%23",
-          "rank": 7,
-          "excerpt": "热搜标记：热",
-          "hotness": "16.3 万"
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "全国用电突破历史 电力供应平稳",
+          "url": "https://www.toutiao.com/trending/7719493004612157481/",
+          "rank": 3,
+          "excerpt": "",
+          "hotness": "2076.1 万"
         }
       ],
       "rank": 18
     },
     {
-      "id": "3e2a7a3d8c11",
-      "term": "各方物资持续运抵会宁地震灾区",
-      "normalized": "各方物资持续运抵会宁地震灾区",
+      "id": "703a23c12d55",
+      "term": "10字辞职信女教师现状",
+      "normalized": "10字辞职信女教师现状",
       "score": 85.6,
-      "heatLabel": "704.0 万",
-      "category": "社会民生",
-      "explanation": "甘肃省白银市会宁县发生5.8级地震后，各方力量紧急驰援地震灾区。中央救灾物资、社会各界捐赠物资源源不断运抵震区，把温暖送到受灾群众手中。",
+      "heatLabel": "29.6 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 9 名。 公开热度为 704.0 万。",
+      "whyTrending": "当前位列微博热搜第 7 名。 公开热度为 29.6 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -653,27 +662,27 @@
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "各方物资持续运抵会宁地震灾区",
-          "url": "https://www.baidu.com/s?wd=%E5%90%84%E6%96%B9%E7%89%A9%E8%B5%84%E6%8C%81%E7%BB%AD%E8%BF%90%E6%8A%B5%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA",
-          "rank": 9,
-          "excerpt": "甘肃省白银市会宁县发生5.8级地震后，各方力量紧急驰援地震灾区。中央救灾物资、社会各界捐赠物资源源不断运抵震区，把温暖送到受灾群众手中。",
-          "hotness": "704.0 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "10字辞职信女教师现状",
+          "url": "https://s.weibo.com/weibo?q=%2310%E5%AD%97%E8%BE%9E%E8%81%8C%E4%BF%A1%E5%A5%B3%E6%95%99%E5%B8%88%E7%8E%B0%E7%8A%B6%23",
+          "rank": 7,
+          "excerpt": "热搜标记：",
+          "hotness": "29.6 万"
         }
       ],
       "rank": 19
     },
     {
-      "id": "fa843ba18cf0",
-      "term": "高市早苗求见特朗普为何被拒",
-      "normalized": "高市早苗求见特朗普为何被拒",
-      "score": 85.1,
-      "heatLabel": "3078.4 万",
-      "category": "其他",
-      "explanation": "该话题进入头条热榜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "id": "eb2ed0bf000e",
+      "term": "G20经贸合作在全球形成良好示范效应",
+      "normalized": "g20经贸合作在全球形成良好示范效应",
+      "score": 85.6,
+      "heatLabel": "704.6 万",
+      "category": "财经商业",
+      "explanation": "商务部国际司负责人说，G20贸易投资工作组成立以来，为G20经贸合作贡献了丰硕成果，在全球范围形成了良好的示范效应。当前，G20既面临全球经济疲软、地缘冲突和贸易碎片化等考验，也迎来科技创新和产业革命所催生的多重机遇。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列头条热榜第 4 名。 公开热度为 3078.4 万。",
+      "whyTrending": "当前位列百度热搜第 9 名。 公开热度为 704.6 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -684,27 +693,27 @@
       ],
       "sources": [
         {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "高市早苗求见特朗普为何被拒",
-          "url": "https://www.toutiao.com/trending/7719141459600916507/",
-          "rank": 4,
-          "excerpt": "",
-          "hotness": "3078.4 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "G20经贸合作在全球形成良好示范效应",
+          "url": "https://www.baidu.com/s?wd=G20%E7%BB%8F%E8%B4%B8%E5%90%88%E4%BD%9C%E5%9C%A8%E5%85%A8%E7%90%83%E5%BD%A2%E6%88%90%E8%89%AF%E5%A5%BD%E7%A4%BA%E8%8C%83%E6%95%88%E5%BA%94",
+          "rank": 9,
+          "excerpt": "商务部国际司负责人说，G20贸易投资工作组成立以来，为G20经贸合作贡献了丰硕成果，在全球范围形成了良好的示范效应。当前，G20既面临全球经济疲软、地缘冲突和贸易碎片化等考验，也迎来科技创新和产业革命所催生的多重机遇。",
+          "hotness": "704.6 万"
         }
       ],
       "rank": 20
     },
     {
-      "id": "c106b9e67f39",
-      "term": "复联5口碑堪比黑暗骑士",
-      "normalized": "复联5口碑堪比黑暗骑士",
-      "score": 83.9,
-      "heatLabel": "16.2 万",
+      "id": "05e8c5a0fb2a",
+      "term": "湖北5地积雪深度突破12月极值",
+      "normalized": "湖北5地积雪深度突破12月极值",
+      "score": 85.1,
+      "heatLabel": "1878.5 万",
       "category": "其他",
-      "explanation": "该话题进入微博热搜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入头条热榜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 8 名。 公开热度为 16.2 万。",
+      "whyTrending": "当前位列头条热榜第 4 名。 公开热度为 1878.5 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -715,151 +724,27 @@
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "复联5口碑堪比黑暗骑士",
-          "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E5%A0%AA%E6%AF%94%E9%BB%91%E6%9A%97%E9%AA%91%E5%A3%AB",
-          "rank": 8,
-          "excerpt": "热搜标记：",
-          "hotness": "16.2 万"
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "湖北5地积雪深度突破12月极值",
+          "url": "https://www.toutiao.com/trending/7719070694487572499/",
+          "rank": 4,
+          "excerpt": "",
+          "hotness": "1878.5 万"
         }
       ],
       "rank": 21
     },
     {
-      "id": "50c0543405ec",
-      "term": "2026年贺岁档票房破8亿元",
-      "normalized": "2026年贺岁档票房破8亿元",
-      "score": 83.8,
-      "heatLabel": "694.8 万",
-      "category": "文娱体育",
-      "explanation": "截至12月15日19时，2026年度电影总票房超330亿元，贺岁档票房破8亿元，观影人次超千万、放映场次超800万场。今年贺岁档集结超70部中外影片，供给全面扩容。国产片多点开花，进口片《复仇者联盟5》等接力补位，全国多地影院热度全开。",
-      "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 10 名。 公开热度为 694.8 万。",
-      "status": "new",
-      "rankDelta": null,
-      "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
-      "appearanceCount": 1,
-      "history": [
-        "2026-12-16"
-      ],
-      "sources": [
-        {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "2026年贺岁档票房破8亿元",
-          "url": "https://www.baidu.com/s?wd=2026%E5%B9%B4%E8%B4%BA%E5%B2%81%E6%A1%A3%E7%A5%A8%E6%88%BF%E7%A0%B48%E4%BA%BF%E5%85%83",
-          "rank": 10,
-          "excerpt": "截至12月15日19时，2026年度电影总票房超330亿元，贺岁档票房破8亿元，观影人次超千万、放映场次超800万场。今年贺岁档集结超70部中外影片，供给全面扩容。国产片多点开花，进口片《复仇者联盟5》等接力补位，全国多地影院热度全开。",
-          "hotness": "694.8 万"
-        }
-      ],
-      "rank": 22
-    },
-    {
-      "id": "6ec5a705a16c",
-      "term": "男子肝功能正常却查出肝癌晚期",
-      "normalized": "男子肝功能正常却查出肝癌晚期",
-      "score": 83.5,
-      "heatLabel": "2785.5 万",
+      "id": "53f4fa696b35",
+      "term": "复联5下线角色",
+      "normalized": "复联5下线角色",
+      "score": 83.9,
+      "heatLabel": "29.4 万",
       "category": "其他",
-      "explanation": "该话题进入头条热榜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入微博热搜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列头条热榜第 5 名。 公开热度为 2785.5 万。",
-      "status": "new",
-      "rankDelta": null,
-      "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
-      "appearanceCount": 1,
-      "history": [
-        "2026-12-16"
-      ],
-      "sources": [
-        {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "男子肝功能正常却查出肝癌晚期",
-          "url": "https://www.toutiao.com/trending/7719475010679472667/",
-          "rank": 5,
-          "excerpt": "",
-          "hotness": "2785.5 万"
-        }
-      ],
-      "rank": 23
-    },
-    {
-      "id": "07eadd636379",
-      "term": "这些降雪天气相关信息都是假的",
-      "normalized": "这些降雪天气相关信息都是假的",
-      "score": 82.0,
-      "heatLabel": "685.4 万",
-      "category": "文娱体育",
-      "explanation": "降雪季多条不实雪景视频流传，有人拼接素材、翻炒旧视频，还有APP夸张预报暴雪。气象部门提醒：天气信息以官方发布为准。",
-      "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 11 名。 公开热度为 685.4 万。",
-      "status": "new",
-      "rankDelta": null,
-      "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
-      "appearanceCount": 1,
-      "history": [
-        "2026-12-16"
-      ],
-      "sources": [
-        {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "这些降雪天气相关信息都是假的",
-          "url": "https://www.baidu.com/s?wd=%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84",
-          "rank": 11,
-          "excerpt": "降雪季多条不实雪景视频流传，有人拼接素材、翻炒旧视频，还有APP夸张预报暴雪。气象部门提醒：天气信息以官方发布为准。",
-          "hotness": "685.4 万"
-        }
-      ],
-      "rank": 24
-    },
-    {
-      "id": "a6d98e70bf99",
-      "term": "国防部：日本公然撕下和平假面",
-      "normalized": "国防部日本公然撕下和平假面",
-      "score": 81.9,
-      "heatLabel": "2520.4 万",
-      "category": "国际时事",
-      "explanation": "该话题进入头条热榜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
-      "explanationBasis": "source",
-      "whyTrending": "当前位列头条热榜第 6 名。 公开热度为 2520.4 万。",
-      "status": "new",
-      "rankDelta": null,
-      "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
-      "appearanceCount": 1,
-      "history": [
-        "2026-12-16"
-      ],
-      "sources": [
-        {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "国防部：日本公然撕下和平假面",
-          "url": "https://www.toutiao.com/trending/7719431527922532902/",
-          "rank": 6,
-          "excerpt": "",
-          "hotness": "2520.4 万"
-        }
-      ],
-      "rank": 25
-    },
-    {
-      "id": "708b8ecb8152",
-      "term": "G20",
-      "normalized": "g20",
-      "score": 80.4,
-      "heatLabel": "16.1 万",
-      "category": "其他",
-      "explanation": "该话题进入微博热搜第 10 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
-      "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 10 名。 公开热度为 16.1 万。",
+      "whyTrending": "当前位列微博热搜第 8 名。 公开热度为 29.4 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -872,56 +757,25 @@
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "G20",
-          "url": "https://s.weibo.com/weibo?q=%23G20%23",
-          "rank": 10,
+          "title": "复联5下线角色",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%8D%E8%81%945%E4%B8%8B%E7%BA%BF%E8%A7%92%E8%89%B2%23",
+          "rank": 8,
           "excerpt": "热搜标记：",
-          "hotness": "16.1 万"
+          "hotness": "29.4 万"
         }
       ],
-      "rank": 26
+      "rank": 22
     },
     {
-      "id": "6baf3f9fc54c",
-      "term": "男子自制空调房放羊一觉睡丢107只羊",
-      "normalized": "男子自制空调房放羊一觉睡丢107只羊",
-      "score": 80.3,
-      "heatLabel": "2280.5 万",
-      "category": "其他",
-      "explanation": "该话题进入头条热榜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
-      "explanationBasis": "source",
-      "whyTrending": "当前位列头条热榜第 7 名。 公开热度为 2280.5 万。",
-      "status": "new",
-      "rankDelta": null,
-      "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
-      "appearanceCount": 1,
-      "history": [
-        "2026-12-16"
-      ],
-      "sources": [
-        {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "男子自制空调房放羊一觉睡丢107只羊",
-          "url": "https://www.toutiao.com/trending/7719340234047111718/",
-          "rank": 7,
-          "excerpt": "",
-          "hotness": "2280.5 万"
-        }
-      ],
-      "rank": 27
-    },
-    {
-      "id": "7dec93a5a274",
-      "term": "花80元打车只送2瓶水暗藏猫腻",
-      "normalized": "花80元打车只送2瓶水暗藏猫腻",
-      "score": 80.2,
-      "heatLabel": "675.5 万",
+      "id": "091a0362b4c9",
+      "term": "雪天有人点外卖存负罪感 外卖员回应",
+      "normalized": "雪天有人点外卖存负罪感外卖员回应",
+      "score": 83.8,
+      "heatLabel": "694.9 万",
       "category": "社会民生",
-      "explanation": "10月17日，上海一网约车司机接80元运水订单起疑报警，警方查出藏于纸巾内的19张涉诈电话卡，7名办卡人被处罚。同月，重庆陈女士陷“假军官”炒黄金连环骗局，不仅被骗4万还沦为洗钱工具，被警方及时拦截买黄金并暂扣涉案财物。",
+      "explanation": "近日，有网友称雪天点外卖有“负罪感” ，呼吁少下单。配送员：想挣钱，希望多点。专家：有负罪感可以打赏红包。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 12 名。 公开热度为 675.5 万。",
+      "whyTrending": "当前位列百度热搜第 10 名。 公开热度为 694.9 万。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -934,11 +788,166 @@
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "花80元打车只送2瓶水暗藏猫腻",
-          "url": "https://www.baidu.com/s?wd=%E8%8A%B180%E5%85%83%E6%89%93%E8%BD%A6%E5%8F%AA%E9%80%812%E7%93%B6%E6%B0%B4%E6%9A%97%E8%97%8F%E7%8C%AB%E8%85%BB",
-          "rank": 12,
-          "excerpt": "10月17日，上海一网约车司机接80元运水订单起疑报警，警方查出藏于纸巾内的19张涉诈电话卡，7名办卡人被处罚。同月，重庆陈女士陷“假军官”炒黄金连环骗局，不仅被骗4万还沦为洗钱工具，被警方及时拦截买黄金并暂扣涉案财物。",
-          "hotness": "675.5 万"
+          "title": "雪天有人点外卖存负罪感 外卖员回应",
+          "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%A4%A9%E6%9C%89%E4%BA%BA%E7%82%B9%E5%A4%96%E5%8D%96%E5%AD%98%E8%B4%9F%E7%BD%AA%E6%84%9F+%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94",
+          "rank": 10,
+          "excerpt": "近日，有网友称雪天点外卖有“负罪感” ，呼吁少下单。配送员：想挣钱，希望多点。专家：有负罪感可以打赏红包。",
+          "hotness": "694.9 万"
+        }
+      ],
+      "rank": 23
+    },
+    {
+      "id": "65cebe815dc6",
+      "term": "高市G20合影站最后让日网民破防",
+      "normalized": "高市g20合影站最后让日网民破防",
+      "score": 83.5,
+      "heatLabel": "1699.7 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 5 名。 公开热度为 1699.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-16"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "高市G20合影站最后让日网民破防",
+          "url": "https://www.toutiao.com/trending/7718718197394997311/",
+          "rank": 5,
+          "excerpt": "热榜标签：hot",
+          "hotness": "1699.7 万"
+        }
+      ],
+      "rank": 24
+    },
+    {
+      "id": "51311af62b40",
+      "term": "苏翊鸣夸全红婵滑雪有天赋",
+      "normalized": "苏翊鸣夸全红婵滑雪有天赋",
+      "score": 82.2,
+      "heatLabel": "28.8 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 9 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 9 名。 公开热度为 28.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-16"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "苏翊鸣夸全红婵滑雪有天赋",
+          "url": "https://s.weibo.com/weibo?q=%E8%8B%8F%E7%BF%8A%E9%B8%A3%E5%A4%B8%E5%85%A8%E7%BA%A2%E5%A9%B5%E6%BB%91%E9%9B%AA%E6%9C%89%E5%A4%A9%E8%B5%8B",
+          "rank": 9,
+          "excerpt": "热搜标记：",
+          "hotness": "28.8 万"
+        }
+      ],
+      "rank": 25
+    },
+    {
+      "id": "b041fb1e8560",
+      "term": "网传“河南濮阳地震”不实",
+      "normalized": "网传河南濮阳地震不实",
+      "score": 82.0,
+      "heatLabel": "685.6 万",
+      "category": "其他",
+      "explanation": "近日，网传“河南濮阳地震”引发关注。经属地防震减灾部门核实，12月9日及14日0时至15日8时，濮阳市未发生地震，网传内容均为谣言。网民冯某在无事实依据下编造发布虚假信息，已被属地公安部门依法予以行政处罚。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 11 名。 公开热度为 685.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-16"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "网传“河南濮阳地震”不实",
+          "url": "https://www.baidu.com/s?wd=%E7%BD%91%E4%BC%A0%E2%80%9C%E6%B2%B3%E5%8D%97%E6%BF%AE%E9%98%B3%E5%9C%B0%E9%9C%87%E2%80%9D%E4%B8%8D%E5%AE%9E",
+          "rank": 11,
+          "excerpt": "近日，网传“河南濮阳地震”引发关注。经属地防震减灾部门核实，12月9日及14日0时至15日8时，濮阳市未发生地震，网传内容均为谣言。网民冯某在无事实依据下编造发布虚假信息，已被属地公安部门依法予以行政处罚。",
+          "hotness": "685.6 万"
+        }
+      ],
+      "rank": 26
+    },
+    {
+      "id": "b0ae04c92130",
+      "term": "2027跨年晚会阵容",
+      "normalized": "2027跨年晚会阵容",
+      "score": 80.4,
+      "heatLabel": "28.6 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 10 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 10 名。 公开热度为 28.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-16"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "2027跨年晚会阵容",
+          "url": "https://s.weibo.com/weibo?q=%232027%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E9%98%B5%E5%AE%B9%23",
+          "rank": 10,
+          "excerpt": "热搜标记：新",
+          "hotness": "28.6 万"
+        }
+      ],
+      "rank": 27
+    },
+    {
+      "id": "a840d7eaedb8",
+      "term": "龙餐馆进入奥斯卡国际影片短名单",
+      "normalized": "龙餐馆进入奥斯卡国际影片短名单",
+      "score": 80.3,
+      "heatLabel": "1391.6 万",
+      "category": "国际时事",
+      "explanation": "该话题进入头条热榜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 7 名。 公开热度为 1391.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-16"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "龙餐馆进入奥斯卡国际影片短名单",
+          "url": "https://www.toutiao.com/trending/7718940349326131236/",
+          "rank": 7,
+          "excerpt": "",
+          "hotness": "1391.6 万"
         }
       ],
       "rank": 28
@@ -948,11 +957,11 @@
       "term": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
       "normalized": "b站热度年度总结年度套娃2026",
       "score": 72.0,
-      "heatLabel": "240.0 万 播放",
+      "heatLabel": "266.9 万 播放",
       "category": "科技数码",
       "explanation": "UP 主：高坂大芥末。恭喜你发现b站隐藏功能~ 做年度套娃的第八年，今年的热闹程度一半是AI，一半是夺冠，所以视频的数量和时长都远超前几年，累死...烧了五位数的积分，AE崩溃了无数次，但是看着这一年无比伟大的时间线，屏幕前的我也由衷感到喜悦，熙熙攘攘的2026，我大概一辈子也不会忘记你了。 最后，希望这有限的14分钟能给你带来无限的快乐，我在2027年等着你★。",
       "explanationBasis": "source",
-      "whyTrending": "位列B 站热门第 1 名，处于当前榜单最前列。 公开热度为 240.0 万 播放。",
+      "whyTrending": "位列B 站热门第 1 名，处于当前榜单最前列。 公开热度为 266.9 万 播放。",
       "status": "new",
       "rankDelta": null,
       "firstSeen": "2026-12-16",
@@ -969,39 +978,38 @@
           "url": "https://b23.tv/BV1qPCFzQEBR",
           "rank": 1,
           "excerpt": "UP 主：高坂大芥末。恭喜你发现b站隐藏功能~ 做年度套娃的第八年，今年的热闹程度一半是AI，一半是夺冠，所以视频的数量和时长都远超前几年，累死...烧了五位数的积分，AE崩溃了无数次，但是看着这一年无比伟大的时间线，屏幕前的我也由衷感到喜悦，熙熙攘攘的2026，我大概一辈子也不会忘记你了。 最后，希望这有限的14分钟能给你带来无限的快乐，我在2027年等着你★",
-          "hotness": "240.0 万 播放"
+          "hotness": "266.9 万 播放"
         }
       ],
       "rank": 29
     },
     {
-      "id": "f2bc8b798f80",
-      "term": "第十三个南京大屠杀死难者国家公祭日，请留一分钟",
-      "normalized": "第十三个南京大屠杀死难者国家公祭日请留一分钟",
+      "id": "fb1adb28ee9b",
+      "term": "《原神》角色预告-「安娜丝塔夏：破晓」",
+      "normalized": "原神角色预告安娜丝塔夏破晓",
       "score": 70.7,
-      "heatLabel": "125.1 万 播放",
-      "category": "文娱体育",
-      "explanation": "UP 主：新华社。第十三个南京大屠杀死难者国家公祭日，请留一分钟。以国之名祀我殇胞！铭记历史是为了更好走向未来，我们永远不会忘记！ 视频：黄培锋、容晨芮（实习）、刘子嘉（实习） 编导：庄云凯、黄康懿。",
+      "heatLabel": "277.5 万 播放",
+      "category": "科技数码",
+      "explanation": "UP 主：原神。黑夜啊！习惯了无边的苦寂，可还记得极星的光！ 演唱：polnalyubvi 中文CV： 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496。",
       "explanationBasis": "source",
-      "whyTrending": "位列B 站热门第 2 名，处于当前榜单最前列。 公开热度为 125.1 万 播放。",
-      "status": "returning",
+      "whyTrending": "位列B 站热门第 2 名，处于当前榜单最前列。 公开热度为 277.5 万 播放。",
+      "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-14",
+      "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
-      "appearanceCount": 2,
+      "appearanceCount": 1,
       "history": [
-        "2026-12-14",
         "2026-12-16"
       ],
       "sources": [
         {
           "id": "bilibili",
           "name": "B 站热门",
-          "title": "第十三个南京大屠杀死难者国家公祭日，请留一分钟",
-          "url": "https://b23.tv/BV1pTyAz3EHY",
+          "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
+          "url": "https://b23.tv/BV1JGCQzMECs",
           "rank": 2,
-          "excerpt": "UP 主：新华社。第十三个南京大屠杀死难者国家公祭日，请留一分钟。以国之名祀我殇胞！铭记历史是为了更好走向未来，我们永远不会忘记！ 视频：黄培锋、容晨芮（实习）、刘子嘉（实习） 编导：庄云凯、黄康懿",
-          "hotness": "125.1 万 播放"
+          "excerpt": "UP 主：原神。黑夜啊！习惯了无边的苦寂，可还记得极星的光！ 演唱：polnalyubvi 中文CV： 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+          "hotness": "277.5 万 播放"
         }
       ],
       "rank": 30
