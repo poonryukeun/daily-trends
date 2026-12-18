@@ -1,0 +1,1074 @@
+{
+  "version": 1,
+  "edition": "2026-12-18",
+  "generatedAt": "2026-12-18T11:49:36+08:00",
+  "nextUpdateAt": "2026-12-19T08:00:00+08:00",
+  "timeZone": "Asia/Singapore",
+  "isDemo": false,
+  "summary": {
+    "topicCount": 32,
+    "sourceCount": 5,
+    "newCount": 30,
+    "ongoingCount": 2,
+    "newSourceCount": 4
+  },
+  "explanation": {
+    "mode": "source",
+    "aiUpdated": 0,
+    "note": "部分或全部解释已自动回退到公开摘要；AI 整理错误：Expecting value: line 1 column 1 (char 0)"
+  },
+  "sources": [
+    {
+      "id": "baidu",
+      "name": "百度热搜",
+      "description": "综合搜索热度与新闻摘要",
+      "status": "ok",
+      "itemCount": 12,
+      "checkedAt": "2026-12-18T11:49:36+08:00",
+      "error": ""
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "description": "公开讨论与实时话题",
+      "status": "ok",
+      "itemCount": 12,
+      "checkedAt": "2026-12-18T11:49:38+08:00",
+      "error": ""
+    },
+    {
+      "id": "toutiao",
+      "name": "头条热榜",
+      "description": "新闻事件与大众关注",
+      "status": "ok",
+      "itemCount": 10,
+      "checkedAt": "2026-12-18T11:49:39+08:00",
+      "error": ""
+    },
+    {
+      "id": "bilibili",
+      "name": "B 站热门",
+      "description": "视频内容与年轻用户兴趣",
+      "status": "ok",
+      "itemCount": 6,
+      "checkedAt": "2026-12-18T11:49:40+08:00",
+      "error": ""
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书推荐",
+      "description": "公开笔记与生活方式趋势",
+      "status": "cached",
+      "itemCount": 6,
+      "checkedAt": "2026-12-18T11:49:41+08:00",
+      "error": "实时读取不可用，使用最近缓存：OpenCLI 未安装；需要现有 Chrome 小红书会话",
+      "cacheFetchedAt": "2026-12-10T17:04:09+08:00"
+    }
+  ],
+  "topics": [
+    {
+      "id": "76ed8ceb04ef",
+      "term": "今冬首个暴雪橙色预警来了",
+      "normalized": "今冬首个暴雪橙色预警来了",
+      "score": 100.0,
+      "heatLabel": "781.0 万",
+      "category": "其他",
+      "explanation": "12月18日10时，中央气象台发布今冬首个暴雪橙色预警。预计18日14时至19日14时，安徽、湖北、湖南、江西等多地将有大到暴雪，局地特大暴雪，新增积雪深度5至15厘米。受冷空气和雨雪影响，21日前多地气温下降4至8℃，局地降温10℃以上并维持低温状态。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 1 名，处于当前榜单最前列。 公开热度为 781.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "今冬首个暴雪橙色预警来了",
+          "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%86%AC%E9%A6%96%E4%B8%AA%E6%9A%B4%E9%9B%AA%E6%A9%99%E8%89%B2%E9%A2%84%E8%AD%A6%E6%9D%A5%E4%BA%86",
+          "rank": 1,
+          "excerpt": "12月18日10时，中央气象台发布今冬首个暴雪橙色预警。预计18日14时至19日14时，安徽、湖北、湖南、江西等多地将有大到暴雪，局地特大暴雪，新增积雪深度5至15厘米。受冷空气和雨雪影响，21日前多地气温下降4至8℃，局地降温10℃以上并维持低温状态。",
+          "hotness": "781.0 万"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "id": "5d11909e961c",
+      "term": "癌症疫苗再传捷报",
+      "normalized": "癌症疫苗再传捷报",
+      "score": 98.2,
+      "heatLabel": "771.4 万",
+      "category": "国际时事",
+      "explanation": "12月17日，美国默沙东与莫德纳联合宣布，双方共同开发的个体化mRNA癌症疫苗intismeran autogene（研发代号V940），与帕博利珠单抗联合使用，在针对高风险肌层浸润性尿路上皮癌患者的II期临床试验中取得积极进展，达到预设的临床项目扩展标准。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 2 名，处于当前榜单最前列。 公开热度为 771.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "癌症疫苗再传捷报",
+          "url": "https://www.baidu.com/s?wd=%E7%99%8C%E7%97%87%E7%96%AB%E8%8B%97%E5%86%8D%E4%BC%A0%E6%8D%B7%E6%8A%A5",
+          "rank": 2,
+          "excerpt": "12月17日，美国默沙东与莫德纳联合宣布，双方共同开发的个体化mRNA癌症疫苗intismeran autogene（研发代号V940），与帕博利珠单抗联合使用，在针对高风险肌层浸润性尿路上皮癌患者的II期临床试验中取得积极进展，达到预设的临床项目扩展标准。",
+          "hotness": "771.4 万"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "id": "d6c9c796139f",
+      "term": "“看不见的技术”如何赋能多领域",
+      "normalized": "看不见的技术如何赋能多领域",
+      "score": 96.4,
+      "heatLabel": "761.7 万",
+      "category": "其他",
+      "explanation": "提到“核”，很多人第一反应是核电站、核辐射。但近日，出台了一份重磅的《核技术应用产业发展指导意见》，这个《意见》讲的是另一类“核”——非动力核技术。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 3 名，处于当前榜单最前列。 公开热度为 761.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "“看不见的技术”如何赋能多领域",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%8A%80%E6%9C%AF%E2%80%9D%E5%A6%82%E4%BD%95%E8%B5%8B%E8%83%BD%E5%A4%9A%E9%A2%86%E5%9F%9F",
+          "rank": 3,
+          "excerpt": "提到“核”，很多人第一反应是核电站、核辐射。但近日，出台了一份重磅的《核技术应用产业发展指导意见》，这个《意见》讲的是另一类“核”——非动力核技术。",
+          "hotness": "761.7 万"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "id": "14bd6f0b07f7",
+      "term": "字节TikTok被欧盟罚137亿",
+      "normalized": "字节tiktok被欧盟罚137亿",
+      "score": 96.0,
+      "heatLabel": "172.0 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 1 名，处于当前榜单最前列。 公开热度为 172.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "字节TikTok被欧盟罚137亿",
+          "url": "https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82TikTok%E8%A2%AB%E6%AC%A7%E7%9B%9F%E7%BD%9A137%E4%BA%BF",
+          "rank": 1,
+          "excerpt": "热搜标记：热",
+          "hotness": "172.0 万"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "id": "dec03c190e88",
+      "term": "男子多次开房 每次拆一根内存条",
+      "normalized": "男子多次开房每次拆一根内存条",
+      "score": 94.6,
+      "heatLabel": "752.4 万",
+      "category": "社会民生",
+      "explanation": "近日，湖北宜城一男子多次入住电竞酒店，每次只拆走一根电脑内存条，趁电脑仍能正常使用掩人耳目，先后在3家酒店盗走70余根内存条，转卖获利4万余元，已被警方刑拘。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 4 名。 公开热度为 752.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "男子多次开房 每次拆一根内存条",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%A4%9A%E6%AC%A1%E5%BC%80%E6%88%BF+%E6%AF%8F%E6%AC%A1%E6%8B%86%E4%B8%80%E6%A0%B9%E5%86%85%E5%AD%98%E6%9D%A1",
+          "rank": 4,
+          "excerpt": "近日，湖北宜城一男子多次入住电竞酒店，每次只拆走一根电脑内存条，趁电脑仍能正常使用掩人耳目，先后在3家酒店盗走70余根内存条，转卖获利4万余元，已被警方刑拘。",
+          "hotness": "752.4 万"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "id": "7c1417a5d1d3",
+      "term": "库迪门店回应女生向服务员泼咖啡",
+      "normalized": "库迪门店回应女生向服务员泼咖啡",
+      "score": 94.3,
+      "heatLabel": "90.9 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 2 名，处于当前榜单最前列。 公开热度为 90.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "库迪门店回应女生向服务员泼咖啡",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BA%93%E8%BF%AA%E9%97%A8%E5%BA%97%E5%9B%9E%E5%BA%94%E5%A5%B3%E7%94%9F%E5%90%91%E6%9C%8D%E5%8A%A1%E5%91%98%E6%B3%BC%E5%92%96%E5%95%A1%23",
+          "rank": 2,
+          "excerpt": "热搜标记：新",
+          "hotness": "90.9 万"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "id": "be7702b9079b",
+      "term": "手机出现这行字 马上拔卡",
+      "normalized": "手机出现这行字马上拔卡",
+      "score": 92.8,
+      "heatLabel": "742.7 万",
+      "category": "科技数码",
+      "explanation": "若手机出现“正在对接会议中心网络请勿触碰手机屏幕”字样，说明骗子正远程操控手机。在连关机都关不了的情况下，用户应牢记三步操作以应对：立刻拔掉SIM卡，直接拔掉路由器、切断WiFi，挂失您所有的银行卡。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 5 名。 公开热度为 742.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "手机出现这行字 马上拔卡",
+          "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97+%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1",
+          "rank": 5,
+          "excerpt": "若手机出现“正在对接会议中心网络请勿触碰手机屏幕”字样，说明骗子正远程操控手机。在连关机都关不了的情况下，用户应牢记三步操作以应对：立刻拔掉SIM卡，直接拔掉路由器、切断WiFi，挂失您所有的银行卡。",
+          "hotness": "742.7 万"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "id": "5cc3fb1388fc",
+      "term": "塑造合作共赢新格局",
+      "normalized": "塑造合作共赢新格局",
+      "score": 92.5,
+      "heatLabel": "71.8 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 3 名，处于当前榜单最前列。 公开热度为 71.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "塑造合作共赢新格局",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A1%91%E9%80%A0%E5%90%88%E4%BD%9C%E5%85%B1%E8%B5%A2%E6%96%B0%E6%A0%BC%E5%B1%80%23",
+          "rank": 3,
+          "excerpt": "热搜标记：",
+          "hotness": "71.8 万"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "id": "e36c94dc8240",
+      "term": "日本最害怕的事还是来了",
+      "normalized": "日本最害怕的事还是来了",
+      "score": 91.0,
+      "heatLabel": "733.1 万",
+      "category": "国际时事",
+      "explanation": "中美元首迈阿密会晤之际，双方将日本作为“问题”交换意见。日本舆论对此意外破防，担忧美国“越顶外交”重现。此前，日本右翼在修宪扩军、涉台挑衅等方面越走越远，触动战后国际秩序底线。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 6 名。 公开热度为 733.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "日本最害怕的事还是来了",
+          "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%9C%80%E5%AE%B3%E6%80%95%E7%9A%84%E4%BA%8B%E8%BF%98%E6%98%AF%E6%9D%A5%E4%BA%86",
+          "rank": 6,
+          "excerpt": "中美元首迈阿密会晤之际，双方将日本作为“问题”交换意见。日本舆论对此意外破防，担忧美国“越顶外交”重现。此前，日本右翼在修宪扩军、涉台挑衅等方面越走越远，触动战后国际秩序底线。",
+          "hotness": "733.1 万"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "id": "47787911cecf",
+      "term": "剖腹产签字时在同意书上多写一句",
+      "normalized": "剖腹产签字时在同意书上多写一句",
+      "score": 90.8,
+      "heatLabel": "71.0 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 4 名。 公开热度为 71.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "剖腹产签字时在同意书上多写一句",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%89%96%E8%85%B9%E4%BA%A7%E7%AD%BE%E5%AD%97%E6%97%B6%E5%9C%A8%E5%90%8C%E6%84%8F%E4%B9%A6%E4%B8%8A%E5%A4%9A%E5%86%99%E4%B8%80%E5%8F%A5%23",
+          "rank": 4,
+          "excerpt": "热搜标记：热",
+          "hotness": "71.0 万"
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "id": "a2713a742558",
+      "term": "新一轮暴雪今晚抵达湖北",
+      "normalized": "新一轮暴雪今晚抵达湖北",
+      "score": 90.0,
+      "heatLabel": "2709.3 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 1 名，处于当前榜单最前列。 公开热度为 2709.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "新一轮暴雪今晚抵达湖北",
+          "url": "https://www.toutiao.com/trending/7720313468683928074/",
+          "rank": 1,
+          "excerpt": "热榜标签：hot",
+          "hotness": "2709.3 万"
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "id": "5f7818f42f78",
+      "term": "人民日报评“声称捐百万实为一毛”",
+      "normalized": "人民日报评声称捐百万实为一毛",
+      "score": 89.2,
+      "heatLabel": "723.6 万",
+      "category": "社会民生",
+      "explanation": "近日，人民日报发表评论称，博主“阿飞”将捐给甘肃地震灾区的0.1元P图成100万元博取流量，此类诈捐行为不仅透支社会善意与信任，更涉嫌违法，涉事账号已被封禁，造假博主宋某某被行政拘留。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 7 名。 公开热度为 723.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "人民日报评“声称捐百万实为一毛”",
+          "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E2%80%9C%E5%A3%B0%E7%A7%B0%E6%8D%90%E7%99%BE%E4%B8%87%E5%AE%9E%E4%B8%BA%E4%B8%80%E6%AF%9B%E2%80%9D",
+          "rank": 7,
+          "excerpt": "近日，人民日报发表评论称，博主“阿飞”将捐给甘肃地震灾区的0.1元P图成100万元博取流量，此类诈捐行为不仅透支社会善意与信任，更涉嫌违法，涉事账号已被封禁，造假博主宋某某被行政拘留。",
+          "hotness": "723.6 万"
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "id": "10066ebb8b8a",
+      "term": "美国会压倒性推翻特朗普否决",
+      "normalized": "美国会压倒性推翻特朗普否决",
+      "score": 89.1,
+      "heatLabel": "49.2 万",
+      "category": "国际时事",
+      "explanation": "该话题进入微博热搜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 5 名。 公开热度为 49.2 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "美国会压倒性推翻特朗普否决",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%BC%9A%E5%8E%8B%E5%80%92%E6%80%A7%E6%8E%A8%E7%BF%BB%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E5%86%B3%23",
+          "rank": 5,
+          "excerpt": "热搜标记：",
+          "hotness": "49.2 万"
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "id": "471ac770408b",
+      "term": "人民日报评博主P图诈捐",
+      "normalized": "人民日报评博主p图诈捐",
+      "score": 88.4,
+      "heatLabel": "2451.5 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 2 名，处于当前榜单最前列。 公开热度为 2451.5 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "人民日报评博主P图诈捐",
+          "url": "https://www.toutiao.com/trending/7719845833092661267/",
+          "rank": 2,
+          "excerpt": "",
+          "hotness": "2451.5 万"
+        }
+      ],
+      "rank": 14
+    },
+    {
+      "id": "44243451975e",
+      "term": "暮光之城",
+      "normalized": "暮光之城",
+      "score": 87.4,
+      "heatLabel": "43.8 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 6 名。 公开热度为 43.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "暮光之城",
+          "url": "https://s.weibo.com/weibo?q=%E6%9A%AE%E5%85%89%E4%B9%8B%E5%9F%8E",
+          "rank": 6,
+          "excerpt": "热搜标记：新",
+          "hotness": "43.8 万"
+        }
+      ],
+      "rank": 15
+    },
+    {
+      "id": "ed0e63cdd3a8",
+      "term": "狗子去医院看病遇见狮子出尽洋相",
+      "normalized": "狗子去医院看病遇见狮子出尽洋相",
+      "score": 87.4,
+      "heatLabel": "713.7 万",
+      "category": "生活健康",
+      "explanation": "近日，一只阿拉斯加犬去医院看病时偶遇狮子。此前它没看到狮子时威风凛凛地迈着大步往前走，突然看到狮子后瞬间没了气势，趴在地上不敢走了。狗子：我感觉我的病突然好了。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 8 名。 公开热度为 713.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "狗子去医院看病遇见狮子出尽洋相",
+          "url": "https://www.baidu.com/s?wd=%E7%8B%97%E5%AD%90%E5%8E%BB%E5%8C%BB%E9%99%A2%E7%9C%8B%E7%97%85%E9%81%87%E8%A7%81%E7%8B%AE%E5%AD%90%E5%87%BA%E5%B0%BD%E6%B4%8B%E7%9B%B8",
+          "rank": 8,
+          "excerpt": "近日，一只阿拉斯加犬去医院看病时偶遇狮子。此前它没看到狮子时威风凛凛地迈着大步往前走，突然看到狮子后瞬间没了气势，趴在地上不敢走了。狗子：我感觉我的病突然好了。",
+          "hotness": "713.7 万"
+        }
+      ],
+      "rank": 16
+    },
+    {
+      "id": "ef4195731c0d",
+      "term": "“十五五”开局三农发展新成效",
+      "normalized": "十五五开局三农发展新成效",
+      "score": 86.8,
+      "heatLabel": "2218.2 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 3 名，处于当前榜单最前列。 公开热度为 2218.2 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "“十五五”开局三农发展新成效",
+          "url": "https://www.toutiao.com/trending/7720276594673188883/",
+          "rank": 3,
+          "excerpt": "",
+          "hotness": "2218.2 万"
+        }
+      ],
+      "rank": 17
+    },
+    {
+      "id": "22a8b1cc86bd",
+      "term": "上海女子买54元彩票中1717万大奖",
+      "normalized": "上海女子买54元彩票中1717万大奖",
+      "score": 85.6,
+      "heatLabel": "40.8 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 7 名。 公开热度为 40.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "上海女子买54元彩票中1717万大奖",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%A5%B3%E5%AD%90%E4%B9%B054%E5%85%83%E5%BD%A9%E7%A5%A8%E4%B8%AD1717%E4%B8%87%E5%A4%A7%E5%A5%96%23",
+          "rank": 7,
+          "excerpt": "热搜标记：",
+          "hotness": "40.8 万"
+        }
+      ],
+      "rank": 18
+    },
+    {
+      "id": "943cc47911c8",
+      "term": "父亲沉迷AI短剧 把女儿想象成心机女",
+      "normalized": "父亲沉迷ai短剧把女儿想象成心机女",
+      "score": 85.6,
+      "heatLabel": "704.0 万",
+      "category": "科技数码",
+      "explanation": "近日，AI短剧正占据部分老年人的生活并引发家庭危机。多名老人沉迷观看甚至将剧情代入现实，例如一父亲把女儿当成算计父母的“心机女”，将女婿视为图谋房车的“假想敌”，导致子女崩溃。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 9 名。 公开热度为 704.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "父亲沉迷AI短剧 把女儿想象成心机女",
+          "url": "https://www.baidu.com/s?wd=%E7%88%B6%E4%BA%B2%E6%B2%89%E8%BF%B7AI%E7%9F%AD%E5%89%A7+%E6%8A%8A%E5%A5%B3%E5%84%BF%E6%83%B3%E8%B1%A1%E6%88%90%E5%BF%83%E6%9C%BA%E5%A5%B3",
+          "rank": 9,
+          "excerpt": "近日，AI短剧正占据部分老年人的生活并引发家庭危机。多名老人沉迷观看甚至将剧情代入现实，例如一父亲把女儿当成算计父母的“心机女”，将女婿视为图谋房车的“假想敌”，导致子女崩溃。",
+          "hotness": "704.0 万"
+        }
+      ],
+      "rank": 19
+    },
+    {
+      "id": "444a33fe60fc",
+      "term": "今冬首个暴雪橙警来了",
+      "normalized": "今冬首个暴雪橙警来了",
+      "score": 85.1,
+      "heatLabel": "2007.1 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 4 名。 公开热度为 2007.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "今冬首个暴雪橙警来了",
+          "url": "https://www.toutiao.com/trending/7720466882620476978/",
+          "rank": 4,
+          "excerpt": "",
+          "hotness": "2007.1 万"
+        }
+      ],
+      "rank": 20
+    },
+    {
+      "id": "ef6c99ab5082",
+      "term": "律师谈LGD老板发文",
+      "normalized": "律师谈lgd老板发文",
+      "score": 83.9,
+      "heatLabel": "40.6 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 8 名。 公开热度为 40.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "律师谈LGD老板发文",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BE%8B%E5%B8%88%E8%B0%88LGD%E8%80%81%E6%9D%BF%E5%8F%91%E6%96%87%23",
+          "rank": 8,
+          "excerpt": "热搜标记：新",
+          "hotness": "40.6 万"
+        }
+      ],
+      "rank": 21
+    },
+    {
+      "id": "5480fe891dc5",
+      "term": "一下雪就停课 孩子真的变娇气了吗",
+      "normalized": "一下雪就停课孩子真的变娇气了吗",
+      "score": 83.8,
+      "heatLabel": "695.1 万",
+      "category": "生活健康",
+      "explanation": "12月15日，湖北、湖南、安徽多地突降暴雪，中小学发布停课通知。此前有家长质疑，过去零下十几度照样上学，如今下雪就停课是孩子太娇气。媒体认为，过去吃苦是因条件有限，如今停课是基于风险评估的主动调整。与其盲目吃苦，不如教会孩子如何判断和应对风险，这才是更有价值的教育。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 10 名。 公开热度为 695.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "一下雪就停课 孩子真的变娇气了吗",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%80%E4%B8%8B%E9%9B%AA%E5%B0%B1%E5%81%9C%E8%AF%BE+%E5%AD%A9%E5%AD%90%E7%9C%9F%E7%9A%84%E5%8F%98%E5%A8%87%E6%B0%94%E4%BA%86%E5%90%97",
+          "rank": 10,
+          "excerpt": "12月15日，湖北、湖南、安徽多地突降暴雪，中小学发布停课通知。此前有家长质疑，过去零下十几度照样上学，如今下雪就停课是孩子太娇气。媒体认为，过去吃苦是因条件有限，如今停课是基于风险评估的主动调整。与其盲目吃苦，不如教会孩子如何判断和应对风险，这才是更有价值的教育。",
+          "hotness": "695.1 万"
+        }
+      ],
+      "rank": 22
+    },
+    {
+      "id": "a5a7b95cefec",
+      "term": "西南交大女生向店员泼热咖啡",
+      "normalized": "西南交大女生向店员泼热咖啡",
+      "score": 83.5,
+      "heatLabel": "1816.1 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 5 名。 公开热度为 1816.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "西南交大女生向店员泼热咖啡",
+          "url": "https://www.toutiao.com/trending/7720426618225082890/",
+          "rank": 5,
+          "excerpt": "热榜标签：new",
+          "hotness": "1816.1 万"
+        }
+      ],
+      "rank": 23
+    },
+    {
+      "id": "8ba309664c20",
+      "term": "吉林大学",
+      "normalized": "吉林大学",
+      "score": 82.2,
+      "heatLabel": "40.1 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 9 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 9 名。 公开热度为 40.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "吉林大学",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6",
+          "rank": 9,
+          "excerpt": "热搜标记：新",
+          "hotness": "40.1 万"
+        }
+      ],
+      "rank": 24
+    },
+    {
+      "id": "2cb64feaa656",
+      "term": "“四川一医院有人被砍13刀”系谣言",
+      "normalized": "四川一医院有人被砍13刀系谣言",
+      "score": 82.0,
+      "heatLabel": "685.9 万",
+      "category": "文娱体育",
+      "explanation": "网传乐至县医院外学生砍人致伤的消息是谣言。视频系外地旧素材，造谣人员编造地点、情节博取流量，8名相关人员已被处罚。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 11 名。 公开热度为 685.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "“四川一医院有人被砍13刀”系谣言",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%8C%BB%E9%99%A2%E6%9C%89%E4%BA%BA%E8%A2%AB%E7%A0%8D13%E5%88%80%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80",
+          "rank": 11,
+          "excerpt": "网传乐至县医院外学生砍人致伤的消息是谣言。视频系外地旧素材，造谣人员编造地点、情节博取流量，8名相关人员已被处罚。",
+          "hotness": "685.9 万"
+        }
+      ],
+      "rank": 25
+    },
+    {
+      "id": "4aec681be150",
+      "term": "英伟达市值暴涨2.4万亿元",
+      "normalized": "英伟达市值暴涨24万亿元",
+      "score": 81.9,
+      "heatLabel": "1643.3 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 6 名。 公开热度为 1643.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "英伟达市值暴涨2.4万亿元",
+          "url": "https://www.toutiao.com/trending/7720408222871326227/",
+          "rank": 6,
+          "excerpt": "",
+          "hotness": "1643.3 万"
+        }
+      ],
+      "rank": 26
+    },
+    {
+      "id": "9b7d1a5ba22b",
+      "term": "羊年春晚主题不飙生僻字",
+      "normalized": "羊年春晚主题不飙生僻字",
+      "score": 80.4,
+      "heatLabel": "39.6 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 10 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 10 名。 公开热度为 39.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "羊年春晚主题不飙生僻字",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E4%B8%BB%E9%A2%98%E4%B8%8D%E9%A3%99%E7%94%9F%E5%83%BB%E5%AD%97",
+          "rank": 10,
+          "excerpt": "热搜标记：",
+          "hotness": "39.6 万"
+        }
+      ],
+      "rank": 27
+    },
+    {
+      "id": "ec08057817af",
+      "term": "全国将进入“冷冻期”",
+      "normalized": "全国将进入冷冻期",
+      "score": 80.3,
+      "heatLabel": "1486.9 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 7 名。 公开热度为 1486.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "全国将进入“冷冻期”",
+          "url": "https://www.toutiao.com/trending/7719914669415105033/",
+          "rank": 7,
+          "excerpt": "热榜标签：new",
+          "hotness": "1486.9 万"
+        }
+      ],
+      "rank": 28
+    },
+    {
+      "id": "6278ebf4122c",
+      "term": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
+      "normalized": "这将是你见过最帅的宝可梦对战甲贺忍蛙vs喷火龙",
+      "score": 72.0,
+      "heatLabel": "273.4 万 播放",
+      "category": "科技数码",
+      "explanation": "UP 主：时命AIGC。本视频为个人兴趣制作的二次创作，纯属交流，无任何商业用途及盈利目的。 这期做爽了，虽然花了不少积分，但是值得。这就是我心目中的宝可梦战斗，实在是太酷了！兄弟们，可以猜猜视频中甲贺忍蛙和喷火龙用了哪些技能。",
+      "explanationBasis": "source",
+      "whyTrending": "位列B 站热门第 1 名，处于当前榜单最前列。 公开热度为 273.4 万 播放。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "bilibili",
+          "name": "B 站热门",
+          "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
+          "url": "https://b23.tv/BV12cUTzvEWa",
+          "rank": 1,
+          "excerpt": "UP 主：时命AIGC。本视频为个人兴趣制作的二次创作，纯属交流，无任何商业用途及盈利目的。 这期做爽了，虽然花了不少积分，但是值得。这就是我心目中的宝可梦战斗，实在是太酷了！兄弟们，可以猜猜视频中甲贺忍蛙和喷火龙用了哪些技能",
+          "hotness": "273.4 万 播放"
+        }
+      ],
+      "rank": 29
+    },
+    {
+      "id": "337996fb317d",
+      "term": "“起初人们以为只是一场普通的雪...”",
+      "normalized": "起初人们以为只是一场普通的雪",
+      "score": 70.7,
+      "heatLabel": "329.6 万 播放",
+      "category": "文娱体育",
+      "explanation": "UP 主：唯美风景线。“起初人们以为只是一场普通的雪...” 歌曲名：认真的雪，歌手名：薛之谦，专辑名：薛之谦。",
+      "explanationBasis": "source",
+      "whyTrending": "位列B 站热门第 2 名，处于当前榜单最前列。 公开热度为 329.6 万 播放。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "bilibili",
+          "name": "B 站热门",
+          "title": "“起初人们以为只是一场普通的雪...”",
+          "url": "https://b23.tv/BV1GwUPzuE2a",
+          "rank": 2,
+          "excerpt": "UP 主：唯美风景线。“起初人们以为只是一场普通的雪...” 歌曲名：认真的雪，歌手名：薛之谦，专辑名：薛之谦",
+          "hotness": "329.6 万 播放"
+        }
+      ],
+      "rank": 30
+    },
+    {
+      "id": "e533dfa55100",
+      "term": "决定生孩子的人根本没准备好承担风险",
+      "normalized": "决定生孩子的人根本没准备好承担风险",
+      "score": 70.0,
+      "heatLabel": "4.6万 赞",
+      "category": "其他",
+      "explanation": "这是小红书推荐流中的公开笔记，标题关注“决定生孩子的人根本没准备好承担风险”。公开信息只包含标题、作者和互动数据，具体语境需查看原文。",
+      "explanationBasis": "source",
+      "whyTrending": "该笔记是小红书推荐流中的第 1 个样本，公开点赞为 4.6万 赞。推荐流会因账号而异，不等同于全站热榜。",
+      "status": "ongoing",
+      "rankDelta": 0,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 8,
+      "history": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "xiaohongshu",
+          "name": "小红书推荐",
+          "title": "决定生孩子的人根本没准备好承担风险",
+          "url": "https://www.xiaohongshu.com/explore/6af3de21000000002b033703?xsec_token=ABieq4n7a9gPYqQpfFvTUKCK4bA46RC4woXGl1G5QIArs%3D&xsec_source=",
+          "rank": 1,
+          "excerpt": "小红书图文笔记；作者：momo；公开点赞：4.6万",
+          "hotness": "4.6万 赞"
+        }
+      ],
+      "rank": 31
+    },
+    {
+      "id": "960c4c1456b1",
+      "term": "这是正经小动物乐团吗 孙膑宝宝",
+      "normalized": "这是正经小动物乐团吗孙膑宝宝",
+      "score": 68.7,
+      "heatLabel": "2.8万 赞",
+      "category": "文娱体育",
+      "explanation": "这是小红书推荐流中的公开笔记，标题关注“这是正经小动物乐团吗 孙膑宝宝”。公开信息只包含标题、作者和互动数据，具体语境需查看原文。",
+      "explanationBasis": "source",
+      "whyTrending": "该笔记是小红书推荐流中的第 2 个样本，公开点赞为 2.8万 赞。推荐流会因账号而异，不等同于全站热榜。",
+      "status": "ongoing",
+      "rankDelta": 0,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-18",
+      "appearanceCount": 8,
+      "history": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "id": "xiaohongshu",
+          "name": "小红书推荐",
+          "title": "这是正经小动物乐团吗 孙膑宝宝",
+          "url": "https://www.xiaohongshu.com/explore/6af91dde000000002a024205?xsec_token=ABTbqZ-Bjli_Xh5FaHLRNHfSVUSmd9N4REVIwKmCgEfo4%3D&xsec_source=",
+          "rank": 2,
+          "excerpt": "小红书视频笔记；作者：疯狂星期一；公开点赞：2.8万",
+          "hotness": "2.8万 赞"
+        }
+      ],
+      "rank": 32
+    }
+  ]
+}
