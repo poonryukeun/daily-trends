@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "edition": "2026-12-19",
-  "generatedAt": "2026-12-19T11:45:33+08:00",
-  "nextUpdateAt": "2026-12-20T08:00:00+08:00",
+  "edition": "2026-12-20",
+  "generatedAt": "2026-12-20T11:31:31+08:00",
+  "nextUpdateAt": "2026-12-21T08:00:00+08:00",
   "timeZone": "Asia/Singapore",
   "isDemo": false,
   "summary": {
@@ -24,7 +24,7 @@
       "description": "综合搜索热度与新闻摘要",
       "status": "ok",
       "itemCount": 12,
-      "checkedAt": "2026-12-19T11:45:33+08:00",
+      "checkedAt": "2026-12-20T11:31:31+08:00",
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
       "description": "公开讨论与实时话题",
       "status": "ok",
       "itemCount": 12,
-      "checkedAt": "2026-12-19T11:45:34+08:00",
+      "checkedAt": "2026-12-20T11:31:34+08:00",
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
       "description": "新闻事件与大众关注",
       "status": "ok",
       "itemCount": 10,
-      "checkedAt": "2026-12-19T11:45:35+08:00",
+      "checkedAt": "2026-12-20T11:31:35+08:00",
       "error": ""
     },
     {
@@ -51,7 +51,7 @@
       "description": "视频内容与年轻用户兴趣",
       "status": "ok",
       "itemCount": 6,
-      "checkedAt": "2026-12-19T11:45:37+08:00",
+      "checkedAt": "2026-12-20T11:31:37+08:00",
       "error": ""
     },
     {
@@ -60,947 +60,907 @@
       "description": "公开笔记与生活方式趋势",
       "status": "cached",
       "itemCount": 6,
-      "checkedAt": "2026-12-19T11:45:38+08:00",
+      "checkedAt": "2026-12-20T11:31:38+08:00",
       "error": "实时读取不可用，使用最近缓存：OpenCLI 未安装；需要现有 Chrome 小红书会话",
       "cacheFetchedAt": "2026-12-10T17:04:09+08:00"
     }
   ],
   "topics": [
     {
-      "id": "f9179f99e3a3",
-      "term": "“尊界V800事件”调查结果发布",
-      "normalized": "尊界v800事件调查结果发布",
+      "id": "bf802265e155",
+      "term": "一组数据感受中国经济稳健前行的底气",
+      "normalized": "一组数据感受中国经济稳健前行的底气",
       "score": 100.0,
-      "heatLabel": "780.8 万",
-      "category": "科技数码",
-      "explanation": "联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。",
+      "heatLabel": "761.7 万",
+      "category": "财经商业",
+      "explanation": "本周，多领域发布最新数据，快递业务规模持续走高、能源保供底气足，“增长”“新高”成关键词。一组数据，感受中国经济稳健前行的底气与信心。",
       "explanationBasis": "source",
-      "whyTrending": "位列百度热搜第 1 名，处于当前榜单最前列。 公开热度为 780.8 万。",
+      "whyTrending": "同一话题同时出现在百度热搜、头条热榜，跨平台关注度较高。 公开热度为 761.7 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "“尊界V800事件”调查结果发布",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E2%80%9D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%8F%91%E5%B8%83",
-          "rank": 1,
-          "excerpt": "联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。",
-          "hotness": "780.8 万"
+          "title": "一组数据感受中国经济稳健前行的底气",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E5%8F%97%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%A8%B3%E5%81%A5%E5%89%8D%E8%A1%8C%E7%9A%84%E5%BA%95%E6%B0%94",
+          "rank": 3,
+          "excerpt": "本周，多领域发布最新数据，快递业务规模持续走高、能源保供底气足，“增长”“新高”成关键词。一组数据，感受中国经济稳健前行的底气与信心。",
+          "hotness": "761.7 万"
+        },
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "一组数据感受中国经济稳健前行的底气",
+          "url": "https://www.toutiao.com/trending/7720170047288806953/",
+          "rank": 3,
+          "excerpt": "热榜标签：new",
+          "hotness": "1109.8 万"
         }
       ],
       "rank": 1
     },
     {
-      "id": "78a1cb6bc4f7",
-      "term": "人民日报评尊界事件",
-      "normalized": "人民日报评尊界事件",
+      "id": "2ca93b7352b2",
+      "term": "广东室友第一次见到大雪不愿进屋",
+      "normalized": "广东室友第一次见到大雪不愿进屋",
       "score": 100.0,
-      "heatLabel": "771.5 万",
+      "heatLabel": "780.9 万",
       "category": "社会民生",
-      "explanation": "12月19日，三部门通报尊界V800制动踏板支架断裂调查结论。经查系支架结构强度设计存问题，江淮汽车已改进设计并制定召回方案，相关部门将加强监管与规范网络测评。文章指出，尊界事件具警示作用，正视风险是产业成熟必经之路，应将其转化为产业成熟动力，成为中国汽车向上的支点。",
+      "explanation": "广东室友‌初见‌大雪‌时极度兴奋，‌站在门口不愿进屋‌并用手扫雪，虽‌冻得想哭‌仍乐在其中，其真实反应引发网友对南北方差异的共鸣。",
       "explanationBasis": "source",
-      "whyTrending": "同一话题同时出现在百度热搜、头条热榜，跨平台关注度较高。 公开热度为 771.5 万。",
+      "whyTrending": "位列百度热搜第 1 名，处于当前榜单最前列。 公开热度为 780.9 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "人民日报评尊界事件",
-          "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E5%B0%8A%E7%95%8C%E4%BA%8B%E4%BB%B6",
-          "rank": 2,
-          "excerpt": "12月19日，三部门通报尊界V800制动踏板支架断裂调查结论。经查系支架结构强度设计存问题，江淮汽车已改进设计并制定召回方案，相关部门将加强监管与规范网络测评。文章指出，尊界事件具警示作用，正视风险是产业成熟必经之路，应将其转化为产业成熟动力，成为中国汽车向上的支点。",
-          "hotness": "771.5 万"
-        },
-        {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "人民日报评尊界事件",
-          "url": "https://www.toutiao.com/trending/7720160975017525284/",
-          "rank": 4,
-          "excerpt": "热榜标签：hot",
-          "hotness": "871.9 万"
+          "title": "广东室友第一次见到大雪不愿进屋",
+          "url": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E5%AE%A4%E5%8F%8B%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A7%81%E5%88%B0%E5%A4%A7%E9%9B%AA%E4%B8%8D%E6%84%BF%E8%BF%9B%E5%B1%8B",
+          "rank": 1,
+          "excerpt": "广东室友‌初见‌大雪‌时极度兴奋，‌站在门口不愿进屋‌并用手扫雪，虽‌冻得想哭‌仍乐在其中，其真实反应引发网友对南北方差异的共鸣。",
+          "hotness": "780.9 万"
         }
       ],
       "rank": 2
     },
     {
-      "id": "f8d5b80a4c68",
-      "term": "尊界汽车发布召回补偿方案",
-      "normalized": "尊界汽车发布召回补偿方案",
-      "score": 97.8,
-      "heatLabel": "695.0 万",
-      "category": "其他",
-      "explanation": "12月19日，尊界汽车发布召回补偿方案，宣布自2026年12月19日起启动召回，为车主更换优化后的制动踏板总成。同时，将为车主提供免费上门取送车及20000 App积分作为代步补偿，车辆还将享有制动系统终身质保及2年整车零部件包修期延长等权益。",
+      "id": "93653e42ffe7",
+      "term": "“特朗普并非是口误”",
+      "normalized": "特朗普并非是口误",
+      "score": 98.2,
+      "heatLabel": "771.3 万",
+      "category": "科技数码",
+      "explanation": "当地时间12月18日，美国总统特朗普谈及芯片时多次强调，“准确地说，芯片是在中国台湾生产的”。台湾时事评论员认为特朗普并非口误，而是已接受大陆对台立场。",
       "explanationBasis": "source",
-      "whyTrending": "同一话题同时出现在百度热搜、头条热榜，跨平台关注度较高。 公开热度为 695.0 万。",
+      "whyTrending": "位列百度热搜第 2 名，处于当前榜单最前列。 公开热度为 771.3 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "尊界汽车发布召回补偿方案",
-          "url": "https://www.baidu.com/s?wd=%E5%B0%8A%E7%95%8C%E6%B1%BD%E8%BD%A6%E5%8F%91%E5%B8%83%E5%8F%AC%E5%9B%9E%E8%A1%A5%E5%81%BF%E6%96%B9%E6%A1%88",
-          "rank": 10,
-          "excerpt": "12月19日，尊界汽车发布召回补偿方案，宣布自2026年12月19日起启动召回，为车主更换优化后的制动踏板总成。同时，将为车主提供免费上门取送车及20000 App积分作为代步补偿，车辆还将享有制动系统终身质保及2年整车零部件包修期延长等权益。",
-          "hotness": "695.0 万"
-        },
-        {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "尊界汽车发布召回补偿方案",
-          "url": "https://www.toutiao.com/trending/7720828857401757193/",
-          "rank": 7,
-          "excerpt": "热榜标签：hot",
-          "hotness": "645.9 万"
+          "title": "“特朗普并非是口误”",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B6%E9%9D%9E%E6%98%AF%E5%8F%A3%E8%AF%AF%E2%80%9D",
+          "rank": 2,
+          "excerpt": "当地时间12月18日，美国总统特朗普谈及芯片时多次强调，“准确地说，芯片是在中国台湾生产的”。台湾时事评论员认为特朗普并非口误，而是已接受大陆对台立场。",
+          "hotness": "771.3 万"
         }
       ],
       "rank": 3
     },
     {
-      "id": "5c0182a438d4",
-      "term": "端稳中国饭碗 我们有底气",
-      "normalized": "端稳中国饭碗我们有底气",
-      "score": 96.4,
-      "heatLabel": "761.8 万",
-      "category": "财经商业",
-      "explanation": "近期，国家统计局公布数据显示，2026年中国粮食总产量14446.9亿斤，连续3年稳定在1.4万亿斤以上，单产首超400公斤。在全球粮食市场趋紧之际，中国实现高位增产。这一“紧”一“稳”，充分彰显中国把饭碗牢牢端在自己手上的底气。",
+      "id": "b3361d2895c9",
+      "term": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+      "normalized": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+      "score": 96.0,
+      "heatLabel": "129.0 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "位列百度热搜第 3 名，处于当前榜单最前列。 公开热度为 761.8 万。",
+      "whyTrending": "位列微博热搜第 1 名，处于当前榜单最前列。 公开热度为 129.0 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "端稳中国饭碗 我们有底气",
-          "url": "https://www.baidu.com/s?wd=%E7%AB%AF%E7%A8%B3%E4%B8%AD%E5%9B%BD%E9%A5%AD%E7%A2%97+%E6%88%91%E4%BB%AC%E6%9C%89%E5%BA%95%E6%B0%94",
-          "rank": 3,
-          "excerpt": "近期，国家统计局公布数据显示，2026年中国粮食总产量14446.9亿斤，连续3年稳定在1.4万亿斤以上，单产首超400公斤。在全球粮食市场趋紧之际，中国实现高位增产。这一“紧”一“稳”，充分彰显中国把饭碗牢牢端在自己手上的底气。",
-          "hotness": "761.8 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95%23",
+          "rank": 1,
+          "excerpt": "热搜标记：热",
+          "hotness": "129.0 万"
         }
       ],
       "rank": 4
     },
     {
-      "id": "1e70c2f5aee2",
-      "term": "尊界V800调查结果公布",
-      "normalized": "尊界v800调查结果公布",
-      "score": 96.0,
-      "heatLabel": "324.3 万",
-      "category": "其他",
-      "explanation": "该话题进入微博热搜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "id": "9a26e0ef036e",
+      "term": "美的已经不是原来的美的了",
+      "normalized": "美的已经不是原来的美的了",
+      "score": 94.6,
+      "heatLabel": "752.2 万",
+      "category": "财经商业",
+      "explanation": "12月15日，美的集团股价创历史新高，总市值站上7000亿元。2021年初，美的市值曾首次跨过7000亿。美的已经不是原来的美的了。过去六年，美的凭借发力海外自有品牌及B端楼宇科技进入高回报周期。尽管盈利与股东回报大幅提升，资本市场定价仍显滞后，重新定价或未结束。",
       "explanationBasis": "source",
-      "whyTrending": "位列微博热搜第 1 名，处于当前榜单最前列。 公开热度为 324.3 万。",
+      "whyTrending": "当前位列百度热搜第 4 名。 公开热度为 752.2 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "尊界V800调查结果公布",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8A%E7%95%8CV800%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%85%AC%E5%B8%83%23",
-          "rank": 1,
-          "excerpt": "热搜标记：沸",
-          "hotness": "324.3 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "美的已经不是原来的美的了",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%9A%84%E5%B7%B2%E7%BB%8F%E4%B8%8D%E6%98%AF%E5%8E%9F%E6%9D%A5%E7%9A%84%E7%BE%8E%E7%9A%84%E4%BA%86",
+          "rank": 4,
+          "excerpt": "12月15日，美的集团股价创历史新高，总市值站上7000亿元。2021年初，美的市值曾首次跨过7000亿。美的已经不是原来的美的了。过去六年，美的凭借发力海外自有品牌及B端楼宇科技进入高回报周期。尽管盈利与股东回报大幅提升，资本市场定价仍显滞后，重新定价或未结束。",
+          "hotness": "752.2 万"
         }
       ],
       "rank": 5
     },
     {
-      "id": "f3a74f327574",
-      "term": "江淮汽车道歉",
-      "normalized": "江淮汽车道歉",
-      "score": 94.6,
-      "heatLabel": "752.2 万",
-      "category": "社会民生",
-      "explanation": "12月19日，江淮汽车发布声明，诚恳接受联合调查组关于尊界V800汽车制动踏板总成支架断裂问题的调查结论，并立即启动召回工作。江淮汽车表示将认真抓好整改落实，对给用户和社会带来的困扰深表歉意。",
+      "id": "cea2fe08c086",
+      "term": "白小纯 芭莎男士",
+      "normalized": "白小纯芭莎男士",
+      "score": 94.3,
+      "heatLabel": "89.7 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 4 名。 公开热度为 752.2 万。",
+      "whyTrending": "位列微博热搜第 2 名，处于当前榜单最前列。 公开热度为 89.7 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "江淮汽车道歉",
-          "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E9%81%93%E6%AD%89",
-          "rank": 4,
-          "excerpt": "12月19日，江淮汽车发布声明，诚恳接受联合调查组关于尊界V800汽车制动踏板总成支架断裂问题的调查结论，并立即启动召回工作。江淮汽车表示将认真抓好整改落实，对给用户和社会带来的困扰深表歉意。",
-          "hotness": "752.2 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "白小纯 芭莎男士",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%20%E8%8A%AD%E8%8E%8E%E7%94%B7%E5%A3%AB",
+          "rank": 2,
+          "excerpt": "热搜标记：新",
+          "hotness": "89.7 万"
         }
       ],
       "rank": 6
     },
     {
-      "id": "4600339b64e1",
-      "term": "考研政治",
-      "normalized": "考研政治",
-      "score": 94.3,
-      "heatLabel": "198.6 万",
-      "category": "其他",
-      "explanation": "该话题进入微博热搜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "id": "f61c7153f598",
+      "term": "这几种慢性炎症要格外警惕",
+      "normalized": "这几种慢性炎症要格外警惕",
+      "score": 92.8,
+      "heatLabel": "742.5 万",
+      "category": "生活健康",
+      "explanation": "慢性炎症不痛不痒如同“沉默的损伤”，虽不直接制造癌细胞，但持续炎症因子会加速基因突变、抑制细胞凋亡，形成促肿瘤微环境，推高致癌风险。专家提醒，应警惕吸烟、肥胖、熬夜等促炎因素，定期复查幽门螺杆菌等感染指标，通过健康生活习惯降低全身炎症负荷。",
       "explanationBasis": "source",
-      "whyTrending": "位列微博热搜第 2 名，处于当前榜单最前列。 公开热度为 198.6 万。",
+      "whyTrending": "当前位列百度热搜第 5 名。 公开热度为 742.5 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "考研政治",
-          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB",
-          "rank": 2,
-          "excerpt": "热搜标记：热",
-          "hotness": "198.6 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "这几种慢性炎症要格外警惕",
+          "url": "https://www.baidu.com/s?wd=%E8%BF%99%E5%87%A0%E7%A7%8D%E6%85%A2%E6%80%A7%E7%82%8E%E7%97%87%E8%A6%81%E6%A0%BC%E5%A4%96%E8%AD%A6%E6%83%95",
+          "rank": 5,
+          "excerpt": "慢性炎症不痛不痒如同“沉默的损伤”，虽不直接制造癌细胞，但持续炎症因子会加速基因突变、抑制细胞凋亡，形成促肿瘤微环境，推高致癌风险。专家提醒，应警惕吸烟、肥胖、熬夜等促炎因素，定期复查幽门螺杆菌等感染指标，通过健康生活习惯降低全身炎症负荷。",
+          "hotness": "742.5 万"
         }
       ],
       "rank": 7
     },
     {
-      "id": "6bc2dff38548",
-      "term": "多省发通知：退役士兵可免试读本科",
-      "normalized": "多省发通知退役士兵可免试读本科",
-      "score": 92.8,
-      "heatLabel": "742.5 万",
+      "id": "fadc47e625e7",
+      "term": "全国高标准农田超10亿亩",
+      "normalized": "全国高标准农田超10亿亩",
+      "score": 92.5,
+      "heatLabel": "71.0 万",
       "category": "其他",
-      "explanation": "近日，山东、广东、四川、福建等省发布2027年专升本考试工作通知，符合条件的退役大学生士兵免于参加文化课考试。",
+      "explanation": "该话题进入微博热搜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 5 名。 公开热度为 742.5 万。",
+      "whyTrending": "位列微博热搜第 3 名，处于当前榜单最前列。 公开热度为 71.0 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "多省发通知：退役士兵可免试读本科",
-          "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E7%9C%81%E5%8F%91%E9%80%9A%E7%9F%A5%EF%BC%9A%E9%80%80%E5%BD%B9%E5%A3%AB%E5%85%B5%E5%8F%AF%E5%85%8D%E8%AF%95%E8%AF%BB%E6%9C%AC%E7%A7%91",
-          "rank": 5,
-          "excerpt": "近日，山东、广东、四川、福建等省发布2027年专升本考试工作通知，符合条件的退役大学生士兵免于参加文化课考试。",
-          "hotness": "742.5 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "全国高标准农田超10亿亩",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E5%9B%BD%E9%AB%98%E6%A0%87%E5%87%86%E5%86%9C%E7%94%B0%E8%B6%8510%E4%BA%BF%E4%BA%A9%23",
+          "rank": 3,
+          "excerpt": "热搜标记：新",
+          "hotness": "71.0 万"
         }
       ],
       "rank": 8
     },
     {
-      "id": "a749a5c51a77",
-      "term": "推动农业农村现代化迈出坚实步伐",
-      "normalized": "推动农业农村现代化迈出坚实步伐",
-      "score": 92.5,
-      "heatLabel": "120.8 万",
+      "id": "417d415c3d5c",
+      "term": "朋友圈只敢晒“二级快乐”",
+      "normalized": "朋友圈只敢晒二级快乐",
+      "score": 91.0,
+      "heatLabel": "732.8 万",
       "category": "其他",
-      "explanation": "该话题进入微博热搜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "不少年轻人因怕引发攀比，面对升职获奖等喜事朋友圈只敢晒“二级快乐”，甚至选择沉默。对此，媒体评论指出，分享喜悦是一份体贴，但不应成默认规则。与其劝幸福者退让，不如让攀比心退场，少一些攀比，多一些平常心。",
       "explanationBasis": "source",
-      "whyTrending": "位列微博热搜第 3 名，处于当前榜单最前列。 公开热度为 120.8 万。",
+      "whyTrending": "当前位列百度热搜第 6 名。 公开热度为 732.8 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "推动农业农村现代化迈出坚实步伐",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%8E%A8%E5%8A%A8%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E7%8E%B0%E4%BB%A3%E5%8C%96%E8%BF%88%E5%87%BA%E5%9D%9A%E5%AE%9E%E6%AD%A5%E4%BC%90%23",
-          "rank": 3,
-          "excerpt": "热搜标记：",
-          "hotness": "120.8 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "朋友圈只敢晒“二级快乐”",
+          "url": "https://www.baidu.com/s?wd=%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%8F%AA%E6%95%A2%E6%99%92%E2%80%9C%E4%BA%8C%E7%BA%A7%E5%BF%AB%E4%B9%90%E2%80%9D",
+          "rank": 6,
+          "excerpt": "不少年轻人因怕引发攀比，面对升职获奖等喜事朋友圈只敢晒“二级快乐”，甚至选择沉默。对此，媒体评论指出，分享喜悦是一份体贴，但不应成默认规则。与其劝幸福者退让，不如让攀比心退场，少一些攀比，多一些平常心。",
+          "hotness": "732.8 万"
         }
       ],
       "rank": 9
     },
     {
-      "id": "b6072c444f01",
-      "term": "3元一条的差评拖垮60万小店",
-      "normalized": "3元一条的差评拖垮60万小店",
-      "score": 91.0,
-      "heatLabel": "733.0 万",
-      "category": "科技数码",
-      "explanation": "郑州一烧烤店老板投60万开的店，遭竞争对手3元一条的恶意差评拖垮。水军利用高分配差文等钻平台空子，导致风控难拦截。分析指出，店家面临民事判赔低、行政取证难、刑事门槛高的维权困境。建议通过跨省并案、平台移送证据及降低维权成本等方式破局，保护街头小店生存。",
+      "id": "eabe280af1e3",
+      "term": "男友和异性抖音养火花该分吗",
+      "normalized": "男友和异性抖音养火花该分吗",
+      "score": 90.8,
+      "heatLabel": "51.7 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 6 名。 公开热度为 733.0 万。",
+      "whyTrending": "当前位列微博热搜第 4 名。 公开热度为 51.7 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "3元一条的差评拖垮60万小店",
-          "url": "https://www.baidu.com/s?wd=3%E5%85%83%E4%B8%80%E6%9D%A1%E7%9A%84%E5%B7%AE%E8%AF%84%E6%8B%96%E5%9E%AE60%E4%B8%87%E5%B0%8F%E5%BA%97",
-          "rank": 6,
-          "excerpt": "郑州一烧烤店老板投60万开的店，遭竞争对手3元一条的恶意差评拖垮。水军利用高分配差文等钻平台空子，导致风控难拦截。分析指出，店家面临民事判赔低、行政取证难、刑事门槛高的维权困境。建议通过跨省并案、平台移送证据及降低维权成本等方式破局，保护街头小店生存。",
-          "hotness": "733.0 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "男友和异性抖音养火花该分吗",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%8F%8B%E5%92%8C%E5%BC%82%E6%80%A7%E6%8A%96%E9%9F%B3%E5%85%BB%E7%81%AB%E8%8A%B1%E8%AF%A5%E5%88%86%E5%90%97",
+          "rank": 4,
+          "excerpt": "热搜标记：",
+          "hotness": "51.7 万"
         }
       ],
       "rank": 10
     },
     {
-      "id": "c793fb19219d",
-      "term": "世界第一例试管婴儿怎么样了",
-      "normalized": "世界第一例试管婴儿怎么样了",
-      "score": 90.8,
-      "heatLabel": "98.0 万",
+      "id": "69da112a78cb",
+      "term": "河南爱发钱老板称退休后把企业分员工",
+      "normalized": "河南爱发钱老板称退休后把企业分员工",
+      "score": 90.0,
+      "heatLabel": "1355.5 万",
       "category": "其他",
-      "explanation": "该话题进入微博热搜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入头条热榜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 4 名。 公开热度为 98.0 万。",
+      "whyTrending": "位列头条热榜第 1 名，处于当前榜单最前列。 公开热度为 1355.5 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "世界第一例试管婴儿怎么样了",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E4%BE%8B%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86%23",
-          "rank": 4,
-          "excerpt": "热搜标记：热",
-          "hotness": "98.0 万"
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "河南爱发钱老板称退休后把企业分员工",
+          "url": "https://www.toutiao.com/trending/7721187332020437513/",
+          "rank": 1,
+          "excerpt": "",
+          "hotness": "1355.5 万"
         }
       ],
       "rank": 11
     },
     {
-      "id": "ba6de9824685",
-      "term": "尊界刹车踏板断裂原因公布",
-      "normalized": "尊界刹车踏板断裂原因公布",
-      "score": 90.0,
-      "heatLabel": "1177.0 万",
-      "category": "其他",
-      "explanation": "该话题进入头条热榜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "id": "043d689adbc1",
+      "term": "李斌穿妻子旗下服饰出席活动",
+      "normalized": "李斌穿妻子旗下服饰出席活动",
+      "score": 89.2,
+      "heatLabel": "723.5 万",
+      "category": "社会民生",
+      "explanation": "近日，蔚来创始人李斌身穿妻子王奕芝创立的品牌Fabrique服装出席活动，被问是否带货时笑答“能带一下也行啊”，网友赞“爱妻者风生水起”。",
       "explanationBasis": "source",
-      "whyTrending": "位列头条热榜第 1 名，处于当前榜单最前列。 公开热度为 1177.0 万。",
+      "whyTrending": "当前位列百度热搜第 7 名。 公开热度为 723.5 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "尊界刹车踏板断裂原因公布",
-          "url": "https://www.toutiao.com/trending/7719835763316113434/",
-          "rank": 1,
-          "excerpt": "热榜标签：hot",
-          "hotness": "1177.0 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "李斌穿妻子旗下服饰出席活动",
+          "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%96%8C%E7%A9%BF%E5%A6%BB%E5%AD%90%E6%97%97%E4%B8%8B%E6%9C%8D%E9%A5%B0%E5%87%BA%E5%B8%AD%E6%B4%BB%E5%8A%A8",
+          "rank": 7,
+          "excerpt": "近日，蔚来创始人李斌身穿妻子王奕芝创立的品牌Fabrique服装出席活动，被问是否带货时笑答“能带一下也行啊”，网友赞“爱妻者风生水起”。",
+          "hotness": "723.5 万"
         }
       ],
       "rank": 12
     },
     {
-      "id": "ede896d59716",
-      "term": "四部门约谈哈尔滨市政府主要负责人",
-      "normalized": "四部门约谈哈尔滨市政府主要负责人",
-      "score": 89.2,
-      "heatLabel": "723.3 万",
-      "category": "社会民生",
-      "explanation": "12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办等四部门约谈哈尔滨市政府主要负责人。约谈要求哈尔滨市切实扛起属地责任，深挖彻查来龙去脉，严惩重处违法犯罪行为，对所有涉及人员严肃追责问责，并举一反三堵塞监管漏洞，保障肉品质量安全。",
+      "id": "9724e7d6e0e9",
+      "term": "星光大赏出发图",
+      "normalized": "星光大赏出发图",
+      "score": 89.1,
+      "heatLabel": "50.5 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 7 名。 公开热度为 723.3 万。",
+      "whyTrending": "当前位列微博热搜第 5 名。 公开热度为 50.5 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "四部门约谈哈尔滨市政府主要负责人",
-          "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA",
-          "rank": 7,
-          "excerpt": "12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办等四部门约谈哈尔滨市政府主要负责人。约谈要求哈尔滨市切实扛起属地责任，深挖彻查来龙去脉，严惩重处违法犯罪行为，对所有涉及人员严肃追责问责，并举一反三堵塞监管漏洞，保障肉品质量安全。",
-          "hotness": "723.3 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "星光大赏出发图",
+          "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%87%BA%E5%8F%91%E5%9B%BE",
+          "rank": 5,
+          "excerpt": "热搜标记：",
+          "hotness": "50.5 万"
         }
       ],
       "rank": 13
     },
     {
-      "id": "29b8d917255a",
-      "term": "顺丰回应王自如丢件",
-      "normalized": "顺丰回应王自如丢件",
-      "score": 89.1,
-      "heatLabel": "74.1 万",
+      "id": "4201cbe2d16d",
+      "term": "白岩松：首要是查清疑似病猪肉去向",
+      "normalized": "白岩松首要是查清疑似病猪肉去向",
+      "score": 88.4,
+      "heatLabel": "1226.5 万",
       "category": "其他",
-      "explanation": "该话题进入微博热搜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入头条热榜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 5 名。 公开热度为 74.1 万。",
+      "whyTrending": "位列头条热榜第 2 名，处于当前榜单最前列。 公开热度为 1226.5 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "顺丰回应王自如丢件",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E7%8E%8B%E8%87%AA%E5%A6%82%E4%B8%A2%E4%BB%B6%23",
-          "rank": 5,
-          "excerpt": "热搜标记：新",
-          "hotness": "74.1 万"
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "白岩松：首要是查清疑似病猪肉去向",
+          "url": "https://www.toutiao.com/trending/7721200500615433766/",
+          "rank": 2,
+          "excerpt": "热榜标签：hot",
+          "hotness": "1226.5 万"
         }
       ],
       "rank": 14
     },
     {
-      "id": "713d33cf9b59",
-      "term": "江汽集团致歉",
-      "normalized": "江汽集团致歉",
-      "score": 88.4,
-      "heatLabel": "1065.0 万",
+      "id": "f11861b99e13",
+      "term": "10多只老虎组团上冰玩把冰踩塌了",
+      "normalized": "10多只老虎组团上冰玩把冰踩塌了",
+      "score": 87.4,
+      "heatLabel": "714.1 万",
       "category": "其他",
-      "explanation": "该话题进入头条热榜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入百度热搜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "位列头条热榜第 2 名，处于当前榜单最前列。 公开热度为 1065.0 万。",
+      "whyTrending": "当前位列百度热搜第 8 名。 公开热度为 714.1 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "江汽集团致歉",
-          "url": "https://www.toutiao.com/trending/7720821416815398438/",
-          "rank": 2,
-          "excerpt": "热榜标签：hot",
-          "hotness": "1065.0 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "10多只老虎组团上冰玩把冰踩塌了",
+          "url": "https://www.baidu.com/s?wd=10%E5%A4%9A%E5%8F%AA%E8%80%81%E8%99%8E%E7%BB%84%E5%9B%A2%E4%B8%8A%E5%86%B0%E7%8E%A9%E6%8A%8A%E5%86%B0%E8%B8%A9%E5%A1%8C%E4%BA%86",
+          "rank": 8,
+          "excerpt": "近日，洛阳栾川，10多只老虎组团在冰面上玩耍，却不慎将冰面踩塌，画面十分逗趣。",
+          "hotness": "714.1 万"
         }
       ],
       "rank": 15
     },
     {
-      "id": "81f083eddea3",
-      "term": "济南-1℃冻到怀疑人生 体感堪比-20℃",
-      "normalized": "济南1c冻到怀疑人生体感堪比20c",
+      "id": "a1764355d09d",
+      "term": "刘思维发文",
+      "normalized": "刘思维发文",
       "score": 87.4,
-      "heatLabel": "713.8 万",
-      "category": "科技数码",
-      "explanation": "近日，不少济南市民在社交平台发帖讨论，表示济南的-1℃冻到怀疑人生，体感堪比-20℃，出门被刺骨的寒风冻得措手不及，还发出灵魂拷问：“是我不抗冻了？”。",
+      "heatLabel": "49.6 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 8 名。 公开热度为 713.8 万。",
+      "whyTrending": "当前位列微博热搜第 6 名。 公开热度为 49.6 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "济南-1℃冻到怀疑人生 体感堪比-20℃",
-          "url": "https://www.baidu.com/s?wd=%E6%B5%8E%E5%8D%97-1%E2%84%83%E5%86%BB%E5%88%B0%E6%80%80%E7%96%91%E4%BA%BA%E7%94%9F+%E4%BD%93%E6%84%9F%E5%A0%AA%E6%AF%94-20%E2%84%83",
-          "rank": 8,
-          "excerpt": "近日，不少济南市民在社交平台发帖讨论，表示济南的-1℃冻到怀疑人生，体感堪比-20℃，出门被刺骨的寒风冻得措手不及，还发出灵魂拷问：“是我不抗冻了？”",
-          "hotness": "713.8 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "刘思维发文",
+          "url": "https://s.weibo.com/weibo?q=%E5%88%98%E6%80%9D%E7%BB%B4%E5%8F%91%E6%96%87",
+          "rank": 6,
+          "excerpt": "热搜标记：新",
+          "hotness": "49.6 万"
         }
       ],
       "rank": 16
     },
     {
-      "id": "0fdbc438e906",
-      "term": "考研",
-      "normalized": "考研",
-      "score": 87.4,
-      "heatLabel": "58.8 万",
-      "category": "其他",
-      "explanation": "该话题进入微博热搜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "id": "835d19344a63",
+      "term": "特朗普明确表示台湾是中国的一部分",
+      "normalized": "特朗普明确表示台湾是中国的一部分",
+      "score": 85.6,
+      "heatLabel": "704.6 万",
+      "category": "科技数码",
+      "explanation": "当地时间12月18日，特朗普在谈及半导体出口管制时明确表示，芯片在台湾生产就是在中国生产，强调台湾是中国的一部分。学者指出，此表态是对美国对华政治承诺的回归，将成为认定美国对台政策的重要依据。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 6 名。 公开热度为 58.8 万。",
+      "whyTrending": "当前位列百度热搜第 9 名。 公开热度为 704.6 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "考研",
-          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94",
-          "rank": 6,
-          "excerpt": "热搜标记：",
-          "hotness": "58.8 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "特朗普明确表示台湾是中国的一部分",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%98%8E%E7%A1%AE%E8%A1%A8%E7%A4%BA%E5%8F%B0%E6%B9%BE%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%80%E9%83%A8%E5%88%86",
+          "rank": 9,
+          "excerpt": "当地时间12月18日，特朗普在谈及半导体出口管制时明确表示，芯片在台湾生产就是在中国生产，强调台湾是中国的一部分。学者指出，此表态是对美国对华政治承诺的回归，将成为认定美国对台政策的重要依据。",
+          "hotness": "704.6 万"
         }
       ],
       "rank": 17
     },
     {
-      "id": "504bde2fc9f2",
-      "term": "2027年“三农”工作怎么干",
-      "normalized": "2027年三农工作怎么干",
-      "score": 86.8,
-      "heatLabel": "963.6 万",
+      "id": "4ed98670983e",
+      "term": "特朗普直接表态台湾属于中国",
+      "normalized": "特朗普直接表态台湾属于中国",
+      "score": 85.6,
+      "heatLabel": "48.2 万",
       "category": "其他",
-      "explanation": "该话题进入头条热榜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入微博热搜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "位列头条热榜第 3 名，处于当前榜单最前列。 公开热度为 963.6 万。",
+      "whyTrending": "当前位列微博热搜第 7 名。 公开热度为 48.2 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "2027年“三农”工作怎么干",
-          "url": "https://www.toutiao.com/trending/7719729215951732772/",
-          "rank": 3,
-          "excerpt": "",
-          "hotness": "963.6 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "特朗普直接表态台湾属于中国",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%9B%B4%E6%8E%A5%E8%A1%A8%E6%80%81%E5%8F%B0%E6%B9%BE%E5%B1%9E%E4%BA%8E%E4%B8%AD%E5%9B%BD%23",
+          "rank": 7,
+          "excerpt": "热搜标记：",
+          "hotness": "48.2 万"
         }
       ],
       "rank": 18
     },
     {
-      "id": "f0b1c3bdea56",
-      "term": "#魏牌首款纯电中大型SUV上市#",
-      "normalized": "魏牌首款纯电中大型suv上市",
-      "score": 85.6,
-      "heatLabel": "704.7 万",
+      "id": "d141e71ed3bd",
+      "term": "台舆论称特朗普提中国台湾并非口误",
+      "normalized": "台舆论称特朗普提中国台湾并非口误",
+      "score": 85.1,
+      "heatLabel": "1004.2 万",
       "category": "其他",
-      "explanation": "该话题进入百度热搜第 9 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入头条热榜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 9 名。 公开热度为 704.7 万。",
+      "whyTrending": "当前位列头条热榜第 4 名。 公开热度为 1004.2 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "#魏牌首款纯电中大型SUV上市#",
-          "url": "https://www.baidu.com/s?wd=%23%E9%AD%8F%E7%89%8C%E9%A6%96%E6%AC%BE%E7%BA%AF%E7%94%B5%E4%B8%AD%E5%A4%A7%E5%9E%8BSUV%E4%B8%8A%E5%B8%82%23",
-          "rank": 9,
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "台舆论称特朗普提中国台湾并非口误",
+          "url": "https://www.toutiao.com/trending/7720812050401771563/",
+          "rank": 4,
           "excerpt": "",
-          "hotness": "704.7 万"
+          "hotness": "1004.2 万"
         }
       ],
       "rank": 19
     },
     {
-      "id": "3b2289f62fad",
-      "term": "材料不是尊界踏板支架断裂直接原因",
-      "normalized": "材料不是尊界踏板支架断裂直接原因",
-      "score": 85.6,
-      "heatLabel": "39.3 万",
+      "id": "3d8f9fb178f0",
+      "term": "考研数学",
+      "normalized": "考研数学",
+      "score": 83.9,
+      "heatLabel": "40.4 万",
       "category": "其他",
-      "explanation": "该话题进入微博热搜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入微博热搜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 7 名。 公开热度为 39.3 万。",
+      "whyTrending": "当前位列微博热搜第 8 名。 公开热度为 40.4 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "材料不是尊界踏板支架断裂直接原因",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%90%E6%96%99%E4%B8%8D%E6%98%AF%E5%B0%8A%E7%95%8C%E8%B8%8F%E6%9D%BF%E6%94%AF%E6%9E%B6%E6%96%AD%E8%A3%82%E7%9B%B4%E6%8E%A5%E5%8E%9F%E5%9B%A0%23",
-          "rank": 7,
-          "excerpt": "热搜标记：",
-          "hotness": "39.3 万"
+          "title": "考研数学",
+          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6",
+          "rank": 8,
+          "excerpt": "热搜标记：新",
+          "hotness": "40.4 万"
         }
       ],
       "rank": 20
     },
     {
-      "id": "1e6e38caf6d1",
-      "term": "谷爱凌2026年收入1.68亿元",
-      "normalized": "谷爱凌2026年收入168亿元",
-      "score": 83.9,
-      "heatLabel": "33.8 万",
+      "id": "6e4d2611d922",
+      "term": "保洁大叔回应“瑞幸1500元”风波",
+      "normalized": "保洁大叔回应瑞幸1500元风波",
+      "score": 83.8,
+      "heatLabel": "694.5 万",
       "category": "其他",
-      "explanation": "该话题进入微博热搜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "12月18日，辽宁沈阳“保洁大叔”陈景福接受专访，回应“1500元”风波。陈景福称当时人太多问蒙了，因讲错话给品牌造成麻烦而心怀愧疚。经历了这些，陈景福觉得自己好像“稳重一点了”，正在学着应对镜头。陈景福还透露自己和瑞幸的合作还没结束。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 8 名。 公开热度为 33.8 万。",
+      "whyTrending": "当前位列百度热搜第 10 名。 公开热度为 694.5 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "谷爱凌2026年收入1.68亿元",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%B0%B7%E7%88%B1%E5%87%8C2026%E5%B9%B4%E6%94%B6%E5%85%A51.68%E4%BA%BF%E5%85%83%23",
-          "rank": 8,
-          "excerpt": "热搜标记：新",
-          "hotness": "33.8 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "保洁大叔回应“瑞幸1500元”风波",
+          "url": "https://www.baidu.com/s?wd=%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%9B%9E%E5%BA%94%E2%80%9C%E7%91%9E%E5%B9%B81500%E5%85%83%E2%80%9D%E9%A3%8E%E6%B3%A2",
+          "rank": 10,
+          "excerpt": "12月18日，辽宁沈阳“保洁大叔”陈景福接受专访，回应“1500元”风波。陈景福称当时人太多问蒙了，因讲错话给品牌造成麻烦而心怀愧疚。经历了这些，陈景福觉得自己好像“稳重一点了”，正在学着应对镜头。陈景福还透露自己和瑞幸的合作还没结束。",
+          "hotness": "694.5 万"
         }
       ],
       "rank": 21
     },
     {
-      "id": "bf1ebfc837ff",
-      "term": "特朗普：中美关系处于历史最佳水平",
-      "normalized": "特朗普中美关系处于历史最佳水平",
+      "id": "e6e69d3f8518",
+      "term": "胖东来许昌生活广场店延迟关闭",
+      "normalized": "胖东来许昌生活广场店延迟关闭",
       "score": 83.5,
-      "heatLabel": "789.0 万",
+      "heatLabel": "908.6 万",
       "category": "其他",
       "explanation": "该话题进入头条热榜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列头条热榜第 5 名。 公开热度为 789.0 万。",
+      "whyTrending": "当前位列头条热榜第 5 名。 公开热度为 908.6 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
           "id": "toutiao",
           "name": "头条热榜",
-          "title": "特朗普：中美关系处于历史最佳水平",
-          "url": "https://www.toutiao.com/trending/7720832777762901547/",
+          "title": "胖东来许昌生活广场店延迟关闭",
+          "url": "https://www.toutiao.com/trending/7721188693839102474/",
           "rank": 5,
-          "excerpt": "",
-          "hotness": "789.0 万"
+          "excerpt": "热榜标签：new",
+          "hotness": "908.6 万"
         }
       ],
       "rank": 22
     },
     {
-      "id": "7b723df2ab81",
-      "term": "漫威提前上映从造势变埋雷",
-      "normalized": "漫威提前上映从造势变埋雷",
+      "id": "e110cc52057d",
+      "term": "星光大赏节目单",
+      "normalized": "星光大赏节目单",
       "score": 82.2,
-      "heatLabel": "33.4 万",
+      "heatLabel": "38.6 万",
       "category": "其他",
       "explanation": "该话题进入微博热搜第 9 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 9 名。 公开热度为 33.4 万。",
+      "whyTrending": "当前位列微博热搜第 9 名。 公开热度为 38.6 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "漫威提前上映从造势变埋雷",
-          "url": "https://s.weibo.com/weibo?q=%E6%BC%AB%E5%A8%81%E6%8F%90%E5%89%8D%E4%B8%8A%E6%98%A0%E4%BB%8E%E9%80%A0%E5%8A%BF%E5%8F%98%E5%9F%8B%E9%9B%B7",
+          "title": "星光大赏节目单",
+          "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E8%8A%82%E7%9B%AE%E5%8D%95",
           "rank": 9,
           "excerpt": "热搜标记：新",
-          "hotness": "33.4 万"
+          "hotness": "38.6 万"
         }
       ],
       "rank": 23
     },
     {
-      "id": "b77737f7fdb3",
-      "term": "住酒店发现HIV试剂系摆拍敲诈",
-      "normalized": "住酒店发现hiv试剂系摆拍敲诈",
+      "id": "787da15a473a",
+      "term": "“长葛市要划给郑州”系谣言",
+      "normalized": "长葛市要划给郑州系谣言",
       "score": 82.0,
-      "heatLabel": "685.5 万",
-      "category": "文娱体育",
-      "explanation": "该话题进入百度热搜第 11 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "heatLabel": "685.0 万",
+      "category": "科技数码",
+      "explanation": "近日，有网民举报某平台账号发布信息称“临颍县五年内划为许昌市颍川新区”“长葛市规划为郑州市航空港区”，经核实，相关内容均为谣言，属于旧闻炒作、博取流量的不实信息 。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 11 名。 公开热度为 685.5 万。",
+      "whyTrending": "当前位列百度热搜第 11 名。 公开热度为 685.0 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "住酒店发现HIV试剂系摆拍敲诈",
-          "url": "https://www.baidu.com/s?wd=%E4%BD%8F%E9%85%92%E5%BA%97%E5%8F%91%E7%8E%B0HIV%E8%AF%95%E5%89%82%E7%B3%BB%E6%91%86%E6%8B%8D%E6%95%B2%E8%AF%88",
+          "title": "“长葛市要划给郑州”系谣言",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%95%BF%E8%91%9B%E5%B8%82%E8%A6%81%E5%88%92%E7%BB%99%E9%83%91%E5%B7%9E%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80",
           "rank": 11,
-          "excerpt": "近日，一男子住酒店称发现HIV试剂。河北三河：网民自行放置后拍视频敲诈酒店，已刑拘。",
-          "hotness": "685.5 万"
+          "excerpt": "近日，有网民举报某平台账号发布信息称“临颍县五年内划为许昌市颍川新区”“长葛市规划为郑州市航空港区”，经核实，相关内容均为谣言，属于旧闻炒作、博取流量的不实信息 。",
+          "hotness": "685.0 万"
         }
       ],
       "rank": 24
     },
     {
-      "id": "eefcba528dd3",
-      "term": "杜特尔特狱中哀叹：那可是我的女儿",
-      "normalized": "杜特尔特狱中哀叹那可是我的女儿",
+      "id": "0a1833b867f5",
+      "term": "医生：孩子早餐一定要有碳水",
+      "normalized": "医生孩子早餐一定要有碳水",
       "score": 81.9,
-      "heatLabel": "713.9 万",
-      "category": "其他",
+      "heatLabel": "822.2 万",
+      "category": "生活健康",
       "explanation": "该话题进入头条热榜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列头条热榜第 6 名。 公开热度为 713.9 万。",
+      "whyTrending": "当前位列头条热榜第 6 名。 公开热度为 822.2 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
           "id": "toutiao",
           "name": "头条热榜",
-          "title": "杜特尔特狱中哀叹：那可是我的女儿",
-          "url": "https://www.toutiao.com/trending/7720571529016364571/",
+          "title": "医生：孩子早餐一定要有碳水",
+          "url": "https://www.toutiao.com/trending/7720828377245974555/",
           "rank": 6,
-          "excerpt": "热榜标签：hot",
-          "hotness": "713.9 万"
+          "excerpt": "",
+          "hotness": "822.2 万"
         }
       ],
       "rank": 25
     },
     {
-      "id": "1cfc8114cf85",
-      "term": "张萌说许飞终于又被大家看到了",
-      "normalized": "张萌说许飞终于又被大家看到了",
+      "id": "82fa0e2ae813",
+      "term": "妈妈回应27岁脑瘫女孩结婚怀孕",
+      "normalized": "妈妈回应27岁脑瘫女孩结婚怀孕",
       "score": 80.4,
-      "heatLabel": "32.8 万",
+      "heatLabel": "38.5 万",
       "category": "其他",
       "explanation": "该话题进入微博热搜第 10 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 10 名。 公开热度为 32.8 万。",
+      "whyTrending": "当前位列微博热搜第 10 名。 公开热度为 38.5 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "张萌说许飞终于又被大家看到了",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E8%AF%B4%E8%AE%B8%E9%A3%9E%E7%BB%88%E4%BA%8E%E5%8F%88%E8%A2%AB%E5%A4%A7%E5%AE%B6%E7%9C%8B%E5%88%B0%E4%BA%86%23",
+          "title": "妈妈回应27岁脑瘫女孩结婚怀孕",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A6%88%E5%A6%88%E5%9B%9E%E5%BA%9427%E5%B2%81%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95%23",
           "rank": 10,
-          "excerpt": "热搜标记：新",
-          "hotness": "32.8 万"
+          "excerpt": "热搜标记：",
+          "hotness": "38.5 万"
         }
       ],
       "rank": 26
     },
     {
-      "id": "d787d0dae940",
-      "term": "外交部连发4个严重",
-      "normalized": "外交部连发4个严重",
-      "score": 80.2,
-      "heatLabel": "675.4 万",
-      "category": "国际时事",
-      "explanation": "12月18日，外交部发言人就日本通过新版“安保三文件”答记者问。中方表示强烈不满、坚决反对，强调该行为严重背离日方承诺的“专守防卫”原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，严重威胁地区和平稳定。",
+      "id": "6f866ed18bcc",
+      "term": "女子卖金元宝办手续数分钟缩水4000元",
+      "normalized": "女子卖金元宝办手续数分钟缩水4000元",
+      "score": 80.3,
+      "heatLabel": "743.9 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 12 名。 公开热度为 675.4 万。",
+      "whyTrending": "当前位列头条热榜第 7 名。 公开热度为 743.9 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "appearanceCount": 1,
       "history": [
-        "2026-12-19"
-      ],
-      "sources": [
-        {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "外交部连发4个严重",
-          "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E8%BF%9E%E5%8F%914%E4%B8%AA%E4%B8%A5%E9%87%8D",
-          "rank": 12,
-          "excerpt": "12月18日，外交部发言人就日本通过新版“安保三文件”答记者问。中方表示强烈不满、坚决反对，强调该行为严重背离日方承诺的“专守防卫”原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，严重威胁地区和平稳定。",
-          "hotness": "675.4 万"
-        }
-      ],
-      "rank": 27
-    },
-    {
-      "id": "7e6bc9467a9c",
-      "term": "10岁女孩偷拿12700元买苹果手机",
-      "normalized": "10岁女孩偷拿12700元买苹果手机",
-      "score": 78.7,
-      "heatLabel": "584.5 万",
-      "category": "科技数码",
-      "explanation": "该话题进入头条热榜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
-      "explanationBasis": "source",
-      "whyTrending": "当前位列头条热榜第 8 名。 公开热度为 584.5 万。",
-      "status": "new",
-      "rankDelta": null,
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "appearanceCount": 1,
-      "history": [
-        "2026-12-19"
+        "2026-12-20"
       ],
       "sources": [
         {
           "id": "toutiao",
           "name": "头条热榜",
-          "title": "10岁女孩偷拿12700元买苹果手机",
-          "url": "https://www.toutiao.com/trending/7717991260577464841/",
-          "rank": 8,
+          "title": "女子卖金元宝办手续数分钟缩水4000元",
+          "url": "https://www.toutiao.com/trending/7721182967783768614/",
+          "rank": 7,
           "excerpt": "热榜标签：new",
-          "hotness": "584.5 万"
+          "hotness": "743.9 万"
+        }
+      ],
+      "rank": 27
+    },
+    {
+      "id": "acbef79641dc",
+      "term": "刘德华14岁女儿现身演唱会",
+      "normalized": "刘德华14岁女儿现身演唱会",
+      "score": 80.2,
+      "heatLabel": "675.7 万",
+      "category": "文娱体育",
+      "explanation": "近日，刘德华举办演唱会，妻子朱丽蒨与14岁女儿刘向蕙现身台下聆听。现场刘德华不仅分享隐婚经过，还播放女儿语音调侃。台下的刘向蕙一头长卷发，气质优雅少女感满满，长相酷似母亲。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 12 名。 公开热度为 675.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-20"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "刘德华14岁女儿现身演唱会",
+          "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E14%E5%B2%81%E5%A5%B3%E5%84%BF%E7%8E%B0%E8%BA%AB%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "rank": 12,
+          "excerpt": "近日，刘德华举办演唱会，妻子朱丽蒨与14岁女儿刘向蕙现身台下聆听。现场刘德华不仅分享隐婚经过，还播放女儿语音调侃。台下的刘向蕙一头长卷发，气质优雅少女感满满，长相酷似母亲。",
+          "hotness": "675.7 万"
         }
       ],
       "rank": 28
     },
     {
-      "id": "6278ebf4122c",
-      "term": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
-      "normalized": "这将是你见过最帅的宝可梦对战甲贺忍蛙vs喷火龙",
-      "score": 72.0,
-      "heatLabel": "316.9 万 播放",
-      "category": "科技数码",
-      "explanation": "UP 主：时命AIGC。本视频为个人兴趣制作的二次创作，纯属交流，无任何商业用途及盈利目的。 这期做爽了，虽然花了不少积分，但是值得。这就是我心目中的宝可梦战斗，实在是太酷了！兄弟们，可以猜猜视频中甲贺忍蛙和喷火龙用了哪些技能。",
-      "explanationBasis": "source",
-      "whyTrending": "位列B 站热门第 1 名，处于当前榜单最前列。 公开热度为 316.9 万 播放。",
-      "status": "ongoing",
-      "rankDelta": 0,
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-19",
-      "appearanceCount": 2,
-      "history": [
-        "2026-12-18",
-        "2026-12-19"
-      ],
-      "sources": [
-        {
-          "id": "bilibili",
-          "name": "B 站热门",
-          "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
-          "url": "https://b23.tv/BV12cUTzvEWa",
-          "rank": 1,
-          "excerpt": "UP 主：时命AIGC。本视频为个人兴趣制作的二次创作，纯属交流，无任何商业用途及盈利目的。 这期做爽了，虽然花了不少积分，但是值得。这就是我心目中的宝可梦战斗，实在是太酷了！兄弟们，可以猜猜视频中甲贺忍蛙和喷火龙用了哪些技能",
-          "hotness": "316.9 万 播放"
-        }
-      ],
-      "rank": 29
-    },
-    {
       "id": "fffb9e48cb68",
       "term": "《我家闹人了》",
       "normalized": "我家闹人了",
-      "score": 70.7,
-      "heatLabel": "367.0 万 播放",
+      "score": 72.0,
+      "heatLabel": "509.3 万 播放",
       "category": "其他",
       "explanation": "UP 主：Flicker2045。《万妖城怪谈》第三话|《我家闹人了》 本作品使用@LibTV制作 六岁那年，张大宝说自己床底下有鬼，全家都不信。二十六年后，那只鬼跑去报了案。“我家闹人了!”。",
       "explanationBasis": "source",
-      "whyTrending": "位列B 站热门第 2 名，处于当前榜单最前列。 公开热度为 367.0 万 播放。",
-      "status": "new",
-      "rankDelta": null,
+      "whyTrending": "位列B 站热门第 1 名，处于当前榜单最前列。 公开热度为 509.3 万 播放。",
+      "status": "ongoing",
+      "rankDelta": 1,
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "appearanceCount": 1,
+      "lastSeen": "2026-12-20",
+      "appearanceCount": 2,
       "history": [
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "sources": [
         {
@@ -1008,9 +968,40 @@
           "name": "B 站热门",
           "title": "《我家闹人了》",
           "url": "https://b23.tv/BV1XAmRz1EQy",
-          "rank": 2,
+          "rank": 1,
           "excerpt": "UP 主：Flicker2045。《万妖城怪谈》第三话|《我家闹人了》 本作品使用@LibTV制作 六岁那年，张大宝说自己床底下有鬼，全家都不信。二十六年后，那只鬼跑去报了案。“我家闹人了!”",
-          "hotness": "367.0 万 播放"
+          "hotness": "509.3 万 播放"
+        }
+      ],
+      "rank": 29
+    },
+    {
+      "id": "461756eb8191",
+      "term": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
+      "normalized": "苏轼辛弃疾两大豪放派词人以词会友言出即法随",
+      "score": 70.7,
+      "heatLabel": "353.9 万 播放",
+      "category": "科技数码",
+      "explanation": "UP 主：时命AIGC。本视频由Seko生成 苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随。",
+      "explanationBasis": "source",
+      "whyTrending": "位列B 站热门第 2 名，处于当前榜单最前列。 公开热度为 353.9 万 播放。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-20"
+      ],
+      "sources": [
+        {
+          "id": "bilibili",
+          "name": "B 站热门",
+          "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
+          "url": "https://b23.tv/BV1oxmZz4EPL",
+          "rank": 2,
+          "excerpt": "UP 主：时命AIGC。本视频由Seko生成 苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随。",
+          "hotness": "353.9 万 播放"
         }
       ],
       "rank": 30
@@ -1028,16 +1019,16 @@
       "status": "ongoing",
       "rankDelta": 0,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-19",
-      "appearanceCount": 9,
+      "lastSeen": "2026-12-20",
+      "appearanceCount": 10,
       "history": [
-        "2026-12-12",
         "2026-12-13",
         "2026-12-14",
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "sources": [
         {
@@ -1065,16 +1056,16 @@
       "status": "ongoing",
       "rankDelta": 0,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-19",
-      "appearanceCount": 9,
+      "lastSeen": "2026-12-20",
+      "appearanceCount": 10,
       "history": [
-        "2026-12-12",
         "2026-12-13",
         "2026-12-14",
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "sources": [
         {
