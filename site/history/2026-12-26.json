@@ -1,0 +1,1074 @@
+{
+  "version": 1,
+  "edition": "2026-12-26",
+  "generatedAt": "2026-12-26T12:28:49+08:00",
+  "nextUpdateAt": "2026-12-27T08:00:00+08:00",
+  "timeZone": "Asia/Singapore",
+  "isDemo": false,
+  "summary": {
+    "topicCount": 32,
+    "sourceCount": 5,
+    "newCount": 30,
+    "ongoingCount": 2,
+    "newSourceCount": 4
+  },
+  "explanation": {
+    "mode": "source",
+    "aiUpdated": 0,
+    "note": "部分或全部解释已自动回退到公开摘要；AI 整理错误：Expecting value: line 1 column 1 (char 0)"
+  },
+  "sources": [
+    {
+      "id": "baidu",
+      "name": "百度热搜",
+      "description": "综合搜索热度与新闻摘要",
+      "status": "ok",
+      "itemCount": 12,
+      "checkedAt": "2026-12-26T12:28:49+08:00",
+      "error": ""
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "description": "公开讨论与实时话题",
+      "status": "ok",
+      "itemCount": 12,
+      "checkedAt": "2026-12-26T12:28:52+08:00",
+      "error": ""
+    },
+    {
+      "id": "toutiao",
+      "name": "头条热榜",
+      "description": "新闻事件与大众关注",
+      "status": "ok",
+      "itemCount": 10,
+      "checkedAt": "2026-12-26T12:28:54+08:00",
+      "error": ""
+    },
+    {
+      "id": "bilibili",
+      "name": "B 站热门",
+      "description": "视频内容与年轻用户兴趣",
+      "status": "ok",
+      "itemCount": 6,
+      "checkedAt": "2026-12-26T12:28:55+08:00",
+      "error": ""
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书推荐",
+      "description": "公开笔记与生活方式趋势",
+      "status": "cached",
+      "itemCount": 6,
+      "checkedAt": "2026-12-26T12:28:55+08:00",
+      "error": "实时读取不可用，使用最近缓存：OpenCLI 未安装；需要现有 Chrome 小红书会话",
+      "cacheFetchedAt": "2026-12-10T17:04:09+08:00"
+    }
+  ],
+  "topics": [
+    {
+      "id": "c1d144cb574f",
+      "term": "车船税即将调整 你家车受影响吗",
+      "normalized": "车船税即将调整你家车受影响吗",
+      "score": 100.0,
+      "heatLabel": "780.8 万",
+      "category": "其他",
+      "explanation": "2027年1月1日起，1.6升以下节能燃油车不再减半征车船税，插混、增程式改为按发动机排量分档计税，纯电商用车取消免征；纯电私家车和普通燃油车不受影响。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 1 名，处于当前榜单最前列。 公开热度为 780.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "车船税即将调整 你家车受影响吗",
+          "url": "https://www.baidu.com/s?wd=%E8%BD%A6%E8%88%B9%E7%A8%8E%E5%8D%B3%E5%B0%86%E8%B0%83%E6%95%B4+%E4%BD%A0%E5%AE%B6%E8%BD%A6%E5%8F%97%E5%BD%B1%E5%93%8D%E5%90%97",
+          "rank": 1,
+          "excerpt": "2027年1月1日起，1.6升以下节能燃油车不再减半征车船税，插混、增程式改为按发动机排量分档计税，纯电商用车取消免征；纯电私家车和普通燃油车不受影响。",
+          "hotness": "780.8 万"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "id": "3661251718dc",
+      "term": "妈妈陪读职高孩子 爸爸第一个反对",
+      "normalized": "妈妈陪读职高孩子爸爸第一个反对",
+      "score": 98.2,
+      "heatLabel": "771.3 万",
+      "category": "其他",
+      "explanation": "12月25日报道，杭州妈妈晶晶为读职高的儿子在校边租房陪读，每天通勤2小时。孩子爸爸第一个反对，称孩子读职高没必要管这么紧；她反问，重高家长能陪读，职高家长为什么不行？",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 2 名，处于当前榜单最前列。 公开热度为 771.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "妈妈陪读职高孩子 爸爸第一个反对",
+          "url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E9%99%AA%E8%AF%BB%E8%81%8C%E9%AB%98%E5%AD%A9%E5%AD%90+%E7%88%B8%E7%88%B8%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8F%8D%E5%AF%B9",
+          "rank": 2,
+          "excerpt": "12月25日报道，杭州妈妈晶晶为读职高的儿子在校边租房陪读，每天通勤2小时。孩子爸爸第一个反对，称孩子读职高没必要管这么紧；她反问，重高家长能陪读，职高家长为什么不行？",
+          "hotness": "771.3 万"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "id": "c4e1123d5f32",
+      "term": "2026这些突破振奋人心",
+      "normalized": "2026这些突破振奋人心",
+      "score": 96.4,
+      "heatLabel": "761.7 万",
+      "category": "其他",
+      "explanation": "2026年是“十五五”开局之年，这一年“世界第一”“历史新高”频现，一桩桩突破、一份份荣光汇聚成向前生长的磅礴力量，一组海报骄傲回顾我国2026年高光时刻。2027年新的征程即将开启，让我们向着新的目标，出发！",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 3 名，处于当前榜单最前列。 公开热度为 761.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "2026这些突破振奋人心",
+          "url": "https://www.baidu.com/s?wd=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83",
+          "rank": 3,
+          "excerpt": "2026年是“十五五”开局之年，这一年“世界第一”“历史新高”频现，一桩桩突破、一份份荣光汇聚成向前生长的磅礴力量，一组海报骄傲回顾我国2026年高光时刻。2027年新的征程即将开启，让我们向着新的目标，出发！",
+          "hotness": "761.7 万"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "id": "582b40ab6761",
+      "term": "存储芯片价格或将反转",
+      "normalized": "存储芯片价格或将反转",
+      "score": 96.0,
+      "heatLabel": "107.3 万",
+      "category": "科技数码",
+      "explanation": "该话题进入微博热搜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 1 名，处于当前榜单最前列。 公开热度为 107.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "存储芯片价格或将反转",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E6%88%96%E5%B0%86%E5%8F%8D%E8%BD%AC%23",
+          "rank": 1,
+          "excerpt": "热搜标记：新",
+          "hotness": "107.3 万"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "id": "543d26d406c8",
+      "term": "22岁乡镇女教师厕所烧炭中毒身亡",
+      "normalized": "22岁乡镇女教师厕所烧炭中毒身亡",
+      "score": 94.6,
+      "heatLabel": "752.3 万",
+      "category": "其他",
+      "explanation": "12月26日报道，湖南娄底22岁乡镇女教师在任职小学厕所烧炭中毒身亡；家属希望查清是否因职场排挤或失恋所致，校长称不存在排挤和加重工作压力的情况。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 4 名。 公开热度为 752.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "22岁乡镇女教师厕所烧炭中毒身亡",
+          "url": "https://www.baidu.com/s?wd=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E4%B8%AD%E6%AF%92%E8%BA%AB%E4%BA%A1",
+          "rank": 4,
+          "excerpt": "12月26日报道，湖南娄底22岁乡镇女教师在任职小学厕所烧炭中毒身亡；家属希望查清是否因职场排挤或失恋所致，校长称不存在排挤和加重工作压力的情况。",
+          "hotness": "752.3 万"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "id": "241a3a170271",
+      "term": "中国人均每年吃巧克力不到100克",
+      "normalized": "中国人均每年吃巧克力不到100克",
+      "score": 94.3,
+      "heatLabel": "77.5 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 2 名，处于当前榜单最前列。 公开热度为 77.5 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "中国人均每年吃巧克力不到100克",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B%23",
+          "rank": 2,
+          "excerpt": "热搜标记：新",
+          "hotness": "77.5 万"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "id": "18c82f7d52ba",
+      "term": "女生担心被哥嫂吃绝户提前立遗嘱",
+      "normalized": "女生担心被哥嫂吃绝户提前立遗嘱",
+      "score": 92.8,
+      "heatLabel": "742.9 万",
+      "category": "其他",
+      "explanation": "近日，上海一95后女生立遗嘱将大部分财产赠予好友，仅预留部分现金给父母养老。此前，该女生重病住院时听到哥嫂讨论其财产归属，担心被“吃绝户”。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 5 名。 公开热度为 742.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "女生担心被哥嫂吃绝户提前立遗嘱",
+          "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E7%94%9F%E6%8B%85%E5%BF%83%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E6%8F%90%E5%89%8D%E7%AB%8B%E9%81%97%E5%98%B1",
+          "rank": 5,
+          "excerpt": "近日，上海一95后女生立遗嘱将大部分财产赠予好友，仅预留部分现金给父母养老。此前，该女生重病住院时听到哥嫂讨论其财产归属，担心被“吃绝户”。",
+          "hotness": "742.9 万"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "id": "315e6e90ab35",
+      "term": "30项硬举措护航民营经济",
+      "normalized": "30项硬举措护航民营经济",
+      "score": 92.5,
+      "heatLabel": "61.4 万",
+      "category": "财经商业",
+      "explanation": "该话题进入微博热搜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 3 名，处于当前榜单最前列。 公开热度为 61.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "30项硬举措护航民营经济",
+          "url": "https://s.weibo.com/weibo?q=%2330%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%23",
+          "rank": 3,
+          "excerpt": "热搜标记：",
+          "hotness": "61.4 万"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "id": "3f1694ecc0dd",
+      "term": "演员周连生去世",
+      "normalized": "演员周连生去世",
+      "score": 91.0,
+      "heatLabel": "733.1 万",
+      "category": "文娱体育",
+      "explanation": "据中国评剧院消息，中国评剧院演员，评剧小生名家周连生同志，于2026年12月24日在京逝世，终年80岁。此前，他14岁投身评剧事业专工小生，代表作有《刘伶醉酒》等，曾多次荣获省市级汇演一等奖。退休后他仍坚守教学岗位，为评剧传承倾注心血。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 6 名。 公开热度为 733.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "演员周连生去世",
+          "url": "https://www.baidu.com/s?wd=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96",
+          "rank": 6,
+          "excerpt": "据中国评剧院消息，中国评剧院演员，评剧小生名家周连生同志，于2026年12月24日在京逝世，终年80岁。此前，他14岁投身评剧事业专工小生，代表作有《刘伶醉酒》等，曾多次荣获省市级汇演一等奖。退休后他仍坚守教学岗位，为评剧传承倾注心血。",
+          "hotness": "733.1 万"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "id": "9e0b408b9ddb",
+      "term": "后会友期节目组太傲慢了",
+      "normalized": "后会友期节目组太傲慢了",
+      "score": 90.8,
+      "heatLabel": "58.4 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 4 名。 公开热度为 58.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "后会友期节目组太傲慢了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23",
+          "rank": 4,
+          "excerpt": "热搜标记：热",
+          "hotness": "58.4 万"
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "id": "7dcec05695d9",
+      "term": "轿车撞翻电动车 司机拒不承认",
+      "normalized": "轿车撞翻电动车司机拒不承认",
+      "score": 90.0,
+      "heatLabel": "965.6 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 1 名，处于当前榜单最前列。 公开热度为 965.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "轿车撞翻电动车 司机拒不承认",
+          "url": "https://www.toutiao.com/trending/7723185707729044018/",
+          "rank": 1,
+          "excerpt": "热榜标签：new",
+          "hotness": "965.6 万"
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "id": "a1aa82e7a072",
+      "term": "安雯账号发讣告：丧事从简 谢绝吊唁",
+      "normalized": "安雯账号发讣告丧事从简谢绝吊唁",
+      "score": 89.2,
+      "heatLabel": "723.8 万",
+      "category": "其他",
+      "explanation": "12月26日，87版《红楼梦》晴雯扮演者安雯（本名张静琳）社交账号发布讣告：张静琳女士，因病于12月20日在北京逝世，享年65岁。遵照家属意愿，丧事从简，谢绝吊唁，不打扰逝者安宁。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 7 名。 公开热度为 723.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "安雯账号发讣告：丧事从简 谢绝吊唁",
+          "url": "https://www.baidu.com/s?wd=%E5%AE%89%E9%9B%AF%E8%B4%A6%E5%8F%B7%E5%8F%91%E8%AE%A3%E5%91%8A%EF%BC%9A%E4%B8%A7%E4%BA%8B%E4%BB%8E%E7%AE%80+%E8%B0%A2%E7%BB%9D%E5%90%8A%E5%94%81",
+          "rank": 7,
+          "excerpt": "12月26日，87版《红楼梦》晴雯扮演者安雯（本名张静琳）社交账号发布讣告：张静琳女士，因病于12月20日在北京逝世，享年65岁。遵照家属意愿，丧事从简，谢绝吊唁，不打扰逝者安宁。",
+          "hotness": "723.8 万"
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "id": "88bb8efdcef2",
+      "term": "金价暴跌核心原因",
+      "normalized": "金价暴跌核心原因",
+      "score": 89.1,
+      "heatLabel": "43.8 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 5 名。 公开热度为 43.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "金价暴跌核心原因",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0%23",
+          "rank": 5,
+          "excerpt": "热搜标记：",
+          "hotness": "43.8 万"
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "id": "93d09046ed0a",
+      "term": "女子一周内累计变现4公斤黄金",
+      "normalized": "女子一周内累计变现4公斤黄金",
+      "score": 88.4,
+      "heatLabel": "873.7 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 2 名，处于当前榜单最前列。 公开热度为 873.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "女子一周内累计变现4公斤黄金",
+          "url": "https://www.toutiao.com/trending/7722667583408783411/",
+          "rank": 2,
+          "excerpt": "",
+          "hotness": "873.7 万"
+        }
+      ],
+      "rank": 14
+    },
+    {
+      "id": "6e6535fd1bbd",
+      "term": "厉娜 想和好",
+      "normalized": "厉娜想和好",
+      "score": 87.4,
+      "heatLabel": "28.3 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 6 名。 公开热度为 28.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "厉娜 想和好",
+          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%20%E6%83%B3%E5%92%8C%E5%A5%BD",
+          "rank": 6,
+          "excerpt": "热搜标记：",
+          "hotness": "28.3 万"
+        }
+      ],
+      "rank": 15
+    },
+    {
+      "id": "7d9df7f86caa",
+      "term": "总在凌晨2-4点醒可能是身体在求救",
+      "normalized": "总在凌晨24点醒可能是身体在求救",
+      "score": 87.4,
+      "heatLabel": "714.3 万",
+      "category": "生活健康",
+      "explanation": "2024年8月《细胞代谢》研究发现，碎片化睡眠会引起全身炎症。专家指出，凌晨2~4点早醒是抑郁发作的典型生物学特征；此外，腿抽筋、晨起头晕等4种睡眠表现可能提示血液黏稠度高。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 8 名。 公开热度为 714.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "总在凌晨2-4点醒可能是身体在求救",
+          "url": "https://www.baidu.com/s?wd=%E6%80%BB%E5%9C%A8%E5%87%8C%E6%99%A82-4%E7%82%B9%E9%86%92%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E6%B1%82%E6%95%91",
+          "rank": 8,
+          "excerpt": "2024年8月《细胞代谢》研究发现，碎片化睡眠会引起全身炎症。专家指出，凌晨2~4点早醒是抑郁发作的典型生物学特征；此外，腿抽筋、晨起头晕等4种睡眠表现可能提示血液黏稠度高。",
+          "hotness": "714.3 万"
+        }
+      ],
+      "rank": 16
+    },
+    {
+      "id": "6ed81ad1bd64",
+      "term": "信心从“向上箭头”里读出来",
+      "normalized": "信心从向上箭头里读出来",
+      "score": 86.8,
+      "heatLabel": "790.6 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 3 名，处于当前榜单最前列。 公开热度为 790.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "信心从“向上箭头”里读出来",
+          "url": "https://www.toutiao.com/trending/7723008708325851145/",
+          "rank": 3,
+          "excerpt": "",
+          "hotness": "790.6 万"
+        }
+      ],
+      "rank": 17
+    },
+    {
+      "id": "cbf9c3e78dcb",
+      "term": "为啥有那么多人相信有假鸡蛋的原因",
+      "normalized": "为啥有那么多人相信有假鸡蛋的原因",
+      "score": 85.6,
+      "heatLabel": "26.5 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 7 名。 公开热度为 26.5 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "为啥有那么多人相信有假鸡蛋的原因",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E5%95%A5%E6%9C%89%E9%82%A3%E4%B9%88%E5%A4%9A%E4%BA%BA%E7%9B%B8%E4%BF%A1%E6%9C%89%E5%81%87%E9%B8%A1%E8%9B%8B%E7%9A%84%E5%8E%9F%E5%9B%A0%23",
+          "rank": 7,
+          "excerpt": "热搜标记：新",
+          "hotness": "26.5 万"
+        }
+      ],
+      "rank": 18
+    },
+    {
+      "id": "402490266d7b",
+      "term": "章子怡芭莎封面被吐槽像网红",
+      "normalized": "章子怡芭莎封面被吐槽像网红",
+      "score": 85.6,
+      "heatLabel": "704.6 万",
+      "category": "国际时事",
+      "explanation": "近日，《时尚芭莎》开年刊封面释出，章子怡造型遭吐槽。因紫色眼影、亮片眼妆、嘟嘟唇等网红元素堆砌及过度磨皮处理，成片被指掩盖面部真实纹理，失去高级质感，与国际影后气场格格不入，令网友难以接受。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 9 名。 公开热度为 704.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "章子怡芭莎封面被吐槽像网红",
+          "url": "https://www.baidu.com/s?wd=%E7%AB%A0%E5%AD%90%E6%80%A1%E8%8A%AD%E8%8E%8E%E5%B0%81%E9%9D%A2%E8%A2%AB%E5%90%90%E6%A7%BD%E5%83%8F%E7%BD%91%E7%BA%A2",
+          "rank": 9,
+          "excerpt": "近日，《时尚芭莎》开年刊封面释出，章子怡造型遭吐槽。因紫色眼影、亮片眼妆、嘟嘟唇等网红元素堆砌及过度磨皮处理，成片被指掩盖面部真实纹理，失去高级质感，与国际影后气场格格不入，令网友难以接受。",
+          "hotness": "704.6 万"
+        }
+      ],
+      "rank": 19
+    },
+    {
+      "id": "5c8ba2e87235",
+      "term": "探访武汉东湖宾馆毛主席故居",
+      "normalized": "探访武汉东湖宾馆毛主席故居",
+      "score": 85.1,
+      "heatLabel": "715.3 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 4 名。 公开热度为 715.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "探访武汉东湖宾馆毛主席故居",
+          "url": "https://www.toutiao.com/trending/7723189487009792054/",
+          "rank": 4,
+          "excerpt": "热榜标签：hot",
+          "hotness": "715.3 万"
+        }
+      ],
+      "rank": 20
+    },
+    {
+      "id": "0ed4c0283379",
+      "term": "中国AI公司拒绝向Anthropic授权",
+      "normalized": "中国ai公司拒绝向anthropic授权",
+      "score": 83.9,
+      "heatLabel": "26.1 万",
+      "category": "科技数码",
+      "explanation": "该话题进入微博热搜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 8 名。 公开热度为 26.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "中国AI公司拒绝向Anthropic授权",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%23",
+          "rank": 8,
+          "excerpt": "热搜标记：",
+          "hotness": "26.1 万"
+        }
+      ],
+      "rank": 21
+    },
+    {
+      "id": "be095084b92e",
+      "term": "舅舅出4万供上学 外甥毕业拒还钱",
+      "normalized": "舅舅出4万供上学外甥毕业拒还钱",
+      "score": 83.8,
+      "heatLabel": "694.7 万",
+      "category": "其他",
+      "explanation": "近日，网上一则热搜话题引发海量讨论。一名刚毕业的年轻人在网上发帖求助，大学四年，舅舅每年固定拿出1万元资助他读书，累计资助金额4万元。待年轻人工作稳定后，舅舅向他提出了一个小小的请求：希望他每月归还500元却遭到拒绝。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 10 名。 公开热度为 694.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "舅舅出4万供上学 外甥毕业拒还钱",
+          "url": "https://www.baidu.com/s?wd=%E8%88%85%E8%88%85%E5%87%BA4%E4%B8%87%E4%BE%9B%E4%B8%8A%E5%AD%A6+%E5%A4%96%E7%94%A5%E6%AF%95%E4%B8%9A%E6%8B%92%E8%BF%98%E9%92%B1",
+          "rank": 10,
+          "excerpt": "近日，网上一则热搜话题引发海量讨论。一名刚毕业的年轻人在网上发帖求助，大学四年，舅舅每年固定拿出1万元资助他读书，累计资助金额4万元。待年轻人工作稳定后，舅舅向他提出了一个小小的请求：希望他每月归还500元却遭到拒绝。",
+          "hotness": "694.7 万"
+        }
+      ],
+      "rank": 22
+    },
+    {
+      "id": "6256b0bbabde",
+      "term": "七旬老人买889万元保险无力续缴",
+      "normalized": "七旬老人买889万元保险无力续缴",
+      "score": 83.5,
+      "heatLabel": "647.3 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 5 名。 公开热度为 647.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "七旬老人买889万元保险无力续缴",
+          "url": "https://www.toutiao.com/trending/7723440122816892452/",
+          "rank": 5,
+          "excerpt": "热榜标签：new",
+          "hotness": "647.3 万"
+        }
+      ],
+      "rank": 23
+    },
+    {
+      "id": "00aaa5959254",
+      "term": "田曦薇张凌赫 脚尖摩挲",
+      "normalized": "田曦薇张凌赫脚尖摩挲",
+      "score": 82.2,
+      "heatLabel": "24.4 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 9 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 9 名。 公开热度为 24.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "田曦薇张凌赫 脚尖摩挲",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E5%BC%A0%E5%87%8C%E8%B5%AB%20%E8%84%9A%E5%B0%96%E6%91%A9%E6%8C%B2",
+          "rank": 9,
+          "excerpt": "热搜标记：新",
+          "hotness": "24.4 万"
+        }
+      ],
+      "rank": 24
+    },
+    {
+      "id": "80b18eac4135",
+      "term": "2027是无春年不宜婚嫁？专家辟谣",
+      "normalized": "2027是无春年不宜婚嫁专家辟谣",
+      "score": 82.0,
+      "heatLabel": "685.0 万",
+      "category": "其他",
+      "explanation": "近期专家辟谣“2027羊年无春年不宜婚嫁”的说法，指出无春年只是没有立春日，与吉凶福祸婚丧嫁娶无关。此前，民间一直流传无春年不宜婚嫁的说法。2027年元旦将近，广州、深圳、佛山、珠海等地当天结婚登记全时段号源均已约满。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 11 名。 公开热度为 685.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "2027是无春年不宜婚嫁？专家辟谣",
+          "url": "https://www.baidu.com/s?wd=2027%E6%98%AF%E6%97%A0%E6%98%A5%E5%B9%B4%E4%B8%8D%E5%AE%9C%E5%A9%9A%E5%AB%81%EF%BC%9F%E4%B8%93%E5%AE%B6%E8%BE%9F%E8%B0%A3",
+          "rank": 11,
+          "excerpt": "近期专家辟谣“2027羊年无春年不宜婚嫁”的说法，指出无春年只是没有立春日，与吉凶福祸婚丧嫁娶无关。此前，民间一直流传无春年不宜婚嫁的说法。2027年元旦将近，广州、深圳、佛山、珠海等地当天结婚登记全时段号源均已约满。",
+          "hotness": "685.0 万"
+        }
+      ],
+      "rank": 25
+    },
+    {
+      "id": "ae3c9e241abe",
+      "term": "零下25℃停暖普京质问官员钱去哪了",
+      "normalized": "零下25c停暖普京质问官员钱去哪了",
+      "score": 81.9,
+      "heatLabel": "585.7 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 6 名。 公开热度为 585.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "零下25℃停暖普京质问官员钱去哪了",
+          "url": "https://www.toutiao.com/trending/7723102990684454938/",
+          "rank": 6,
+          "excerpt": "",
+          "hotness": "585.7 万"
+        }
+      ],
+      "rank": 26
+    },
+    {
+      "id": "96b21b5b31eb",
+      "term": "PEL",
+      "normalized": "pel",
+      "score": 80.4,
+      "heatLabel": "24.1 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 10 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 10 名。 公开热度为 24.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "PEL",
+          "url": "https://s.weibo.com/weibo?q=PEL",
+          "rank": 10,
+          "excerpt": "热搜标记：新",
+          "hotness": "24.1 万"
+        }
+      ],
+      "rank": 27
+    },
+    {
+      "id": "6ed452eefa55",
+      "term": "各地游客齐聚韶山缅怀毛泽东",
+      "normalized": "各地游客齐聚韶山缅怀毛泽东",
+      "score": 80.3,
+      "heatLabel": "529.9 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 7 名。 公开热度为 529.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "各地游客齐聚韶山缅怀毛泽东",
+          "url": "https://www.toutiao.com/trending/7723391071308222006/",
+          "rank": 7,
+          "excerpt": "热榜标签：hot",
+          "hotness": "529.9 万"
+        }
+      ],
+      "rank": 28
+    },
+    {
+      "id": "e6c34cc703ce",
+      "term": "2027春晚小品《心病》- 烂梗篇",
+      "normalized": "2027春晚小品心病烂梗篇",
+      "score": 72.0,
+      "heatLabel": "232.4 万 播放",
+      "category": "其他",
+      "explanation": "该话题进入B 站热门第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列B 站热门第 1 名，处于当前榜单最前列。 公开热度为 232.4 万 播放。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "bilibili",
+          "name": "B 站热门",
+          "title": "2027春晚小品《心病》- 烂梗篇",
+          "url": "https://b23.tv/BV1ZfSszkEgj",
+          "rank": 1,
+          "excerpt": "UP 主：正橘级。内容仅供娱乐，提前预祝新年快乐",
+          "hotness": "232.4 万 播放"
+        }
+      ],
+      "rank": 29
+    },
+    {
+      "id": "e9be51da0fcb",
+      "term": "《猫咪代码开源》",
+      "normalized": "猫咪代码开源",
+      "score": 70.7,
+      "heatLabel": "546.9 万 播放",
+      "category": "其他",
+      "explanation": "该话题进入B 站热门第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列B 站热门第 2 名，处于当前榜单最前列。 公开热度为 546.9 万 播放。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "bilibili",
+          "name": "B 站热门",
+          "title": "《猫咪代码开源》",
+          "url": "https://b23.tv/BV1ZfUDzyEtU",
+          "rank": 2,
+          "excerpt": "UP 主：龙馍馍。喜欢请来个三连啊 谢谢啦！",
+          "hotness": "546.9 万 播放"
+        }
+      ],
+      "rank": 30
+    },
+    {
+      "id": "e533dfa55100",
+      "term": "决定生孩子的人根本没准备好承担风险",
+      "normalized": "决定生孩子的人根本没准备好承担风险",
+      "score": 70.0,
+      "heatLabel": "4.6万 赞",
+      "category": "其他",
+      "explanation": "这是小红书推荐流中的公开笔记，标题关注“决定生孩子的人根本没准备好承担风险”。公开信息只包含标题、作者和互动数据，具体语境需查看原文。",
+      "explanationBasis": "source",
+      "whyTrending": "该笔记是小红书推荐流中的第 1 个样本，公开点赞为 4.6万 赞。推荐流会因账号而异，不等同于全站热榜。",
+      "status": "ongoing",
+      "rankDelta": 0,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 16,
+      "history": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "xiaohongshu",
+          "name": "小红书推荐",
+          "title": "决定生孩子的人根本没准备好承担风险",
+          "url": "https://www.xiaohongshu.com/explore/6af3de21000000002b033703?xsec_token=ABieq4n7a9gPYqQpfFvTUKCK4bA46RC4woXGl1G5QIArs%3D&xsec_source=",
+          "rank": 1,
+          "excerpt": "小红书图文笔记；作者：momo；公开点赞：4.6万",
+          "hotness": "4.6万 赞"
+        }
+      ],
+      "rank": 31
+    },
+    {
+      "id": "960c4c1456b1",
+      "term": "这是正经小动物乐团吗 孙膑宝宝",
+      "normalized": "这是正经小动物乐团吗孙膑宝宝",
+      "score": 68.7,
+      "heatLabel": "2.8万 赞",
+      "category": "文娱体育",
+      "explanation": "这是小红书推荐流中的公开笔记，标题关注“这是正经小动物乐团吗 孙膑宝宝”。公开信息只包含标题、作者和互动数据，具体语境需查看原文。",
+      "explanationBasis": "source",
+      "whyTrending": "该笔记是小红书推荐流中的第 2 个样本，公开点赞为 2.8万 赞。推荐流会因账号而异，不等同于全站热榜。",
+      "status": "ongoing",
+      "rankDelta": 0,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-26",
+      "appearanceCount": 16,
+      "history": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "xiaohongshu",
+          "name": "小红书推荐",
+          "title": "这是正经小动物乐团吗 孙膑宝宝",
+          "url": "https://www.xiaohongshu.com/explore/6af91dde000000002a024205?xsec_token=ABTbqZ-Bjli_Xh5FaHLRNHfSVUSmd9N4REVIwKmCgEfo4%3D&xsec_source=",
+          "rank": 2,
+          "excerpt": "小红书视频笔记；作者：疯狂星期一；公开点赞：2.8万",
+          "hotness": "2.8万 赞"
+        }
+      ],
+      "rank": 32
+    }
+  ]
+}

@@ -1,11 +1,17 @@
 {
   "latest": {
-    "date": "2026-12-25",
-    "url": "history/2026-12-25.json",
+    "date": "2026-12-26",
+    "url": "history/2026-12-26.json",
     "topicCount": 32,
-    "generatedAt": "2026-12-25T12:30:43+08:00"
+    "generatedAt": "2026-12-26T12:28:49+08:00"
   },
   "editions": [
+    {
+      "date": "2026-12-26",
+      "url": "history/2026-12-26.json",
+      "topicCount": 32,
+      "generatedAt": "2026-12-26T12:28:49+08:00"
+    },
     {
       "date": "2026-12-25",
       "url": "history/2026-12-25.json",
