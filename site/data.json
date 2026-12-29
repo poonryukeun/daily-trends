@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "edition": "2026-12-28",
-  "generatedAt": "2026-12-28T12:37:57+08:00",
-  "nextUpdateAt": "2026-12-29T08:00:00+08:00",
+  "edition": "2026-12-29",
+  "generatedAt": "2026-12-29T13:48:38+08:00",
+  "nextUpdateAt": "2026-12-30T08:00:00+08:00",
   "timeZone": "Asia/Singapore",
   "isDemo": false,
   "summary": {
@@ -24,7 +24,7 @@
       "description": "综合搜索热度与新闻摘要",
       "status": "ok",
       "itemCount": 12,
-      "checkedAt": "2026-12-28T12:37:57+08:00",
+      "checkedAt": "2026-12-29T13:48:38+08:00",
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
       "description": "公开讨论与实时话题",
       "status": "ok",
       "itemCount": 12,
-      "checkedAt": "2026-12-28T12:37:58+08:00",
+      "checkedAt": "2026-12-29T13:48:40+08:00",
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
       "description": "新闻事件与大众关注",
       "status": "ok",
       "itemCount": 10,
-      "checkedAt": "2026-12-28T12:37:59+08:00",
+      "checkedAt": "2026-12-29T13:48:41+08:00",
       "error": ""
     },
     {
@@ -51,7 +51,7 @@
       "description": "视频内容与年轻用户兴趣",
       "status": "ok",
       "itemCount": 6,
-      "checkedAt": "2026-12-28T12:38:00+08:00",
+      "checkedAt": "2026-12-29T13:48:42+08:00",
       "error": ""
     },
     {
@@ -60,948 +60,907 @@
       "description": "公开笔记与生活方式趋势",
       "status": "cached",
       "itemCount": 6,
-      "checkedAt": "2026-12-28T12:38:01+08:00",
+      "checkedAt": "2026-12-29T13:48:43+08:00",
       "error": "实时读取不可用，使用最近缓存：OpenCLI 未安装；需要现有 Chrome 小红书会话",
       "cacheFetchedAt": "2026-12-10T17:04:09+08:00"
     }
   ],
   "topics": [
     {
-      "id": "b5402cef48a3",
-      "term": "“羊了个羊”成被执行人",
-      "normalized": "羊了个羊成被执行人",
+      "id": "bb41e6068b49",
+      "term": "人民日报评李乃文批一些演员不如AI",
+      "normalized": "人民日报评李乃文批一些演员不如ai",
       "score": 100.0,
-      "heatLabel": "771.3 万",
+      "heatLabel": "752.3 万",
       "category": "科技数码",
-      "explanation": "近日，消除游戏“羊了个羊”关联公司北京简游科技有限公司新增一则被执行人信息，执行法院为北京市海淀区人民法院。此前，该公司创始人张佳旭持有的股权及另一企业股权已被冻结。",
+      "explanation": "近日，演员李乃文在演讲中批评部分演员“不对词、不走戏”，直言其表演比不上AI。人民日报对此评论指出，这不仅是表演问题，更是专业态度问题。评论认为，演员放弃对词走戏等功课是先行自我放弃，纵容流量凌驾于创作之上将伤害影视创作生命力，呼吁坚决制止该现象，让敬畏表演成为共识。",
       "explanationBasis": "source",
-      "whyTrending": "同一话题同时出现在百度热搜、微博热搜，跨平台关注度较高。 公开热度为 771.3 万。",
+      "whyTrending": "同一话题同时出现在百度热搜、头条热榜，跨平台关注度较高。 公开热度为 752.3 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "“羊了个羊”成被执行人",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%BE%8A%E4%BA%86%E4%B8%AA%E7%BE%8A%E2%80%9D%E6%88%90%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA",
-          "rank": 2,
-          "excerpt": "近日，消除游戏“羊了个羊”关联公司北京简游科技有限公司新增一则被执行人信息，执行法院为北京市海淀区人民法院。此前，该公司创始人张佳旭持有的股权及另一企业股权已被冻结。",
-          "hotness": "771.3 万"
+          "title": "人民日报评李乃文批一些演员不如AI",
+          "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E4%B8%80%E4%BA%9B%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI",
+          "rank": 4,
+          "excerpt": "近日，演员李乃文在演讲中批评部分演员“不对词、不走戏”，直言其表演比不上AI。人民日报对此评论指出，这不仅是表演问题，更是专业态度问题。评论认为，演员放弃对词走戏等功课是先行自我放弃，纵容流量凌驾于创作之上将伤害影视创作生命力，呼吁坚决制止该现象，让敬畏表演成为共识。",
+          "hotness": "752.3 万"
         },
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "羊了个羊成被执行人",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8A%E4%BA%86%E4%B8%AA%E7%BE%8A%E6%88%90%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA%23",
-          "rank": 7,
-          "excerpt": "热搜标记：新",
-          "hotness": "66.2 万"
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "人民日报评李乃文批一些演员不如AI",
+          "url": "https://www.toutiao.com/trending/7723626194390368319/",
+          "rank": 5,
+          "excerpt": "",
+          "hotness": "5191.9 万"
         }
       ],
       "rank": 1
     },
     {
-      "id": "193883ec70e7",
-      "term": "特朗普：所有人都视台湾为中国一部分",
-      "normalized": "特朗普所有人都视台湾为中国一部分",
+      "id": "104056382491",
+      "term": "普京向芬兰总统致歉",
+      "normalized": "普京向芬兰总统致歉",
       "score": 100.0,
-      "heatLabel": "780.8 万",
-      "category": "科技数码",
-      "explanation": "12月27日，特朗普改口称不会签署针对中国的芯片出口管制法案。他指责相关立法破坏美中关系，称切断对华芯片供应缺乏意义，因全球几乎所有AI芯片在台湾制造，并指台湾被所有人视为中国的一部分。",
+      "heatLabel": "780.9 万",
+      "category": "国际时事",
+      "explanation": "当地时间12月28日，俄罗斯总统普京与芬兰总统斯图布通电话，就12月23日俄巡航导弹进入芬兰领空被芬兰空军击落致歉，称因技术故障偏离航线、并非有意，承诺彻查并防止再发。",
       "explanationBasis": "source",
-      "whyTrending": "同一话题同时出现在百度热搜、头条热榜，跨平台关注度较高。 公开热度为 780.8 万。",
+      "whyTrending": "位列百度热搜第 1 名，处于当前榜单最前列。 公开热度为 780.9 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "特朗普：所有人都视台湾为中国一部分",
-          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%89%80%E6%9C%89%E4%BA%BA%E9%83%BD%E8%A7%86%E5%8F%B0%E6%B9%BE%E4%B8%BA%E4%B8%AD%E5%9B%BD%E4%B8%80%E9%83%A8%E5%88%86",
+          "title": "普京向芬兰总统致歉",
+          "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E5%90%91%E8%8A%AC%E5%85%B0%E6%80%BB%E7%BB%9F%E8%87%B4%E6%AD%89",
           "rank": 1,
-          "excerpt": "12月27日，特朗普改口称不会签署针对中国的芯片出口管制法案。他指责相关立法破坏美中关系，称切断对华芯片供应缺乏意义，因全球几乎所有AI芯片在台湾制造，并指台湾被所有人视为中国的一部分。",
-          "hotness": "780.8 万"
-        },
-        {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "特朗普：所有人都视台湾为中国一部分",
-          "url": "https://www.toutiao.com/trending/7724158536858471972/",
-          "rank": 2,
-          "excerpt": "热榜标签：hot",
-          "hotness": "1793.6 万"
+          "excerpt": "当地时间12月28日，俄罗斯总统普京与芬兰总统斯图布通电话，就12月23日俄巡航导弹进入芬兰领空被芬兰空军击落致歉，称因技术故障偏离航线、并非有意，承诺彻查并防止再发。",
+          "hotness": "780.9 万"
         }
       ],
       "rank": 2
     },
     {
-      "id": "82c6f5f70424",
-      "term": "一片雪花撬动万亿产业",
-      "normalized": "一片雪花撬动万亿产业",
-      "score": 96.4,
-      "heatLabel": "761.8 万",
-      "category": "财经商业",
-      "explanation": "入冬以来，全国多地持续打造新场景、新业态，带动冰雪旅游持续升温。从“冰天雪地”到“金山银山”，曾经的“冷资源”正被不断盘活，成为激发冬日消费活力的“热引擎”。",
+      "id": "7d8cfa22b50a",
+      "term": "AI再这么发展过2天就到2027了",
+      "normalized": "ai再这么发展过2天就到2027了",
+      "score": 98.2,
+      "heatLabel": "771.2 万",
+      "category": "科技数码",
+      "explanation": "12月29日，有媒体发布2026年终盘点视频，用AI、“一键生成”等词定格共同走过的2026，话题“AI再这么发展过2天就到2027了”引发热议，网友感叹AI迭代太快，时间仿佛被“压缩”。",
       "explanationBasis": "source",
-      "whyTrending": "位列百度热搜第 3 名，处于当前榜单最前列。 公开热度为 761.8 万。",
+      "whyTrending": "位列百度热搜第 2 名，处于当前榜单最前列。 公开热度为 771.2 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "一片雪花撬动万亿产业",
-          "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%89%87%E9%9B%AA%E8%8A%B1%E6%92%AC%E5%8A%A8%E4%B8%87%E4%BA%BF%E4%BA%A7%E4%B8%9A",
-          "rank": 3,
-          "excerpt": "入冬以来，全国多地持续打造新场景、新业态，带动冰雪旅游持续升温。从“冰天雪地”到“金山银山”，曾经的“冷资源”正被不断盘活，成为激发冬日消费活力的“热引擎”。",
-          "hotness": "761.8 万"
+          "title": "AI再这么发展过2天就到2027了",
+          "url": "https://www.baidu.com/s?wd=AI%E5%86%8D%E8%BF%99%E4%B9%88%E5%8F%91%E5%B1%95%E8%BF%872%E5%A4%A9%E5%B0%B1%E5%88%B02027%E4%BA%86",
+          "rank": 2,
+          "excerpt": "12月29日，有媒体发布2026年终盘点视频，用AI、“一键生成”等词定格共同走过的2026，话题“AI再这么发展过2天就到2027了”引发热议，网友感叹AI迭代太快，时间仿佛被“压缩”。",
+          "hotness": "771.2 万"
         }
       ],
       "rank": 3
     },
     {
-      "id": "fad3c35705be",
-      "term": "男子为讨吉利在新房放烟花女儿气炸",
-      "normalized": "男子为讨吉利在新房放烟花女儿气炸",
-      "score": 96.0,
-      "heatLabel": "182.0 万",
-      "category": "其他",
-      "explanation": "该话题进入微博热搜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "id": "45583ea3e585",
+      "term": "一组数据感知中国经济发展活力",
+      "normalized": "一组数据感知中国经济发展活力",
+      "score": 96.4,
+      "heatLabel": "761.6 万",
+      "category": "财经商业",
+      "explanation": "该话题进入百度热搜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "位列微博热搜第 1 名，处于当前榜单最前列。 公开热度为 182.0 万。",
+      "whyTrending": "位列百度热搜第 3 名，处于当前榜单最前列。 公开热度为 761.6 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "男子为讨吉利在新房放烟花女儿气炸",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E4%B8%BA%E8%AE%A8%E5%90%89%E5%88%A9%E5%9C%A8%E6%96%B0%E6%88%BF%E6%94%BE%E7%83%9F%E8%8A%B1%E5%A5%B3%E5%84%BF%E6%B0%94%E7%82%B8%23",
-          "rank": 1,
-          "excerpt": "热搜标记：热",
-          "hotness": "182.0 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "一组数据感知中国经济发展活力",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B",
+          "rank": 3,
+          "excerpt": "12月29日，多个部门陆续发布一系列经济数据，让我们透过这些数据，感知中国经济发展活力。",
+          "hotness": "761.6 万"
         }
       ],
       "rank": 4
     },
     {
-      "id": "e7e3d6c82900",
-      "term": "陕西一高中男教师坠楼身亡",
-      "normalized": "陕西一高中男教师坠楼身亡",
-      "score": 94.6,
-      "heatLabel": "752.2 万",
+      "id": "7da073ecf261",
+      "term": "后会友期 调解之后变成仇人",
+      "normalized": "后会友期调解之后变成仇人",
+      "score": 96.0,
+      "heatLabel": "128.0 万",
       "category": "其他",
-      "explanation": "12月28日，陕西榆林吴堡县委宣传部确认近日网传的一高中男教师坠楼身亡事件属实，目前公安部门已介入调查，相关情况正在核查中。",
+      "explanation": "该话题进入微博热搜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 4 名。 公开热度为 752.2 万。",
+      "whyTrending": "位列微博热搜第 1 名，处于当前榜单最前列。 公开热度为 128.0 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "陕西一高中男教师坠楼身亡",
-          "url": "https://www.baidu.com/s?wd=%E9%99%95%E8%A5%BF%E4%B8%80%E9%AB%98%E4%B8%AD%E7%94%B7%E6%95%99%E5%B8%88%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1",
-          "rank": 4,
-          "excerpt": "12月28日，陕西榆林吴堡县委宣传部确认近日网传的一高中男教师坠楼身亡事件属实，目前公安部门已介入调查，相关情况正在核查中。",
-          "hotness": "752.2 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "后会友期 调解之后变成仇人",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%B0%83%E8%A7%A3%E4%B9%8B%E5%90%8E%E5%8F%98%E6%88%90%E4%BB%87%E4%BA%BA",
+          "rank": 1,
+          "excerpt": "热搜标记：热",
+          "hotness": "128.0 万"
         }
       ],
       "rank": 5
     },
     {
-      "id": "a09b36884dfa",
-      "term": "陕西34岁高中教师坠亡",
-      "normalized": "陕西34岁高中教师坠亡",
+      "id": "b030e7f29c91",
+      "term": "米村拌饭情况说明",
+      "normalized": "米村拌饭情况说明",
       "score": 94.3,
-      "heatLabel": "145.6 万",
+      "heatLabel": "89.3 万",
       "category": "其他",
       "explanation": "该话题进入微博热搜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "位列微博热搜第 2 名，处于当前榜单最前列。 公开热度为 145.6 万。",
+      "whyTrending": "位列微博热搜第 2 名，处于当前榜单最前列。 公开热度为 89.3 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "陕西34岁高中教师坠亡",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%99%95%E8%A5%BF34%E5%B2%81%E9%AB%98%E4%B8%AD%E6%95%99%E5%B8%88%E5%9D%A0%E4%BA%A1%23",
+          "title": "米村拌饭情况说明",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E6%9D%91%E6%8B%8C%E9%A5%AD%E6%83%85%E5%86%B5%E8%AF%B4%E6%98%8E%23",
           "rank": 2,
-          "excerpt": "热搜标记：热",
-          "hotness": "145.6 万"
+          "excerpt": "热搜标记：新",
+          "hotness": "89.3 万"
         }
       ],
       "rank": 6
     },
     {
-      "id": "d9dee7398d24",
-      "term": "千万别穿珊瑚绒睡衣做饭了",
-      "normalized": "千万别穿珊瑚绒睡衣做饭了",
+      "id": "f8d1456f6845",
+      "term": "演员袁某某偷税致新剧无法上映",
+      "normalized": "演员袁某某偷税致新剧无法上映",
       "score": 92.8,
-      "heatLabel": "742.8 万",
-      "category": "其他",
-      "explanation": "近日，博主分享自身经历，提醒大家下厨不要穿珊瑚绒睡衣。10年前她穿珊瑚绒睡衣做饭时遭遇煤气爆炸，全身70%被烧伤，当时身上仅剩纯棉背心和内裤。博主表示，珊瑚绒这类化纤面料遇火燃烧速度快，建议下厨避开易燃面料，优先选纯棉、款式利落的衣物。",
+      "heatLabel": "742.4 万",
+      "category": "文娱体育",
+      "explanation": "近日，上海二中院二审驳回上诉维持原判，认定演员袁某某偷税致剧无法上线构成根本违约，判其赔偿影视公司补拍损失2489万余元及相关费用。此前，袁某某2023年9月因偷逃税被通报致剧无法播，遭起诉索赔。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 5 名。 公开热度为 742.8 万。",
+      "whyTrending": "当前位列百度热搜第 5 名。 公开热度为 742.4 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "千万别穿珊瑚绒睡衣做饭了",
-          "url": "https://www.baidu.com/s?wd=%E5%8D%83%E4%B8%87%E5%88%AB%E7%A9%BF%E7%8F%8A%E7%91%9A%E7%BB%92%E7%9D%A1%E8%A1%A3%E5%81%9A%E9%A5%AD%E4%BA%86",
+          "title": "演员袁某某偷税致新剧无法上映",
+          "url": "https://www.baidu.com/s?wd=%E6%BC%94%E5%91%98%E8%A2%81%E6%9F%90%E6%9F%90%E5%81%B7%E7%A8%8E%E8%87%B4%E6%96%B0%E5%89%A7%E6%97%A0%E6%B3%95%E4%B8%8A%E6%98%A0",
           "rank": 5,
-          "excerpt": "近日，博主分享自身经历，提醒大家下厨不要穿珊瑚绒睡衣。10年前她穿珊瑚绒睡衣做饭时遭遇煤气爆炸，全身70%被烧伤，当时身上仅剩纯棉背心和内裤。博主表示，珊瑚绒这类化纤面料遇火燃烧速度快，建议下厨避开易燃面料，优先选纯棉、款式利落的衣物。",
-          "hotness": "742.8 万"
+          "excerpt": "近日，上海二中院二审驳回上诉维持原判，认定演员袁某某偷税致剧无法上线构成根本违约，判其赔偿影视公司补拍损失2489万余元及相关费用。此前，袁某某2023年9月因偷逃税被通报致剧无法播，遭起诉索赔。",
+          "hotness": "742.4 万"
         }
       ],
       "rank": 7
     },
     {
-      "id": "3cc7544687a7",
-      "term": "冬季户外运动释放文旅消费新活力",
-      "normalized": "冬季户外运动释放文旅消费新活力",
+      "id": "bb40a86d9f4c",
+      "term": "120秒听见中国向上的力量",
+      "normalized": "120秒听见中国向上的力量",
       "score": 92.5,
-      "heatLabel": "141.3 万",
-      "category": "财经商业",
+      "heatLabel": "71.3 万",
+      "category": "其他",
       "explanation": "该话题进入微博热搜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "位列微博热搜第 3 名，处于当前榜单最前列。 公开热度为 141.3 万。",
+      "whyTrending": "位列微博热搜第 3 名，处于当前榜单最前列。 公开热度为 71.3 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "冬季户外运动释放文旅消费新活力",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%86%AC%E5%AD%A3%E6%88%B7%E5%A4%96%E8%BF%90%E5%8A%A8%E9%87%8A%E6%94%BE%E6%96%87%E6%97%85%E6%B6%88%E8%B4%B9%E6%96%B0%E6%B4%BB%E5%8A%9B%23",
+          "title": "120秒听见中国向上的力量",
+          "url": "https://s.weibo.com/weibo?q=%23120%E7%A7%92%E5%90%AC%E8%A7%81%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E5%8A%9B%E9%87%8F%23",
           "rank": 3,
           "excerpt": "热搜标记：",
-          "hotness": "141.3 万"
+          "hotness": "71.3 万"
         }
       ],
       "rank": 8
     },
     {
-      "id": "4b9073022020",
-      "term": "海南省省长：必须查清谁在通风报信",
-      "normalized": "海南省省长必须查清谁在通风报信",
+      "id": "24acbd6bc101",
+      "term": "“夏虫不可语冰”让日本网民震惊瘫坐",
+      "normalized": "夏虫不可语冰让日本网民震惊瘫坐",
       "score": 91.0,
-      "heatLabel": "732.8 万",
-      "category": "其他",
-      "explanation": "12月27日，针对央视曝光的海口南北通物流园存在重大粉尘爆炸风险等问题，海南省省长刘小明现场督导整改工作。他要求纪检监察机关介入，查清谁在通风报信、充当“内应”，对违纪违法公职人员严肃处理。此前，该物流园商户总能提前获知检查消息停工应对，隐患屡查屡犯。",
+      "heatLabel": "732.9 万",
+      "category": "国际时事",
+      "explanation": "该话题进入百度热搜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 6 名。 公开热度为 732.8 万。",
+      "whyTrending": "当前位列百度热搜第 6 名。 公开热度为 732.9 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "海南省省长：必须查清谁在通风报信",
-          "url": "https://www.baidu.com/s?wd=%E6%B5%B7%E5%8D%97%E7%9C%81%E7%9C%81%E9%95%BF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%9F%A5%E6%B8%85%E8%B0%81%E5%9C%A8%E9%80%9A%E9%A3%8E%E6%8A%A5%E4%BF%A1",
+          "title": "“夏虫不可语冰”让日本网民震惊瘫坐",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%A4%8F%E8%99%AB%E4%B8%8D%E5%8F%AF%E8%AF%AD%E5%86%B0%E2%80%9D%E8%AE%A9%E6%97%A5%E6%9C%AC%E7%BD%91%E6%B0%91%E9%9C%87%E6%83%8A%E7%98%AB%E5%9D%90",
           "rank": 6,
-          "excerpt": "12月27日，针对央视曝光的海口南北通物流园存在重大粉尘爆炸风险等问题，海南省省长刘小明现场督导整改工作。他要求纪检监察机关介入，查清谁在通风报信、充当“内应”，对违纪违法公职人员严肃处理。此前，该物流园商户总能提前获知检查消息停工应对，隐患屡查屡犯。",
-          "hotness": "732.8 万"
+          "excerpt": "近日，中国网友随口说了一句夏虫不可语冰，日本网民就开始震惊瘫坐了。",
+          "hotness": "732.9 万"
         }
       ],
       "rank": 9
     },
     {
-      "id": "59e9c1948c9f",
-      "term": "王者喜羊羊联动原班人马",
-      "normalized": "王者喜羊羊联动原班人马",
+      "id": "3a596731e77f",
+      "term": "现发节目组疑似内涵金晨",
+      "normalized": "现发节目组疑似内涵金晨",
       "score": 90.8,
-      "heatLabel": "137.3 万",
+      "heatLabel": "69.2 万",
       "category": "其他",
       "explanation": "该话题进入微博热搜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 4 名。 公开热度为 137.3 万。",
+      "whyTrending": "当前位列微博热搜第 4 名。 公开热度为 69.2 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "王者喜羊羊联动原班人马",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%80%85%E5%96%9C%E7%BE%8A%E7%BE%8A%E8%81%94%E5%8A%A8%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC",
+          "title": "现发节目组疑似内涵金晨",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%8F%91%E8%8A%82%E7%9B%AE%E7%BB%84%E7%96%91%E4%BC%BC%E5%86%85%E6%B6%B5%E9%87%91%E6%99%A8%23",
           "rank": 4,
-          "excerpt": "热搜标记：新",
-          "hotness": "137.3 万"
+          "excerpt": "热搜标记：热",
+          "hotness": "69.2 万"
         }
       ],
       "rank": 10
     },
     {
-      "id": "591cade5a36d",
-      "term": "美国为何60年来极限施压古巴",
-      "normalized": "美国为何60年来极限施压古巴",
+      "id": "3e16852b5017",
+      "term": "美国打击古巴的理由站得住吗",
+      "normalized": "美国打击古巴的理由站得住吗",
       "score": 90.0,
-      "heatLabel": "1982.2 万",
+      "heatLabel": "7745.4 万",
       "category": "国际时事",
       "explanation": "该话题进入头条热榜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "位列头条热榜第 1 名，处于当前榜单最前列。 公开热度为 1982.2 万。",
+      "whyTrending": "位列头条热榜第 1 名，处于当前榜单最前列。 公开热度为 7745.4 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "toutiao",
           "name": "头条热榜",
-          "title": "美国为何60年来极限施压古巴",
-          "url": "https://www.toutiao.com/trending/7723876452495609395/",
+          "title": "美国打击古巴的理由站得住吗",
+          "url": "https://www.toutiao.com/trending/7724551813831069235/",
           "rank": 1,
-          "excerpt": "热榜标签：interpretation",
-          "hotness": "1982.2 万"
+          "excerpt": "热榜标签：hot",
+          "hotness": "7745.4 万"
         }
       ],
       "rank": 11
     },
     {
-      "id": "ebc0a7af0919",
-      "term": "《割猪草》唱哭网友 大秋回应走红",
-      "normalized": "割猪草唱哭网友大秋回应走红",
+      "id": "f026713d85bf",
+      "term": "美国为何没对古巴领导人下手",
+      "normalized": "美国为何没对古巴领导人下手",
       "score": 89.2,
-      "heatLabel": "723.2 万",
-      "category": "社会民生",
-      "explanation": "近日，凭借歌曲《割猪草》走红的四川凉山州美姑县志愿者大秋回应网络争议。此前，他因歌曲唱哭网友遭网络“造神”，被传“自费支教7年”“卖房支教”“不婚”。大秋澄清，自己每月领生活补贴且有房有车，未卖房支教也非不婚，对网络造神表示反感。",
+      "heatLabel": "723.4 万",
+      "category": "国际时事",
+      "explanation": "该话题进入百度热搜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 7 名。 公开热度为 723.2 万。",
+      "whyTrending": "当前位列百度热搜第 7 名。 公开热度为 723.4 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "《割猪草》唱哭网友 大秋回应走红",
-          "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%89%B2%E7%8C%AA%E8%8D%89%E3%80%8B%E5%94%B1%E5%93%AD%E7%BD%91%E5%8F%8B+%E5%A4%A7%E7%A7%8B%E5%9B%9E%E5%BA%94%E8%B5%B0%E7%BA%A2",
+          "title": "美国为何没对古巴领导人下手",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%B2%A1%E5%AF%B9%E5%8F%A4%E5%B7%B4%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%B8%8B%E6%89%8B",
           "rank": 7,
-          "excerpt": "近日，凭借歌曲《割猪草》走红的四川凉山州美姑县志愿者大秋回应网络争议。此前，他因歌曲唱哭网友遭网络“造神”，被传“自费支教7年”“卖房支教”“不婚”。大秋澄清，自己每月领生活补贴且有房有车，未卖房支教也非不婚，对网络造神表示反感。",
-          "hotness": "723.2 万"
+          "excerpt": "",
+          "hotness": "723.4 万"
         }
       ],
       "rank": 12
     },
     {
-      "id": "5b6315f1ee6a",
-      "term": "DeepSeek研究员自曝将失业",
-      "normalized": "deepseek研究员自曝将失业",
+      "id": "5ec6ad51c473",
+      "term": "多地宣布结婚发钱了",
+      "normalized": "多地宣布结婚发钱了",
       "score": 89.1,
-      "heatLabel": "121.0 万",
+      "heatLabel": "49.8 万",
       "category": "其他",
       "explanation": "该话题进入微博热搜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 5 名。 公开热度为 121.0 万。",
+      "whyTrending": "当前位列微博热搜第 5 名。 公开热度为 49.8 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "DeepSeek研究员自曝将失业",
-          "url": "https://s.weibo.com/weibo?q=DeepSeek%E7%A0%94%E7%A9%B6%E5%91%98%E8%87%AA%E6%9B%9D%E5%B0%86%E5%A4%B1%E4%B8%9A",
+          "title": "多地宣布结婚发钱了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E5%8F%91%E9%92%B1%E4%BA%86%23",
           "rank": 5,
-          "excerpt": "热搜标记：新",
-          "hotness": "121.0 万"
+          "excerpt": "热搜标记：",
+          "hotness": "49.8 万"
         }
       ],
       "rank": 13
     },
     {
-      "id": "522ab54e10dd",
-      "term": "合肥外卖站18起事故致2死",
-      "normalized": "合肥外卖站18起事故致2死",
-      "score": 87.4,
-      "heatLabel": "714.4 万",
+      "id": "5d89bb8d5138",
+      "term": "官方通报女教师被多名男生围堵",
+      "normalized": "官方通报女教师被多名男生围堵",
+      "score": 88.4,
+      "heatLabel": "7008.4 万",
       "category": "社会民生",
-      "explanation": "12月28日，合肥警方通报一外卖站负责人涉嫌重大责任事故罪被采取刑事强制措施。经查，张某某未落实安全职责致监管失管。此前，该站一骑手在经开区发生亡人事故；自2025年以来，该站骑手共发生18起事故致2死多伤。目前，案件正在进一步侦办中。",
+      "explanation": "该话题进入头条热榜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 8 名。 公开热度为 714.4 万。",
+      "whyTrending": "位列头条热榜第 2 名，处于当前榜单最前列。 公开热度为 7008.4 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "合肥外卖站18起事故致2死",
-          "url": "https://www.baidu.com/s?wd=%E5%90%88%E8%82%A5%E5%A4%96%E5%8D%96%E7%AB%9918%E8%B5%B7%E4%BA%8B%E6%95%85%E8%87%B42%E6%AD%BB",
-          "rank": 8,
-          "excerpt": "12月28日，合肥警方通报一外卖站负责人涉嫌重大责任事故罪被采取刑事强制措施。经查，张某某未落实安全职责致监管失管。此前，该站一骑手在经开区发生亡人事故；自2025年以来，该站骑手共发生18起事故致2死多伤。目前，案件正在进一步侦办中。",
-          "hotness": "714.4 万"
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "官方通报女教师被多名男生围堵",
+          "url": "https://www.toutiao.com/trending/7724221883431796763/",
+          "rank": 2,
+          "excerpt": "热榜标签：recentProgress",
+          "hotness": "7008.4 万"
         }
       ],
       "rank": 14
     },
     {
-      "id": "389b02be1341",
-      "term": "大疆竞业纠纷取证手段被认定正当",
-      "normalized": "大疆竞业纠纷取证手段被认定正当",
+      "id": "7f0556d914c2",
+      "term": "古巴吸取委内瑞拉伊朗教训",
+      "normalized": "古巴吸取委内瑞拉伊朗教训",
       "score": 87.4,
-      "heatLabel": "70.2 万",
+      "heatLabel": "45.2 万",
       "category": "其他",
       "explanation": "该话题进入微博热搜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 6 名。 公开热度为 70.2 万。",
+      "whyTrending": "当前位列微博热搜第 6 名。 公开热度为 45.2 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "大疆竞业纠纷取证手段被认定正当",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E7%96%86%E7%AB%9E%E4%B8%9A%E7%BA%A0%E7%BA%B7%E5%8F%96%E8%AF%81%E6%89%8B%E6%AE%B5%E8%A2%AB%E8%AE%A4%E5%AE%9A%E6%AD%A3%E5%BD%93%23",
+          "title": "古巴吸取委内瑞拉伊朗教训",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%90%B8%E5%8F%96%E5%A7%94%E5%86%85%E7%91%9E%E6%8B%89%E4%BC%8A%E6%9C%97%E6%95%99%E8%AE%AD%23",
           "rank": 6,
           "excerpt": "热搜标记：新",
-          "hotness": "70.2 万"
+          "hotness": "45.2 万"
         }
       ],
       "rank": 15
     },
     {
-      "id": "0c27fcecca37",
-      "term": "2026一路向前一路收获",
-      "normalized": "2026一路向前一路收获",
-      "score": 86.8,
-      "heatLabel": "1622.9 万",
-      "category": "其他",
-      "explanation": "该话题进入头条热榜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "id": "97c977226986",
+      "term": "男子厕所剁雪被邻居误以为分尸",
+      "normalized": "男子厕所剁雪被邻居误以为分尸",
+      "score": 87.4,
+      "heatLabel": "713.9 万",
+      "category": "科技数码",
+      "explanation": "半夜12点，辽宁一网友在自家厕所拿刀剁雪块，邻居误以为分尸报警。起因是该网友嫌室外太冷，将雪搬进厕所想雕游戏半身像。警察上门核查，确认其在进行雪雕创作后，对其批评教育。",
       "explanationBasis": "source",
-      "whyTrending": "位列头条热榜第 3 名，处于当前榜单最前列。 公开热度为 1622.9 万。",
+      "whyTrending": "当前位列百度热搜第 8 名。 公开热度为 713.9 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "2026一路向前一路收获",
-          "url": "https://www.toutiao.com/trending/7723948015546925110/",
-          "rank": 3,
-          "excerpt": "",
-          "hotness": "1622.9 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "男子厕所剁雪被邻居误以为分尸",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%8E%95%E6%89%80%E5%89%81%E9%9B%AA%E8%A2%AB%E9%82%BB%E5%B1%85%E8%AF%AF%E4%BB%A5%E4%B8%BA%E5%88%86%E5%B0%B8",
+          "rank": 8,
+          "excerpt": "半夜12点，辽宁一网友在自家厕所拿刀剁雪块，邻居误以为分尸报警。起因是该网友嫌室外太冷，将雪搬进厕所想雕游戏半身像。警察上门核查，确认其在进行雪雕创作后，对其批评教育。",
+          "hotness": "713.9 万"
         }
       ],
       "rank": 16
     },
     {
-      "id": "2aafdaca8ccc",
-      "term": "女生花20万买捏捏男友称开心就好",
-      "normalized": "女生花20万买捏捏男友称开心就好",
-      "score": 85.6,
-      "heatLabel": "704.2 万",
-      "category": "文娱体育",
-      "explanation": "近日，网传视频显示，一名女生排队抢购热门款“捏捏”玩具，因排队人数众多且存在黄牛加价现象，购买花费预计达20万元。其男友表示，只要女友喜欢就好，她开心自己也就开心了。",
+      "id": "ca006c24503c",
+      "term": "守牢安全底线 激发市场活力",
+      "normalized": "守牢安全底线激发市场活力",
+      "score": 86.8,
+      "heatLabel": "6341.4 万",
+      "category": "财经商业",
+      "explanation": "该话题进入头条热榜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 9 名。 公开热度为 704.2 万。",
+      "whyTrending": "位列头条热榜第 3 名，处于当前榜单最前列。 公开热度为 6341.4 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "女生花20万买捏捏男友称开心就好",
-          "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E7%94%9F%E8%8A%B120%E4%B8%87%E4%B9%B0%E6%8D%8F%E6%8D%8F%E7%94%B7%E5%8F%8B%E7%A7%B0%E5%BC%80%E5%BF%83%E5%B0%B1%E5%A5%BD",
-          "rank": 9,
-          "excerpt": "近日，网传视频显示，一名女生排队抢购热门款“捏捏”玩具，因排队人数众多且存在黄牛加价现象，购买花费预计达20万元。其男友表示，只要女友喜欢就好，她开心自己也就开心了。",
-          "hotness": "704.2 万"
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "守牢安全底线 激发市场活力",
+          "url": "https://www.toutiao.com/trending/7724226258183766079/",
+          "rank": 3,
+          "excerpt": "",
+          "hotness": "6341.4 万"
         }
       ],
       "rank": 17
     },
     {
-      "id": "d3cb2657b5f4",
-      "term": "中科院原院士徐红星被查",
-      "normalized": "中科院原院士徐红星被查",
-      "score": 85.1,
-      "heatLabel": "1468.5 万",
+      "id": "d5569b42794a",
+      "term": "年销17亿 李斌妻子盯上中产衣柜",
+      "normalized": "年销17亿李斌妻子盯上中产衣柜",
+      "score": 85.6,
+      "heatLabel": "704.0 万",
       "category": "其他",
-      "explanation": "该话题进入头条热榜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "12月28日，李斌妻子王奕芝创立的女装品牌Fabrique成都太古里店正式开业，为线下第十家门店。该品牌主打千元设计师女装，网传其2025年销售额达17亿元。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列头条热榜第 4 名。 公开热度为 1468.5 万。",
+      "whyTrending": "当前位列百度热搜第 9 名。 公开热度为 704.0 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "中科院原院士徐红星被查",
-          "url": "https://www.toutiao.com/trending/7724169921940164105/",
-          "rank": 4,
-          "excerpt": "",
-          "hotness": "1468.5 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "年销17亿 李斌妻子盯上中产衣柜",
+          "url": "https://www.baidu.com/s?wd=%E5%B9%B4%E9%94%8017%E4%BA%BF+%E6%9D%8E%E6%96%8C%E5%A6%BB%E5%AD%90%E7%9B%AF%E4%B8%8A%E4%B8%AD%E4%BA%A7%E8%A1%A3%E6%9F%9C",
+          "rank": 9,
+          "excerpt": "12月28日，李斌妻子王奕芝创立的女装品牌Fabrique成都太古里店正式开业，为线下第十家门店。该品牌主打千元设计师女装，网传其2025年销售额达17亿元。",
+          "hotness": "704.0 万"
         }
       ],
       "rank": 18
     },
     {
-      "id": "3cfddb15bf8d",
-      "term": "海南省省长要求查清谁在通风报信",
-      "normalized": "海南省省长要求查清谁在通风报信",
-      "score": 83.9,
-      "heatLabel": "63.3 万",
+      "id": "8e5c39645496",
+      "term": "王牌对王牌10官宣海报",
+      "normalized": "王牌对王牌10官宣海报",
+      "score": 85.6,
+      "heatLabel": "43.6 万",
       "category": "其他",
-      "explanation": "该话题进入微博热搜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入微博热搜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 8 名。 公开热度为 63.3 万。",
+      "whyTrending": "当前位列微博热搜第 7 名。 公开热度为 43.6 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "海南省省长要求查清谁在通风报信",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%8D%97%E7%9C%81%E7%9C%81%E9%95%BF%E8%A6%81%E6%B1%82%E6%9F%A5%E6%B8%85%E8%B0%81%E5%9C%A8%E9%80%9A%E9%A3%8E%E6%8A%A5%E4%BF%A1%23",
-          "rank": 8,
+          "title": "王牌对王牌10官宣海报",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C10%E5%AE%98%E5%AE%A3%E6%B5%B7%E6%8A%A5%23",
+          "rank": 7,
           "excerpt": "热搜标记：",
-          "hotness": "63.3 万"
+          "hotness": "43.6 万"
         }
       ],
       "rank": 19
     },
     {
-      "id": "efbf6d64407e",
-      "term": "蒋梦婕自曝25岁掏光积蓄解约",
-      "normalized": "蒋梦婕自曝25岁掏光积蓄解约",
-      "score": 83.8,
-      "heatLabel": "695.1 万",
-      "category": "文娱体育",
-      "explanation": "近日，演员蒋梦婕在访谈中谈及与第一家经纪公司解约的经历，称25岁时解约几乎掏空家底。收到判决书后，她才发现赔偿金额远超预期，随后利用剧组吃饭时间四处打电话筹钱。",
+      "id": "23d1ddbc71e3",
+      "term": "2027年元旦将冷冷冷冷开场",
+      "normalized": "2027年元旦将冷冷冷冷开场",
+      "score": 85.1,
+      "heatLabel": "5738.0 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 10 名。 公开热度为 695.1 万。",
+      "whyTrending": "当前位列头条热榜第 4 名。 公开热度为 5738.0 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "蒋梦婕自曝25岁掏光积蓄解约",
-          "url": "https://www.baidu.com/s?wd=%E8%92%8B%E6%A2%A6%E5%A9%95%E8%87%AA%E6%9B%9D25%E5%B2%81%E6%8E%8F%E5%85%89%E7%A7%AF%E8%93%84%E8%A7%A3%E7%BA%A6",
-          "rank": 10,
-          "excerpt": "近日，演员蒋梦婕在访谈中谈及与第一家经纪公司解约的经历，称25岁时解约几乎掏空家底。收到判决书后，她才发现赔偿金额远超预期，随后利用剧组吃饭时间四处打电话筹钱。",
-          "hotness": "695.1 万"
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "2027年元旦将冷冷冷冷开场",
+          "url": "https://www.toutiao.com/trending/7724544711037501483/",
+          "rank": 4,
+          "excerpt": "",
+          "hotness": "5738.0 万"
         }
       ],
       "rank": 20
     },
     {
-      "id": "cf52ec95ad4e",
-      "term": "海南省长：必须查清谁在通风报信",
-      "normalized": "海南省长必须查清谁在通风报信",
-      "score": 83.5,
-      "heatLabel": "1328.7 万",
+      "id": "92f5bcb131b3",
+      "term": "婆婆指责产后抑郁儿媳抢孙子",
+      "normalized": "婆婆指责产后抑郁儿媳抢孙子",
+      "score": 83.9,
+      "heatLabel": "42.9 万",
       "category": "其他",
-      "explanation": "该话题进入头条热榜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入微博热搜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列头条热榜第 5 名。 公开热度为 1328.7 万。",
+      "whyTrending": "当前位列微博热搜第 8 名。 公开热度为 42.9 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "海南省长：必须查清谁在通风报信",
-          "url": "https://www.toutiao.com/trending/7724143429021601307/",
-          "rank": 5,
-          "excerpt": "热榜标签：hot",
-          "hotness": "1328.7 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "婆婆指责产后抑郁儿媳抢孙子",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A9%86%E5%A9%86%E6%8C%87%E8%B4%A3%E4%BA%A7%E5%90%8E%E6%8A%91%E9%83%81%E5%84%BF%E5%AA%B3%E6%8A%A2%E5%AD%99%E5%AD%90%23",
+          "rank": 8,
+          "excerpt": "热搜标记：",
+          "hotness": "42.9 万"
         }
       ],
       "rank": 21
     },
     {
-      "id": "a977798fbc73",
-      "term": "紫色大丽花",
-      "normalized": "紫色大丽花",
-      "score": 82.2,
-      "heatLabel": "62.6 万",
-      "category": "其他",
-      "explanation": "该话题进入微博热搜第 9 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "id": "1c6eb790d761",
+      "term": "又有人押中了美军空袭古巴",
+      "normalized": "又有人押中了美军空袭古巴",
+      "score": 83.8,
+      "heatLabel": "694.7 万",
+      "category": "科技数码",
+      "explanation": "预测市场分析机构BETINT12月28日披露，在美军当天凌晨空袭古巴前，美国预测市场平台Polymarket上有61个新注册账户押注美国将对古巴动武。其中一名用户下注时，特朗普甚至还没下达作战命令。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 9 名。 公开热度为 62.6 万。",
+      "whyTrending": "当前位列百度热搜第 10 名。 公开热度为 694.7 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "紫色大丽花",
-          "url": "https://s.weibo.com/weibo?q=%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1",
-          "rank": 9,
-          "excerpt": "热搜标记：新",
-          "hotness": "62.6 万"
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "又有人押中了美军空袭古巴",
+          "url": "https://www.baidu.com/s?wd=%E5%8F%88%E6%9C%89%E4%BA%BA%E6%8A%BC%E4%B8%AD%E4%BA%86%E7%BE%8E%E5%86%9B%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4",
+          "rank": 10,
+          "excerpt": "预测市场分析机构BETINT12月28日披露，在美军当天凌晨空袭古巴前，美国预测市场平台Polymarket上有61个新注册账户押注美国将对古巴动武。其中一名用户下注时，特朗普甚至还没下达作战命令。",
+          "hotness": "694.7 万"
         }
       ],
       "rank": 22
     },
     {
-      "id": "a8279459ece9",
-      "term": "2026年度十大“科学”流言求真榜",
-      "normalized": "2026年度十大科学流言求真榜",
-      "score": 82.0,
-      "heatLabel": "685.0 万",
+      "id": "538a79efcddd",
+      "term": "现在就出发",
+      "normalized": "现在就出发",
+      "score": 82.2,
+      "heatLabel": "42.7 万",
       "category": "其他",
-      "explanation": "2026年度十大“科学”流言求真榜发布，针对脑机接口、地铁安检、聚能环等传言辟谣，帮大家避开科学误区。",
+      "explanation": "该话题进入微博热搜第 9 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 11 名。 公开热度为 685.0 万。",
+      "whyTrending": "当前位列微博热搜第 9 名。 公开热度为 42.7 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
-          "id": "baidu",
-          "name": "百度热搜",
-          "title": "2026年度十大“科学”流言求真榜",
-          "url": "https://www.baidu.com/s?wd=2026%E5%B9%B4%E5%BA%A6%E5%8D%81%E5%A4%A7%E2%80%9C%E7%A7%91%E5%AD%A6%E2%80%9D%E6%B5%81%E8%A8%80%E6%B1%82%E7%9C%9F%E6%A6%9C",
-          "rank": 11,
-          "excerpt": "2026年度十大“科学”流言求真榜发布，针对脑机接口、地铁安检、聚能环等传言辟谣，帮大家避开科学误区。",
-          "hotness": "685.0 万"
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "现在就出发",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91",
+          "rank": 9,
+          "excerpt": "热搜标记：新",
+          "hotness": "42.7 万"
         }
       ],
       "rank": 23
     },
     {
-      "id": "e070461c974a",
-      "term": "陕西34岁高中男教师坠亡 警方介入",
-      "normalized": "陕西34岁高中男教师坠亡警方介入",
-      "score": 81.9,
-      "heatLabel": "1202.3 万",
+      "id": "bbbdcfbf5498",
+      "term": "宁波地铁发生爆炸？官方辟谣",
+      "normalized": "宁波地铁发生爆炸官方辟谣",
+      "score": 82.0,
+      "heatLabel": "684.8 万",
       "category": "社会民生",
-      "explanation": "该话题进入头条热榜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "12月28日，网传宁波地铁爆炸，经核实该消息为谣言。当天14时27分，庄市街道一处杂物堆放点起火，消防及时处置，明火15时35分扑灭，无人员伤亡，起火原因正在调查。警方提醒大家不信谣不传谣。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列头条热榜第 6 名。 公开热度为 1202.3 万。",
+      "whyTrending": "当前位列百度热搜第 11 名。 公开热度为 684.8 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
-      ],
-      "sources": [
-        {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "陕西34岁高中男教师坠亡 警方介入",
-          "url": "https://www.toutiao.com/trending/7724171724421336639/",
-          "rank": 6,
-          "excerpt": "",
-          "hotness": "1202.3 万"
-        }
-      ],
-      "rank": 24
-    },
-    {
-      "id": "0edfd4bfce52",
-      "term": "金枝欲孽掌心雪",
-      "normalized": "金枝欲孽掌心雪",
-      "score": 80.4,
-      "heatLabel": "57.8 万",
-      "category": "其他",
-      "explanation": "该话题进入微博热搜第 10 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
-      "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 10 名。 公开热度为 57.8 万。",
-      "status": "new",
-      "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
-      "appearanceCount": 1,
-      "history": [
-        "2026-12-28"
-      ],
-      "sources": [
-        {
-          "id": "weibo",
-          "name": "微博热搜",
-          "title": "金枝欲孽掌心雪",
-          "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%9E%9D%E6%AC%B2%E5%AD%BD%E6%8E%8C%E5%BF%83%E9%9B%AA",
-          "rank": 10,
-          "excerpt": "热搜标记：",
-          "hotness": "57.8 万"
-        }
-      ],
-      "rank": 25
-    },
-    {
-      "id": "ca3273d22f29",
-      "term": "特朗普拒签芯片管制法案",
-      "normalized": "特朗普拒签芯片管制法案",
-      "score": 80.3,
-      "heatLabel": "1087.9 万",
-      "category": "科技数码",
-      "explanation": "该话题进入头条热榜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
-      "explanationBasis": "source",
-      "whyTrending": "当前位列头条热榜第 7 名。 公开热度为 1087.9 万。",
-      "status": "new",
-      "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
-      "appearanceCount": 1,
-      "history": [
-        "2026-12-28"
-      ],
-      "sources": [
-        {
-          "id": "toutiao",
-          "name": "头条热榜",
-          "title": "特朗普拒签芯片管制法案",
-          "url": "https://www.toutiao.com/trending/7722695119199145513/",
-          "rank": 7,
-          "excerpt": "热榜标签：hot",
-          "hotness": "1087.9 万"
-        }
-      ],
-      "rank": 26
-    },
-    {
-      "id": "08df3008db36",
-      "term": "花钱雇人在校门口当众羞辱学生母亲",
-      "normalized": "花钱雇人在校门口当众羞辱学生母亲",
-      "score": 80.2,
-      "heatLabel": "676.0 万",
-      "category": "文娱体育",
-      "explanation": "近日，江苏丹阳警方打掉一个网络暴力涉恶团伙。张某花费1万余元雇人报复他人，受雇人员在学校门口拉侮辱横幅，当众羞辱学生母亲，随后又到其小区滋事并将视频传播。目前，涉案5人已被刑事拘留。",
-      "explanationBasis": "source",
-      "whyTrending": "当前位列百度热搜第 12 名。 公开热度为 676.0 万。",
-      "status": "new",
-      "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
-      "appearanceCount": 1,
-      "history": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "baidu",
           "name": "百度热搜",
-          "title": "花钱雇人在校门口当众羞辱学生母亲",
-          "url": "https://www.baidu.com/s?wd=%E8%8A%B1%E9%92%B1%E9%9B%87%E4%BA%BA%E5%9C%A8%E6%A0%A1%E9%97%A8%E5%8F%A3%E5%BD%93%E4%BC%97%E7%BE%9E%E8%BE%B1%E5%AD%A6%E7%94%9F%E6%AF%8D%E4%BA%B2",
-          "rank": 12,
-          "excerpt": "近日，江苏丹阳警方打掉一个网络暴力涉恶团伙。张某花费1万余元雇人报复他人，受雇人员在学校门口拉侮辱横幅，当众羞辱学生母亲，随后又到其小区滋事并将视频传播。目前，涉案5人已被刑事拘留。",
-          "hotness": "676.0 万"
+          "title": "宁波地铁发生爆炸？官方辟谣",
+          "url": "https://www.baidu.com/s?wd=%E5%AE%81%E6%B3%A2%E5%9C%B0%E9%93%81%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8%EF%BC%9F%E5%AE%98%E6%96%B9%E8%BE%9F%E8%B0%A3",
+          "rank": 11,
+          "excerpt": "12月28日，网传宁波地铁爆炸，经核实该消息为谣言。当天14时27分，庄市街道一处杂物堆放点起火，消防及时处置，明火15时35分扑灭，无人员伤亡，起火原因正在调查。警方提醒大家不信谣不传谣。",
+          "hotness": "684.8 万"
         }
       ],
-      "rank": 27
+      "rank": 24
     },
     {
-      "id": "c5d011dc2f4d",
-      "term": "演员杨采钰和丈夫张弘正",
-      "normalized": "演员杨采钰和丈夫张弘正",
-      "score": 78.7,
-      "heatLabel": "55.2 万",
-      "category": "文娱体育",
-      "explanation": "该话题进入微博热搜第 11 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "id": "617593447a0e",
+      "term": "《美顺与长生》为何一开播就抓住观众",
+      "normalized": "美顺与长生为何一开播就抓住观众",
+      "score": 81.9,
+      "heatLabel": "4697.8 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "当前位列微博热搜第 11 名。 公开热度为 55.2 万。",
+      "whyTrending": "当前位列头条热榜第 6 名。 公开热度为 4697.8 万。",
       "status": "new",
       "rankDelta": null,
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "appearanceCount": 1,
       "history": [
-        "2026-12-28"
+        "2026-12-29"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "《美顺与长生》为何一开播就抓住观众",
+          "url": "https://www.toutiao.com/trending/7724496534922805769/",
+          "rank": 6,
+          "excerpt": "热榜标签：new",
+          "hotness": "4697.8 万"
+        }
+      ],
+      "rank": 25
+    },
+    {
+      "id": "628bc575f305",
+      "term": "PEL运动会参赛项目表",
+      "normalized": "pel运动会参赛项目表",
+      "score": 80.4,
+      "heatLabel": "38.8 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 10 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 10 名。 公开热度为 38.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-29"
       ],
       "sources": [
         {
           "id": "weibo",
           "name": "微博热搜",
-          "title": "演员杨采钰和丈夫张弘正",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%BC%94%E5%91%98%E6%9D%A8%E9%87%87%E9%92%B0%E5%92%8C%E4%B8%88%E5%A4%AB%E5%BC%A0%E5%BC%98%E6%AD%A3%23",
-          "rank": 11,
-          "excerpt": "热搜标记：热",
-          "hotness": "55.2 万"
+          "title": "PEL运动会参赛项目表",
+          "url": "https://s.weibo.com/weibo?q=%23PEL%E8%BF%90%E5%8A%A8%E4%BC%9A%E5%8F%82%E8%B5%9B%E9%A1%B9%E7%9B%AE%E8%A1%A8%23",
+          "rank": 10,
+          "excerpt": "热搜标记：新",
+          "hotness": "38.8 万"
+        }
+      ],
+      "rank": 26
+    },
+    {
+      "id": "14489b1dd52a",
+      "term": "特朗普把台湾放进括号里",
+      "normalized": "特朗普把台湾放进括号里",
+      "score": 80.3,
+      "heatLabel": "4250.8 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 7 名。 公开热度为 4250.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-29"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "特朗普把台湾放进括号里",
+          "url": "https://www.toutiao.com/trending/7724502966199242291/",
+          "rank": 7,
+          "excerpt": "",
+          "hotness": "4250.8 万"
+        }
+      ],
+      "rank": 27
+    },
+    {
+      "id": "b0357b9675af",
+      "term": "小伙带二婚有娃女友回家被父母赶出",
+      "normalized": "小伙带二婚有娃女友回家被父母赶出",
+      "score": 80.2,
+      "heatLabel": "675.6 万",
+      "category": "其他",
+      "explanation": "近日，河南小伙鹏飞带二婚有娃女友回家被父母赶出，父母称儿子若坚持交往就断绝关系、收回房车，双方一度报警撕破脸。经调解，父母不再强烈干涉，鹏飞自己搬出去生活。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 12 名。 公开热度为 675.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-29"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "小伙带二婚有娃女友回家被父母赶出",
+          "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E4%BC%99%E5%B8%A6%E4%BA%8C%E5%A9%9A%E6%9C%89%E5%A8%83%E5%A5%B3%E5%8F%8B%E5%9B%9E%E5%AE%B6%E8%A2%AB%E7%88%B6%E6%AF%8D%E8%B5%B6%E5%87%BA",
+          "rank": 12,
+          "excerpt": "近日，河南小伙鹏飞带二婚有娃女友回家被父母赶出，父母称儿子若坚持交往就断绝关系、收回房车，双方一度报警撕破脸。经调解，父母不再强烈干涉，鹏飞自己搬出去生活。",
+          "hotness": "675.6 万"
         }
       ],
       "rank": 28
     },
     {
-      "id": "e6c34cc703ce",
-      "term": "2027春晚小品《心病》- 烂梗篇",
-      "normalized": "2027春晚小品心病烂梗篇",
-      "score": 72.0,
-      "heatLabel": "351.4 万 播放",
-      "category": "其他",
-      "explanation": "该话题进入B 站热门第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
-      "explanationBasis": "source",
-      "whyTrending": "位列B 站热门第 1 名，处于当前榜单最前列。 公开热度为 351.4 万 播放。",
-      "status": "ongoing",
-      "rankDelta": 0,
-      "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-28",
-      "appearanceCount": 3,
-      "history": [
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28"
-      ],
-      "sources": [
-        {
-          "id": "bilibili",
-          "name": "B 站热门",
-          "title": "2027春晚小品《心病》- 烂梗篇",
-          "url": "https://b23.tv/BV1ZfSszkEgj",
-          "rank": 1,
-          "excerpt": "UP 主：正橘级。内容仅供娱乐，提前预祝新年快乐",
-          "hotness": "351.4 万 播放"
-        }
-      ],
-      "rank": 29
-    },
-    {
       "id": "33dd91a58497",
       "term": "不该让奶奶看b站的",
       "normalized": "不该让奶奶看b站的",
-      "score": 70.7,
-      "heatLabel": "228.6 万 播放",
+      "score": 72.0,
+      "heatLabel": "281.1 万 播放",
       "category": "其他",
-      "explanation": "该话题进入B 站热门第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanation": "该话题进入B 站热门第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
       "explanationBasis": "source",
-      "whyTrending": "位列B 站热门第 2 名，处于当前榜单最前列。 公开热度为 228.6 万 播放。",
-      "status": "new",
-      "rankDelta": null,
+      "whyTrending": "位列B 站热门第 1 名，处于当前榜单最前列。 公开热度为 281.1 万 播放。",
+      "status": "ongoing",
+      "rankDelta": 1,
       "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
-      "appearanceCount": 1,
+      "lastSeen": "2026-12-29",
+      "appearanceCount": 2,
       "history": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "sources": [
         {
@@ -1009,9 +968,40 @@
           "name": "B 站热门",
           "title": "不该让奶奶看b站的",
           "url": "https://b23.tv/BV1QiSLzqEJK",
-          "rank": 2,
+          "rank": 1,
           "excerpt": "UP 主：逗比的雀巢。小知识 原来的标题：他奶奶的b站",
-          "hotness": "228.6 万 播放"
+          "hotness": "281.1 万 播放"
+        }
+      ],
+      "rank": 29
+    },
+    {
+      "id": "9fdde939942f",
+      "term": "复联5这么拍！影院炸了我都夸它响！",
+      "normalized": "复联5这么拍影院炸了我都夸它响",
+      "score": 70.7,
+      "heatLabel": "424.7 万 播放",
+      "category": "其他",
+      "explanation": "UP 主：特效小哥studio。啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊。",
+      "explanationBasis": "source",
+      "whyTrending": "位列B 站热门第 2 名，处于当前榜单最前列。 公开热度为 424.7 万 播放。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-29"
+      ],
+      "sources": [
+        {
+          "id": "bilibili",
+          "name": "B 站热门",
+          "title": "复联5这么拍！影院炸了我都夸它响！",
+          "url": "https://b23.tv/BV1qo2LzGE4X",
+          "rank": 2,
+          "excerpt": "UP 主：特效小哥studio。啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+          "hotness": "424.7 万 播放"
         }
       ],
       "rank": 30
@@ -1029,16 +1019,16 @@
       "status": "ongoing",
       "rankDelta": 0,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-28",
-      "appearanceCount": 18,
+      "lastSeen": "2026-12-29",
+      "appearanceCount": 19,
       "history": [
-        "2026-12-22",
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "sources": [
         {
@@ -1066,16 +1056,16 @@
       "status": "ongoing",
       "rankDelta": 0,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-28",
-      "appearanceCount": 18,
+      "lastSeen": "2026-12-29",
+      "appearanceCount": 19,
       "history": [
-        "2026-12-22",
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "sources": [
         {
