@@ -1,0 +1,1075 @@
+{
+  "version": 1,
+  "edition": "2026-12-30",
+  "generatedAt": "2026-12-30T12:49:54+08:00",
+  "nextUpdateAt": "2026-12-31T08:00:00+08:00",
+  "timeZone": "Asia/Singapore",
+  "isDemo": false,
+  "summary": {
+    "topicCount": 32,
+    "sourceCount": 5,
+    "newCount": 29,
+    "ongoingCount": 3,
+    "newSourceCount": 4
+  },
+  "explanation": {
+    "mode": "source",
+    "aiUpdated": 0,
+    "note": "部分或全部解释已自动回退到公开摘要；AI 整理错误：Expecting value: line 1 column 1 (char 0)"
+  },
+  "sources": [
+    {
+      "id": "baidu",
+      "name": "百度热搜",
+      "description": "综合搜索热度与新闻摘要",
+      "status": "ok",
+      "itemCount": 12,
+      "checkedAt": "2026-12-30T12:49:54+08:00",
+      "error": ""
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "description": "公开讨论与实时话题",
+      "status": "ok",
+      "itemCount": 12,
+      "checkedAt": "2026-12-30T12:49:58+08:00",
+      "error": ""
+    },
+    {
+      "id": "toutiao",
+      "name": "头条热榜",
+      "description": "新闻事件与大众关注",
+      "status": "ok",
+      "itemCount": 10,
+      "checkedAt": "2026-12-30T12:49:59+08:00",
+      "error": ""
+    },
+    {
+      "id": "bilibili",
+      "name": "B 站热门",
+      "description": "视频内容与年轻用户兴趣",
+      "status": "ok",
+      "itemCount": 6,
+      "checkedAt": "2026-12-30T12:50:00+08:00",
+      "error": ""
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书推荐",
+      "description": "公开笔记与生活方式趋势",
+      "status": "cached",
+      "itemCount": 6,
+      "checkedAt": "2026-12-30T12:50:01+08:00",
+      "error": "实时读取不可用，使用最近缓存：OpenCLI 未安装；需要现有 Chrome 小红书会话",
+      "cacheFetchedAt": "2026-12-10T17:04:09+08:00"
+    }
+  ],
+  "topics": [
+    {
+      "id": "5ec6c7869caa",
+      "term": "多国提醒民众备些现金",
+      "normalized": "多国提醒民众备些现金",
+      "score": 100.0,
+      "heatLabel": "780.9 万",
+      "category": "国际时事",
+      "explanation": "近日，网络攻击频发，多国提醒民众备些现金：欧洲央行官员图奥米宁建议家中备少量现金应急，加拿大政府建议现金够支付72小时必需品开销，英国政府发起应急准备宣传后，英国家庭五周内多囤最多7亿英镑现金。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 1 名，处于当前榜单最前列。 公开热度为 780.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "多国提醒民众备些现金",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E4%BA%9B%E7%8E%B0%E9%87%91",
+          "rank": 1,
+          "excerpt": "近日，网络攻击频发，多国提醒民众备些现金：欧洲央行官员图奥米宁建议家中备少量现金应急，加拿大政府建议现金够支付72小时必需品开销，英国政府发起应急准备宣传后，英国家庭五周内多囤最多7亿英镑现金。",
+          "hotness": "780.9 万"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "id": "fe746aa8c0df",
+      "term": "古巴驻华大使谈美袭击用中文说6个字",
+      "normalized": "古巴驻华大使谈美袭击用中文说6个字",
+      "score": 98.2,
+      "heatLabel": "771.2 万",
+      "category": "国际时事",
+      "explanation": "12月29日，古巴驻华大使白诗德在北京举行记者会，就美国袭击古巴答记者问，连说四个“感谢”，并用中文说“胜不骄，败不馁”，称面对逆境要坚定不屈、取得胜利要保持审慎。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 2 名，处于当前榜单最前列。 公开热度为 771.2 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "古巴驻华大使谈美袭击用中文说6个字",
+          "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E8%B0%88%E7%BE%8E%E8%A2%AD%E5%87%BB%E7%94%A8%E4%B8%AD%E6%96%87%E8%AF%B46%E4%B8%AA%E5%AD%97",
+          "rank": 2,
+          "excerpt": "12月29日，古巴驻华大使白诗德在北京举行记者会，就美国袭击古巴答记者问，连说四个“感谢”，并用中文说“胜不骄，败不馁”，称面对逆境要坚定不屈、取得胜利要保持审慎。",
+          "hotness": "771.2 万"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "id": "a38d8dae9f47",
+      "term": "从有房住到住好房",
+      "normalized": "从有房住到住好房",
+      "score": 96.4,
+      "heatLabel": "762.0 万",
+      "category": "财经商业",
+      "explanation": "把新房子建成“好房子”，把老房子改造成“好房子”。《住宅项目规范》实施一年多来，“好房子”正在从地方探索走向系统供给。记者走访多地发现，优质供给正在唤醒置换需求，存量焕新补齐居住短板。从“有房住”到“住好房”，“好房子”正在激活住房消费新动能。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 3 名，处于当前榜单最前列。 公开热度为 762.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "从有房住到住好房",
+          "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E6%9C%89%E6%88%BF%E4%BD%8F%E5%88%B0%E4%BD%8F%E5%A5%BD%E6%88%BF",
+          "rank": 3,
+          "excerpt": "把新房子建成“好房子”，把老房子改造成“好房子”。《住宅项目规范》实施一年多来，“好房子”正在从地方探索走向系统供给。记者走访多地发现，优质供给正在唤醒置换需求，存量焕新补齐居住短板。从“有房住”到“住好房”，“好房子”正在激活住房消费新动能。",
+          "hotness": "762.0 万"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "id": "11d7e4d04101",
+      "term": "中美日韩APP下载量排名变化",
+      "normalized": "中美日韩app下载量排名变化",
+      "score": 96.0,
+      "heatLabel": "220.2 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 1 名，处于当前榜单最前列。 公开热度为 220.2 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "中美日韩APP下载量排名变化",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E7%BE%8E%E6%97%A5%E9%9F%A9APP%E4%B8%8B%E8%BD%BD%E9%87%8F%E6%8E%92%E5%90%8D%E5%8F%98%E5%8C%96",
+          "rank": 1,
+          "excerpt": "热搜标记：热",
+          "hotness": "220.2 万"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "id": "6df377e522b1",
+      "term": "每天只睡6小时 25岁小伙确诊尿毒症",
+      "normalized": "每天只睡6小时25岁小伙确诊尿毒症",
+      "score": 94.6,
+      "heatLabel": "752.0 万",
+      "category": "生活健康",
+      "explanation": "25岁小伙每天只睡5至6小时，长期熬夜后出现疲劳、双腿浮肿，就医时血肌酐高达2000μmol/L，确诊尿毒症。医生称其无常见肾病诱因，长期睡眠不足是核心致病因素。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 4 名。 公开热度为 752.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "每天只睡6小时 25岁小伙确诊尿毒症",
+          "url": "https://www.baidu.com/s?wd=%E6%AF%8F%E5%A4%A9%E5%8F%AA%E7%9D%A16%E5%B0%8F%E6%97%B6+25%E5%B2%81%E5%B0%8F%E4%BC%99%E7%A1%AE%E8%AF%8A%E5%B0%BF%E6%AF%92%E7%97%87",
+          "rank": 4,
+          "excerpt": "25岁小伙每天只睡5至6小时，长期熬夜后出现疲劳、双腿浮肿，就医时血肌酐高达2000μmol/L，确诊尿毒症。医生称其无常见肾病诱因，长期睡眠不足是核心致病因素。",
+          "hotness": "752.0 万"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "id": "5207724081d0",
+      "term": "你能接受参加火锅婚宴吗",
+      "normalized": "你能接受参加火锅婚宴吗",
+      "score": 94.3,
+      "heatLabel": "101.9 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 2 名，处于当前榜单最前列。 公开热度为 101.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "你能接受参加火锅婚宴吗",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BD%A0%E8%83%BD%E6%8E%A5%E5%8F%97%E5%8F%82%E5%8A%A0%E7%81%AB%E9%94%85%E5%A9%9A%E5%AE%B4%E5%90%97%23",
+          "rank": 2,
+          "excerpt": "热搜标记：新",
+          "hotness": "101.9 万"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "id": "678d90294ba4",
+      "term": "新娘回应在海底捞花2万多办40桌婚宴",
+      "normalized": "新娘回应在海底捞花2万多办40桌婚宴",
+      "score": 92.8,
+      "heatLabel": "742.7 万",
+      "category": "其他",
+      "explanation": "12月29日，山东临沂新娘樊女士回应在海底捞花2万多办40桌婚宴一事。她表示，传统酒店20桌报价16万，价格过高且档期不合适，因此选择海底捞。这场婚宴接待了209位客人，新人升级为黑海会员，并获商场VIP停车位；定制菜单也获得亲友和长辈的高度称赞。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 5 名。 公开热度为 742.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "新娘回应在海底捞花2万多办40桌婚宴",
+          "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%A8%98%E5%9B%9E%E5%BA%94%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E%E8%8A%B12%E4%B8%87%E5%A4%9A%E5%8A%9E40%E6%A1%8C%E5%A9%9A%E5%AE%B4",
+          "rank": 5,
+          "excerpt": "12月29日，山东临沂新娘樊女士回应在海底捞花2万多办40桌婚宴一事。她表示，传统酒店20桌报价16万，价格过高且档期不合适，因此选择海底捞。这场婚宴接待了209位客人，新人升级为黑海会员，并获商场VIP停车位；定制菜单也获得亲友和长辈的高度称赞。",
+          "hotness": "742.7 万"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "id": "229c2260d490",
+      "term": "惠民红利激活年末消费市场",
+      "normalized": "惠民红利激活年末消费市场",
+      "score": 92.5,
+      "heatLabel": "80.6 万",
+      "category": "财经商业",
+      "explanation": "该话题进入微博热搜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 3 名，处于当前榜单最前列。 公开热度为 80.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "惠民红利激活年末消费市场",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%83%A0%E6%B0%91%E7%BA%A2%E5%88%A9%E6%BF%80%E6%B4%BB%E5%B9%B4%E6%9C%AB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%23",
+          "rank": 3,
+          "excerpt": "热搜标记：",
+          "hotness": "80.6 万"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "id": "f3513f56736a",
+      "term": "热搜年度报告回望2026",
+      "normalized": "热搜年度报告回望2026",
+      "score": 91.0,
+      "heatLabel": "733.2 万",
+      "category": "社会民生",
+      "explanation": "这一年，我们为中国品牌登上世界领奖台而自豪，为重大案件告破而宽慰，为一线救援人员点赞。4.5万条上榜记录、239.7万条评论、4478.2万次点赞，共同书写属于我们的2026。世界在变，我们在场。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 6 名。 公开热度为 733.2 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "热搜年度报告回望2026",
+          "url": "https://www.baidu.com/s?wd=%E7%83%AD%E6%90%9C%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%E5%9B%9E%E6%9C%9B2026",
+          "rank": 6,
+          "excerpt": "这一年，我们为中国品牌登上世界领奖台而自豪，为重大案件告破而宽慰，为一线救援人员点赞。4.5万条上榜记录、239.7万条评论、4478.2万次点赞，共同书写属于我们的2026。世界在变，我们在场。",
+          "hotness": "733.2 万"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "id": "a5906fdfe318",
+      "term": "美顺与长生",
+      "normalized": "美顺与长生",
+      "score": 90.8,
+      "heatLabel": "32.9 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 4 名。 公开热度为 32.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "美顺与长生",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F",
+          "rank": 4,
+          "excerpt": "热搜标记：",
+          "hotness": "32.9 万"
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "id": "b7289e12b326",
+      "term": "美国与古巴代表安理会上激烈交锋",
+      "normalized": "美国与古巴代表安理会上激烈交锋",
+      "score": 90.0,
+      "heatLabel": "3331.8 万",
+      "category": "国际时事",
+      "explanation": "该话题进入头条热榜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 1 名，处于当前榜单最前列。 公开热度为 3331.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "美国与古巴代表安理会上激烈交锋",
+          "url": "https://www.toutiao.com/trending/7724885055327617546/",
+          "rank": 1,
+          "excerpt": "热榜标签：onSite",
+          "hotness": "3331.8 万"
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "id": "40ed9873b206",
+      "term": "要不要现在换手机",
+      "normalized": "要不要现在换手机",
+      "score": 89.2,
+      "heatLabel": "723.4 万",
+      "category": "科技数码",
+      "explanation": "2027年起手机国补将取消，部分厂商或小幅涨价，近期已有机型价格上涨。不少消费者纠结是否现在换机，也有人期待年货节价格能否低于国补价。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 7 名。 公开热度为 723.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "要不要现在换手机",
+          "url": "https://www.baidu.com/s?wd=%E8%A6%81%E4%B8%8D%E8%A6%81%E7%8E%B0%E5%9C%A8%E6%8D%A2%E6%89%8B%E6%9C%BA",
+          "rank": 7,
+          "excerpt": "2027年起手机国补将取消，部分厂商或小幅涨价，近期已有机型价格上涨。不少消费者纠结是否现在换机，也有人期待年货节价格能否低于国补价。",
+          "hotness": "723.4 万"
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "id": "147d8f13ce5c",
+      "term": "多国提醒民众备现金",
+      "normalized": "多国提醒民众备现金",
+      "score": 89.1,
+      "heatLabel": "32.8 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 5 名。 公开热度为 32.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "多国提醒民众备现金",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91%23",
+          "rank": 5,
+          "excerpt": "热搜标记：新",
+          "hotness": "32.8 万"
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "id": "ac3e7d98d921",
+      "term": "新人在海底捞花2.2万办40桌婚宴",
+      "normalized": "新人在海底捞花22万办40桌婚宴",
+      "score": 88.4,
+      "heatLabel": "3014.8 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 2 名，处于当前榜单最前列。 公开热度为 3014.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "新人在海底捞花2.2万办40桌婚宴",
+          "url": "https://www.toutiao.com/trending/7722079876047700518/",
+          "rank": 2,
+          "excerpt": "",
+          "hotness": "3014.8 万"
+        }
+      ],
+      "rank": 14
+    },
+    {
+      "id": "52bac2875bbd",
+      "term": "沈腾贾冰早就提醒金晨祸从口出",
+      "normalized": "沈腾贾冰早就提醒金晨祸从口出",
+      "score": 87.4,
+      "heatLabel": "32.7 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 6 名。 公开热度为 32.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "沈腾贾冰早就提醒金晨祸从口出",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E8%B4%BE%E5%86%B0%E6%97%A9%E5%B0%B1%E6%8F%90%E9%86%92%E9%87%91%E6%99%A8%E7%A5%B8%E4%BB%8E%E5%8F%A3%E5%87%BA%23",
+          "rank": 6,
+          "excerpt": "热搜标记：新",
+          "hotness": "32.7 万"
+        }
+      ],
+      "rank": 15
+    },
+    {
+      "id": "654f04fdd088",
+      "term": "王树国点赞山东12岁女孩",
+      "normalized": "王树国点赞山东12岁女孩",
+      "score": 87.4,
+      "heatLabel": "714.1 万",
+      "category": "科技数码",
+      "explanation": "近日，福耀科技大学校长王树国点赞山东莒县12岁女孩张雨馨。王树国称赞，孩子身上可贵的是好奇心与敢闯敢试、独立思考的创新精神。此前，张雨馨研发的扑翼仿生蝴蝶机器人远销30多个国家。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 8 名。 公开热度为 714.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "王树国点赞山东12岁女孩",
+          "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A0%91%E5%9B%BD%E7%82%B9%E8%B5%9E%E5%B1%B1%E4%B8%9C12%E5%B2%81%E5%A5%B3%E5%AD%A9",
+          "rank": 8,
+          "excerpt": "近日，福耀科技大学校长王树国点赞山东莒县12岁女孩张雨馨。王树国称赞，孩子身上可贵的是好奇心与敢闯敢试、独立思考的创新精神。此前，张雨馨研发的扑翼仿生蝴蝶机器人远销30多个国家。",
+          "hotness": "714.1 万"
+        }
+      ],
+      "rank": 16
+    },
+    {
+      "id": "c3ff41a05a92",
+      "term": "一图速览2027年“两新”政策",
+      "normalized": "一图速览2027年两新政策",
+      "score": 86.8,
+      "heatLabel": "2727.9 万",
+      "category": "社会民生",
+      "explanation": "该话题进入头条热榜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 3 名，处于当前榜单最前列。 公开热度为 2727.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "一图速览2027年“两新”政策",
+          "url": "https://www.toutiao.com/trending/7724337504303775786/",
+          "rank": 3,
+          "excerpt": "",
+          "hotness": "2727.9 万"
+        }
+      ],
+      "rank": 17
+    },
+    {
+      "id": "e32f9b2015b6",
+      "term": "差点以为星光大赏闯进来了路人",
+      "normalized": "差点以为星光大赏闯进来了路人",
+      "score": 85.6,
+      "heatLabel": "32.6 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 7 名。 公开热度为 32.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "差点以为星光大赏闯进来了路人",
+          "url": "https://s.weibo.com/weibo?q=%E5%B7%AE%E7%82%B9%E4%BB%A5%E4%B8%BA%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%97%AF%E8%BF%9B%E6%9D%A5%E4%BA%86%E8%B7%AF%E4%BA%BA",
+          "rank": 7,
+          "excerpt": "热搜标记：新",
+          "hotness": "32.6 万"
+        }
+      ],
+      "rank": 18
+    },
+    {
+      "id": "e29b8eeb8845",
+      "term": "日产“国民神车”销量腰斩了",
+      "normalized": "日产国民神车销量腰斩了",
+      "score": 85.6,
+      "heatLabel": "704.3 万",
+      "category": "财经商业",
+      "explanation": "今年前11个月，日产全球销量同比下滑11%至260.7万辆，中国市场销量则同比大跌39.6%至35.94万辆。而日产曾经的“国民神车”轩逸，销量更是直接腰斩，同比下滑52.6%至14.02万辆。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 9 名。 公开热度为 704.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "日产“国民神车”销量腰斩了",
+          "url": "https://www.baidu.com/s?wd=%E6%97%A5%E4%BA%A7%E2%80%9C%E5%9B%BD%E6%B0%91%E7%A5%9E%E8%BD%A6%E2%80%9D%E9%94%80%E9%87%8F%E8%85%B0%E6%96%A9%E4%BA%86",
+          "rank": 9,
+          "excerpt": "今年前11个月，日产全球销量同比下滑11%至260.7万辆，中国市场销量则同比大跌39.6%至35.94万辆。而日产曾经的“国民神车”轩逸，销量更是直接腰斩，同比下滑52.6%至14.02万辆。",
+          "hotness": "704.3 万"
+        }
+      ],
+      "rank": 19
+    },
+    {
+      "id": "292956c28339",
+      "term": "美国打古巴为什么日元先崩了",
+      "normalized": "美国打古巴为什么日元先崩了",
+      "score": 85.1,
+      "heatLabel": "2468.3 万",
+      "category": "国际时事",
+      "explanation": "该话题进入头条热榜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 4 名。 公开热度为 2468.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "美国打古巴为什么日元先崩了",
+          "url": "https://www.toutiao.com/trending/7724919221557136925/",
+          "rank": 4,
+          "excerpt": "热榜标签：interpretation",
+          "hotness": "2468.3 万"
+        }
+      ],
+      "rank": 20
+    },
+    {
+      "id": "ac4b983065d0",
+      "term": "全球程序员反击Anthropic",
+      "normalized": "全球程序员反击anthropic",
+      "score": 83.9,
+      "heatLabel": "32.5 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 8 名。 公开热度为 32.5 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "全球程序员反击Anthropic",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E7%90%83%E7%A8%8B%E5%BA%8F%E5%91%98%E5%8F%8D%E5%87%BBAnthropic%23",
+          "rank": 8,
+          "excerpt": "热搜标记：新",
+          "hotness": "32.5 万"
+        }
+      ],
+      "rank": 21
+    },
+    {
+      "id": "17e508bc7fd2",
+      "term": "民办幼儿园关了 公办园怎么接住孩子",
+      "normalized": "民办幼儿园关了公办园怎么接住孩子",
+      "score": 83.8,
+      "heatLabel": "695.1 万",
+      "category": "其他",
+      "explanation": "近年来，随着出生人口变化，部分民办幼儿园因生源减少、办学成本上升，依法申请终止办学。随之而来的问题是，在园幼儿该往哪儿去？新接手的幼儿园能不能满足家长的期待？孩子能不能适应？记者进行了调查。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 10 名。 公开热度为 695.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "民办幼儿园关了 公办园怎么接住孩子",
+          "url": "https://www.baidu.com/s?wd=%E6%B0%91%E5%8A%9E%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%B3%E4%BA%86+%E5%85%AC%E5%8A%9E%E5%9B%AD%E6%80%8E%E4%B9%88%E6%8E%A5%E4%BD%8F%E5%AD%A9%E5%AD%90",
+          "rank": 10,
+          "excerpt": "近年来，随着出生人口变化，部分民办幼儿园因生源减少、办学成本上升，依法申请终止办学。随之而来的问题是，在园幼儿该往哪儿去？新接手的幼儿园能不能满足家长的期待？孩子能不能适应？记者进行了调查。",
+          "hotness": "695.1 万"
+        }
+      ],
+      "rank": 22
+    },
+    {
+      "id": "1743729aaddf",
+      "term": "华为今年销售收入预计超1万亿",
+      "normalized": "华为今年销售收入预计超1万亿",
+      "score": 83.5,
+      "heatLabel": "2233.4 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 5 名。 公开热度为 2233.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "华为今年销售收入预计超1万亿",
+          "url": "https://www.toutiao.com/trending/7724914848399625771/",
+          "rank": 5,
+          "excerpt": "",
+          "hotness": "2233.4 万"
+        }
+      ],
+      "rank": 23
+    },
+    {
+      "id": "f3743e54a4a3",
+      "term": "美图秀秀借35000还42000",
+      "normalized": "美图秀秀借35000还42000",
+      "score": 82.2,
+      "heatLabel": "32.3 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 9 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 9 名。 公开热度为 32.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "美图秀秀借35000还42000",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80%E5%80%9F35000%E8%BF%9842000",
+          "rank": 9,
+          "excerpt": "热搜标记：",
+          "hotness": "32.3 万"
+        }
+      ],
+      "rank": 24
+    },
+    {
+      "id": "568f7a9742d6",
+      "term": "“有人在多个广场传播艾滋”系谣言",
+      "normalized": "有人在多个广场传播艾滋系谣言",
+      "score": 82.0,
+      "heatLabel": "685.7 万",
+      "category": "生活健康",
+      "explanation": "近日，网传台州广场有人传播艾滋病系谣言，系网民嫁接外地不实信息博流量，当事人已被警方批评教育。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 11 名。 公开热度为 685.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "“有人在多个广场传播艾滋”系谣言",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%9C%89%E4%BA%BA%E5%9C%A8%E5%A4%9A%E4%B8%AA%E5%B9%BF%E5%9C%BA%E4%BC%A0%E6%92%AD%E8%89%BE%E6%BB%8B%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80",
+          "rank": 11,
+          "excerpt": "近日，网传台州广场有人传播艾滋病系谣言，系网民嫁接外地不实信息博流量，当事人已被警方批评教育。",
+          "hotness": "685.7 万"
+        }
+      ],
+      "rank": 25
+    },
+    {
+      "id": "601fdf72d806",
+      "term": "谁还在喝茅台",
+      "normalized": "谁还在喝茅台",
+      "score": 81.9,
+      "heatLabel": "2020.9 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 6 名。 公开热度为 2020.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "谁还在喝茅台",
+          "url": "https://www.toutiao.com/trending/7724900187755253275/",
+          "rank": 6,
+          "excerpt": "热榜标签：new",
+          "hotness": "2020.9 万"
+        }
+      ],
+      "rank": 26
+    },
+    {
+      "id": "72ef042d84d1",
+      "term": "杨瀚森G联赛22分6篮板",
+      "normalized": "杨瀚森g联赛22分6篮板",
+      "score": 80.4,
+      "heatLabel": "32.3 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 10 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 10 名。 公开热度为 32.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "杨瀚森G联赛22分6篮板",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%80%9A%E6%A3%AEG%E8%81%94%E8%B5%9B22%E5%88%866%E7%AF%AE%E6%9D%BF",
+          "rank": 10,
+          "excerpt": "热搜标记：新",
+          "hotness": "32.3 万"
+        }
+      ],
+      "rank": 27
+    },
+    {
+      "id": "96f0895f12a4",
+      "term": "中字头概念股直线涨停",
+      "normalized": "中字头概念股直线涨停",
+      "score": 80.3,
+      "heatLabel": "1828.5 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 7 名。 公开热度为 1828.5 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "中字头概念股直线涨停",
+          "url": "https://www.toutiao.com/trending/7724906409188000282/",
+          "rank": 7,
+          "excerpt": "",
+          "hotness": "1828.5 万"
+        }
+      ],
+      "rank": 28
+    },
+    {
+      "id": "9fdde939942f",
+      "term": "复联5这么拍！影院炸了我都夸它响！",
+      "normalized": "复联5这么拍影院炸了我都夸它响",
+      "score": 72.0,
+      "heatLabel": "520.8 万 播放",
+      "category": "其他",
+      "explanation": "UP 主：特效小哥studio。啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊。",
+      "explanationBasis": "source",
+      "whyTrending": "位列B 站热门第 1 名，处于当前榜单最前列。 公开热度为 520.8 万 播放。",
+      "status": "ongoing",
+      "rankDelta": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 2,
+      "history": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "bilibili",
+          "name": "B 站热门",
+          "title": "复联5这么拍！影院炸了我都夸它响！",
+          "url": "https://b23.tv/BV1qo2LzGE4X",
+          "rank": 1,
+          "excerpt": "UP 主：特效小哥studio。啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+          "hotness": "520.8 万 播放"
+        }
+      ],
+      "rank": 29
+    },
+    {
+      "id": "d0efefb9e5d7",
+      "term": "Молчание",
+      "normalized": "молчание",
+      "score": 70.7,
+      "heatLabel": "240.9 万 播放",
+      "category": "其他",
+      "explanation": "该话题进入B 站热门第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列B 站热门第 2 名，处于当前榜单最前列。 公开热度为 240.9 万 播放。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 1,
+      "history": [
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "bilibili",
+          "name": "B 站热门",
+          "title": "Молчание",
+          "url": "https://b23.tv/BV16J1fzYEg1",
+          "rank": 2,
+          "excerpt": "UP 主：没劲做饭。",
+          "hotness": "240.9 万 播放"
+        }
+      ],
+      "rank": 30
+    },
+    {
+      "id": "e533dfa55100",
+      "term": "决定生孩子的人根本没准备好承担风险",
+      "normalized": "决定生孩子的人根本没准备好承担风险",
+      "score": 70.0,
+      "heatLabel": "4.6万 赞",
+      "category": "其他",
+      "explanation": "这是小红书推荐流中的公开笔记，标题关注“决定生孩子的人根本没准备好承担风险”。公开信息只包含标题、作者和互动数据，具体语境需查看原文。",
+      "explanationBasis": "source",
+      "whyTrending": "该笔记是小红书推荐流中的第 1 个样本，公开点赞为 4.6万 赞。推荐流会因账号而异，不等同于全站热榜。",
+      "status": "ongoing",
+      "rankDelta": 0,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 20,
+      "history": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "xiaohongshu",
+          "name": "小红书推荐",
+          "title": "决定生孩子的人根本没准备好承担风险",
+          "url": "https://www.xiaohongshu.com/explore/6af3de21000000002b033703?xsec_token=ABieq4n7a9gPYqQpfFvTUKCK4bA46RC4woXGl1G5QIArs%3D&xsec_source=",
+          "rank": 1,
+          "excerpt": "小红书图文笔记；作者：momo；公开点赞：4.6万",
+          "hotness": "4.6万 赞"
+        }
+      ],
+      "rank": 31
+    },
+    {
+      "id": "960c4c1456b1",
+      "term": "这是正经小动物乐团吗 孙膑宝宝",
+      "normalized": "这是正经小动物乐团吗孙膑宝宝",
+      "score": 68.7,
+      "heatLabel": "2.8万 赞",
+      "category": "文娱体育",
+      "explanation": "这是小红书推荐流中的公开笔记，标题关注“这是正经小动物乐团吗 孙膑宝宝”。公开信息只包含标题、作者和互动数据，具体语境需查看原文。",
+      "explanationBasis": "source",
+      "whyTrending": "该笔记是小红书推荐流中的第 2 个样本，公开点赞为 2.8万 赞。推荐流会因账号而异，不等同于全站热榜。",
+      "status": "ongoing",
+      "rankDelta": 0,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-30",
+      "appearanceCount": 20,
+      "history": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "xiaohongshu",
+          "name": "小红书推荐",
+          "title": "这是正经小动物乐团吗 孙膑宝宝",
+          "url": "https://www.xiaohongshu.com/explore/6af91dde000000002a024205?xsec_token=ABTbqZ-Bjli_Xh5FaHLRNHfSVUSmd9N4REVIwKmCgEfo4%3D&xsec_source=",
+          "rank": 2,
+          "excerpt": "小红书视频笔记；作者：疯狂星期一；公开点赞：2.8万",
+          "hotness": "2.8万 赞"
+        }
+      ],
+      "rank": 32
+    }
+  ]
+}
