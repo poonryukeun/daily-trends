@@ -1,0 +1,1102 @@
+{
+  "version": 1,
+  "edition": "2027-01-02",
+  "generatedAt": "2027-01-02T12:44:19+08:00",
+  "nextUpdateAt": "2027-01-03T08:00:00+08:00",
+  "timeZone": "Asia/Singapore",
+  "isDemo": false,
+  "summary": {
+    "topicCount": 32,
+    "sourceCount": 5,
+    "newCount": 29,
+    "ongoingCount": 3,
+    "newSourceCount": 4
+  },
+  "explanation": {
+    "mode": "source",
+    "aiUpdated": 0,
+    "note": "部分或全部解释已自动回退到公开摘要；AI 整理错误：Expecting value: line 1 column 1 (char 0)"
+  },
+  "sources": [
+    {
+      "id": "baidu",
+      "name": "百度热搜",
+      "description": "综合搜索热度与新闻摘要",
+      "status": "ok",
+      "itemCount": 12,
+      "checkedAt": "2027-01-02T12:44:19+08:00",
+      "error": ""
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "description": "公开讨论与实时话题",
+      "status": "ok",
+      "itemCount": 12,
+      "checkedAt": "2027-01-02T12:44:21+08:00",
+      "error": ""
+    },
+    {
+      "id": "toutiao",
+      "name": "头条热榜",
+      "description": "新闻事件与大众关注",
+      "status": "ok",
+      "itemCount": 10,
+      "checkedAt": "2027-01-02T12:44:22+08:00",
+      "error": ""
+    },
+    {
+      "id": "bilibili",
+      "name": "B 站热门",
+      "description": "视频内容与年轻用户兴趣",
+      "status": "ok",
+      "itemCount": 6,
+      "checkedAt": "2027-01-02T12:44:23+08:00",
+      "error": ""
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书推荐",
+      "description": "公开笔记与生活方式趋势",
+      "status": "cached",
+      "itemCount": 6,
+      "checkedAt": "2027-01-02T12:44:23+08:00",
+      "error": "实时读取不可用，使用最近缓存：OpenCLI 未安装；需要现有 Chrome 小红书会话",
+      "cacheFetchedAt": "2026-12-10T17:04:09+08:00"
+    }
+  ],
+  "topics": [
+    {
+      "id": "2729fc7f365b",
+      "term": "以媒称评估认为伊朗最高领袖遇袭身亡",
+      "normalized": "以媒称评估认为伊朗最高领袖遇袭身亡",
+      "score": 100.0,
+      "heatLabel": "780.8 万",
+      "category": "其他",
+      "explanation": "以色列第12频道电视台援引消息人士的话报道称，以方评估认为，伊朗最高领袖穆杰塔巴·哈梅内伊遇袭身亡。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 1 名，处于当前榜单最前列。 公开热度为 780.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "以媒称评估认为伊朗最高领袖遇袭身亡",
+          "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%AA%92%E7%A7%B0%E8%AF%84%E4%BC%B0%E8%AE%A4%E4%B8%BA%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1",
+          "rank": 1,
+          "excerpt": "以色列第12频道电视台援引消息人士的话报道称，以方评估认为，伊朗最高领袖穆杰塔巴·哈梅内伊遇袭身亡。",
+          "hotness": "780.8 万"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "id": "755c9aefeaa5",
+      "term": "美军公布向伊朗投放“炸弹之母”画面",
+      "normalized": "美军公布向伊朗投放炸弹之母画面",
+      "score": 100.0,
+      "heatLabel": "733.0 万",
+      "category": "文娱体育",
+      "explanation": "当地时间1月2日凌晨，美国再度打击伊朗。美国中央司令部随后还公布了向伊朗投放“炸弹之母”的视频。",
+      "explanationBasis": "source",
+      "whyTrending": "同一话题同时出现在百度热搜、微博热搜、头条热榜，跨平台关注度较高。 公开热度为 733.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "美军公布向伊朗投放“炸弹之母”画面",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E5%85%AC%E5%B8%83%E5%90%91%E4%BC%8A%E6%9C%97%E6%8A%95%E6%94%BE%E2%80%9C%E7%82%B8%E5%BC%B9%E4%B9%8B%E6%AF%8D%E2%80%9D%E7%94%BB%E9%9D%A2",
+          "rank": 6,
+          "excerpt": "当地时间1月2日凌晨，美国再度打击伊朗。美国中央司令部随后还公布了向伊朗投放“炸弹之母”的视频。",
+          "hotness": "733.0 万"
+        },
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "美军公布向伊朗投放炸弹之母画面",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%86%9B%E5%85%AC%E5%B8%83%E5%90%91%E4%BC%8A%E6%9C%97%E6%8A%95%E6%94%BE%E7%82%B8%E5%BC%B9%E4%B9%8B%E6%AF%8D%E7%94%BB%E9%9D%A2%23",
+          "rank": 6,
+          "excerpt": "热搜标记：新",
+          "hotness": "79.6 万"
+        },
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "美军公布向伊朗投放“炸弹之母”画面",
+          "url": "https://www.toutiao.com/trending/7726037163342564893/",
+          "rank": 1,
+          "excerpt": "热榜标签：hot",
+          "hotness": "2317.1 万"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "id": "f2aa786de5ca",
+      "term": "迎新文旅热力全开",
+      "normalized": "迎新文旅热力全开",
+      "score": 100.0,
+      "heatLabel": "761.7 万",
+      "category": "财经商业",
+      "explanation": "从渤海之滨的第一缕阳光，到南京长江路的零点钟声；从坝上的雪，到敦煌的灯——2027年的元旦假期，“年味儿”开场，文旅消费的热力值持续攀升。",
+      "explanationBasis": "source",
+      "whyTrending": "同一话题同时出现在百度热搜、头条热榜，跨平台关注度较高。 公开热度为 761.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "迎新文旅热力全开",
+          "url": "https://www.baidu.com/s?wd=%E8%BF%8E%E6%96%B0%E6%96%87%E6%97%85%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80",
+          "rank": 3,
+          "excerpt": "从渤海之滨的第一缕阳光，到南京长江路的零点钟声；从坝上的雪，到敦煌的灯——2027年的元旦假期，“年味儿”开场，文旅消费的热力值持续攀升。",
+          "hotness": "761.7 万"
+        },
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "迎新文旅热力全开",
+          "url": "https://www.toutiao.com/trending/7725125842862833674/",
+          "rank": 3,
+          "excerpt": "",
+          "hotness": "1897.1 万"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "id": "d02d0b7fbfb8",
+      "term": "俄罗斯民众不畏严寒观看中国烟花",
+      "normalized": "俄罗斯民众不畏严寒观看中国烟花",
+      "score": 98.2,
+      "heatLabel": "771.5 万",
+      "category": "国际时事",
+      "explanation": "跨年夜，大批俄罗斯边境民众不畏严寒，隔江观看中国烟花。相关画面在海外社交媒体走红，有俄罗斯民众发文称：“这是俄罗斯远东地区的福利，可以从我们这边观看中国烟花。”。",
+      "explanationBasis": "source",
+      "whyTrending": "位列百度热搜第 2 名，处于当前榜单最前列。 公开热度为 771.5 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "俄罗斯民众不畏严寒观看中国烟花",
+          "url": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E6%B0%91%E4%BC%97%E4%B8%8D%E7%95%8F%E4%B8%A5%E5%AF%92%E8%A7%82%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8A%B1",
+          "rank": 2,
+          "excerpt": "跨年夜，大批俄罗斯边境民众不畏严寒，隔江观看中国烟花。相关画面在海外社交媒体走红，有俄罗斯民众发文称：“这是俄罗斯远东地区的福利，可以从我们这边观看中国烟花。”",
+          "hotness": "771.5 万"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "id": "fbb0f42a3b82",
+      "term": "以色列声称伊朗最高领袖已身亡",
+      "normalized": "以色列声称伊朗最高领袖已身亡",
+      "score": 96.0,
+      "heatLabel": "159.5 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 1 名，处于当前榜单最前列。 公开热度为 159.5 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "以色列声称伊朗最高领袖已身亡",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E8%89%B2%E5%88%97%E5%A3%B0%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%B7%B2%E8%BA%AB%E4%BA%A1%23",
+          "rank": 1,
+          "excerpt": "热搜标记：新",
+          "hotness": "159.5 万"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "id": "56ba4fe22ae4",
+      "term": "直击美以对伊朗联合军事行动",
+      "normalized": "直击美以对伊朗联合军事行动",
+      "score": 94.6,
+      "heatLabel": "752.3 万",
+      "category": "国际时事",
+      "explanation": "该话题进入百度热搜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 4 名。 公开热度为 752.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "直击美以对伊朗联合军事行动",
+          "url": "https://www.baidu.com/s?wd=%E7%9B%B4%E5%87%BB%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E8%81%94%E5%90%88%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8",
+          "rank": 4,
+          "excerpt": "据美国方面1月1日消息，美国和以色列官员称，美以军队当天对伊朗境内多个目标发动了袭击。",
+          "hotness": "752.3 万"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "id": "04b039307b12",
+      "term": "韩国人在海底捞0元吃番茄锅",
+      "normalized": "韩国人在海底捞0元吃番茄锅",
+      "score": 94.3,
+      "heatLabel": "95.5 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 2 名，处于当前榜单最前列。 公开热度为 95.5 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "韩国人在海底捞0元吃番茄锅",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E4%BA%BA%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E0%E5%85%83%E5%90%83%E7%95%AA%E8%8C%84%E9%94%85%23",
+          "rank": 2,
+          "excerpt": "热搜标记：新",
+          "hotness": "95.5 万"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "id": "5e9114119d47",
+      "term": "车厘子为啥变难吃了",
+      "normalized": "车厘子为啥变难吃了",
+      "score": 92.8,
+      "heatLabel": "742.4 万",
+      "category": "生活健康",
+      "explanation": "近日，“100元能买5斤车厘子”“车厘子自由了但不好吃了”等话题引发讨论。专业人士认为，车厘子价格降了，很多人买到的果子却不够甜、不够脆，甚至像在“开盲盒”，这是产量、品质和天气等多种因素叠加的结果。整体看，2026年车厘子已无翻盘机会。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 5 名。 公开热度为 742.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "车厘子为啥变难吃了",
+          "url": "https://www.baidu.com/s?wd=%E8%BD%A6%E5%8E%98%E5%AD%90%E4%B8%BA%E5%95%A5%E5%8F%98%E9%9A%BE%E5%90%83%E4%BA%86",
+          "rank": 5,
+          "excerpt": "近日，“100元能买5斤车厘子”“车厘子自由了但不好吃了”等话题引发讨论。专业人士认为，车厘子价格降了，很多人买到的果子却不够甜、不够脆，甚至像在“开盲盒”，这是产量、品质和天气等多种因素叠加的结果。整体看，2026年车厘子已无翻盘机会。",
+          "hotness": "742.4 万"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "id": "4c1939f509ca",
+      "term": "新年第一缕晨光里的暖心守护",
+      "normalized": "新年第一缕晨光里的暖心守护",
+      "score": 92.5,
+      "heatLabel": "85.4 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 3 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列微博热搜第 3 名，处于当前榜单最前列。 公开热度为 85.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "新年第一缕晨光里的暖心守护",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E7%AC%AC%E4%B8%80%E7%BC%95%E6%99%A8%E5%85%89%E9%87%8C%E7%9A%84%E6%9A%96%E5%BF%83%E5%AE%88%E6%8A%A4%23",
+          "rank": 3,
+          "excerpt": "热搜标记：",
+          "hotness": "85.4 万"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "id": "bdffd9d3bf2a",
+      "term": "一夜之间伊朗发生了什么",
+      "normalized": "一夜之间伊朗发生了什么",
+      "score": 90.8,
+      "heatLabel": "85.3 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 4 名。 公开热度为 85.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "一夜之间伊朗发生了什么",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%A4%9C%E4%B9%8B%E9%97%B4%E4%BC%8A%E6%9C%97%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%23",
+          "rank": 4,
+          "excerpt": "热搜标记：热",
+          "hotness": "85.3 万"
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "id": "edf855ceef3c",
+      "term": "国补退出后部分手机降价千元",
+      "normalized": "国补退出后部分手机降价千元",
+      "score": 89.2,
+      "heatLabel": "723.3 万",
+      "category": "科技数码",
+      "explanation": "近期，记者实探门店发现，国补退出后手机厂商即刻降价，多品牌降幅超500元。官方信息显示，自2026年12月31日起，华为Mate90系列多款机型价格下调，最高降幅1000元。有商家称，在芯片涨价的背景下，目前降价可能只是阶段性促销行为。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 7 名。 公开热度为 723.3 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "国补退出后部分手机降价千元",
+          "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%E9%83%A8%E5%88%86%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83",
+          "rank": 7,
+          "excerpt": "近期，记者实探门店发现，国补退出后手机厂商即刻降价，多品牌降幅超500元。官方信息显示，自2026年12月31日起，华为Mate90系列多款机型价格下调，最高降幅1000元。有商家称，在芯片涨价的背景下，目前降价可能只是阶段性促销行为。",
+          "hotness": "723.3 万"
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "id": "92b4ccb08f6a",
+      "term": "沈腾贾玲疯了",
+      "normalized": "沈腾贾玲疯了",
+      "score": 89.1,
+      "heatLabel": "85.1 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 5 名。 公开热度为 85.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "沈腾贾玲疯了",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2%E7%96%AF%E4%BA%86%23",
+          "rank": 5,
+          "excerpt": "热搜标记：热",
+          "hotness": "85.1 万"
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "id": "5ea40bff1e92",
+      "term": "129万抗癌针纳入医保后降价超100万",
+      "normalized": "129万抗癌针纳入医保后降价超100万",
+      "score": 88.4,
+      "heatLabel": "2096.6 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 2 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列头条热榜第 2 名，处于当前榜单最前列。 公开热度为 2096.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "129万抗癌针纳入医保后降价超100万",
+          "url": "https://www.toutiao.com/trending/7724663208174321702/",
+          "rank": 2,
+          "excerpt": "",
+          "hotness": "2096.6 万"
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "id": "cdf8f09c7bee",
+      "term": "贾玲 如果把我换成马丽呢",
+      "normalized": "贾玲如果把我换成马丽呢",
+      "score": 87.4,
+      "heatLabel": "713.6 万",
+      "category": "科技数码",
+      "explanation": "1月1日，贾玲在节目猜词游戏中面对题目“患难搭档”时提示“把我换成马丽”，引发“患难情侣”抢答。贾玲迅速接梗自嘲化解尴尬，一旁的沈腾则表情失控一脸震惊。网友直呼欢乐，称沈腾马丽组合深入人心。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 8 名。 公开热度为 713.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "贾玲 如果把我换成马丽呢",
+          "url": "https://www.baidu.com/s?wd=%E8%B4%BE%E7%8E%B2+%E5%A6%82%E6%9E%9C%E6%8A%8A%E6%88%91%E6%8D%A2%E6%88%90%E9%A9%AC%E4%B8%BD%E5%91%A2",
+          "rank": 8,
+          "excerpt": "1月1日，贾玲在节目猜词游戏中面对题目“患难搭档”时提示“把我换成马丽”，引发“患难情侣”抢答。贾玲迅速接梗自嘲化解尴尬，一旁的沈腾则表情失控一脸震惊。网友直呼欢乐，称沈腾马丽组合深入人心。",
+          "hotness": "713.6 万"
+        }
+      ],
+      "rank": 14
+    },
+    {
+      "id": "76b35e2a9464",
+      "term": "伊朗自杀无人机冲向美军基地",
+      "normalized": "伊朗自杀无人机冲向美军基地",
+      "score": 85.6,
+      "heatLabel": "60.1 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 7 名。 公开热度为 60.1 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "伊朗自杀无人机冲向美军基地",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E8%87%AA%E6%9D%80%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%86%B2%E5%90%91%E7%BE%8E%E5%86%9B%E5%9F%BA%E5%9C%B0%23",
+          "rank": 7,
+          "excerpt": "热搜标记：",
+          "hotness": "60.1 万"
+        }
+      ],
+      "rank": 15
+    },
+    {
+      "id": "cc01163d52e9",
+      "term": "跨年夜1.5万一晚的酒店都被订光了",
+      "normalized": "跨年夜15万一晚的酒店都被订光了",
+      "score": 85.6,
+      "heatLabel": "704.6 万",
+      "category": "财经商业",
+      "explanation": "2026年12月，跨年夜多地酒店价格暴涨，香港1.5万一晚的酒店被订光。同程数据显示，跨年当天酒店预订热度环比上月同期增长约238%。此前，酒店行业逢节必涨现象频发。分析指出，在整体供给过剩下，行业借节假日脉冲需求推高溢价，宁可牺牲出租率也要保房价。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 9 名。 公开热度为 704.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "跨年夜1.5万一晚的酒店都被订光了",
+          "url": "https://www.baidu.com/s?wd=%E8%B7%A8%E5%B9%B4%E5%A4%9C1.5%E4%B8%87%E4%B8%80%E6%99%9A%E7%9A%84%E9%85%92%E5%BA%97%E9%83%BD%E8%A2%AB%E8%AE%A2%E5%85%89%E4%BA%86",
+          "rank": 9,
+          "excerpt": "2026年12月，跨年夜多地酒店价格暴涨，香港1.5万一晚的酒店被订光。同程数据显示，跨年当天酒店预订热度环比上月同期增长约238%。此前，酒店行业逢节必涨现象频发。分析指出，在整体供给过剩下，行业借节假日脉冲需求推高溢价，宁可牺牲出租率也要保房价。",
+          "hotness": "704.6 万"
+        }
+      ],
+      "rank": 16
+    },
+    {
+      "id": "4934147a2e1c",
+      "term": "直击美以重启伊朗战争最新进展",
+      "normalized": "直击美以重启伊朗战争最新进展",
+      "score": 85.1,
+      "heatLabel": "1716.6 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 4 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 4 名。 公开热度为 1716.6 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "直击美以重启伊朗战争最新进展",
+          "url": "https://www.toutiao.com/trending/7725029975225204745/",
+          "rank": 4,
+          "excerpt": "热榜标签：hot",
+          "hotness": "1716.6 万"
+        }
+      ],
+      "rank": 17
+    },
+    {
+      "id": "5afbcc5083c4",
+      "term": "美顺跟luke和黄亦玫差不多大",
+      "normalized": "美顺跟luke和黄亦玫差不多大",
+      "score": 83.9,
+      "heatLabel": "34.9 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 8 名。 公开热度为 34.9 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "美顺跟luke和黄亦玫差不多大",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E8%B7%9Fluke%E5%92%8C%E9%BB%84%E4%BA%A6%E7%8E%AB%E5%B7%AE%E4%B8%8D%E5%A4%9A%E5%A4%A7%23",
+          "rank": 8,
+          "excerpt": "热搜标记：新",
+          "hotness": "34.9 万"
+        }
+      ],
+      "rank": 18
+    },
+    {
+      "id": "de44dbe3f116",
+      "term": "微醺的姐 自信的超 憋笑的妹",
+      "normalized": "微醺的姐自信的超憋笑的妹",
+      "score": 83.8,
+      "heatLabel": "695.0 万",
+      "category": "社会民生",
+      "explanation": "跨年夜，湖南卫视晚会上邓超、闫妮、孟子义同台表演。三人状态各异，把“各忙各的”演成抽象名场面：邓超表演浮夸，闫妮状态微醺，孟子义直接笑场。网友调侃这组合像是喝了十两上台。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 10 名。 公开热度为 695.0 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "微醺的姐 自信的超 憋笑的妹",
+          "url": "https://www.baidu.com/s?wd=%E5%BE%AE%E9%86%BA%E7%9A%84%E5%A7%90+%E8%87%AA%E4%BF%A1%E7%9A%84%E8%B6%85+%E6%86%8B%E7%AC%91%E7%9A%84%E5%A6%B9",
+          "rank": 10,
+          "excerpt": "跨年夜，湖南卫视晚会上邓超、闫妮、孟子义同台表演。三人状态各异，把“各忙各的”演成抽象名场面：邓超表演浮夸，闫妮状态微醺，孟子义直接笑场。网友调侃这组合像是喝了十两上台。",
+          "hotness": "695.0 万"
+        }
+      ],
+      "rank": 19
+    },
+    {
+      "id": "3d9ad35c423a",
+      "term": "国足终于不是养老院了",
+      "normalized": "国足终于不是养老院了",
+      "score": 83.5,
+      "heatLabel": "1553.2 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 5 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 5 名。 公开热度为 1553.2 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "国足终于不是养老院了",
+          "url": "https://www.toutiao.com/trending/7725446201822756905/",
+          "rank": 5,
+          "excerpt": "",
+          "hotness": "1553.2 万"
+        }
+      ],
+      "rank": 20
+    },
+    {
+      "id": "266c99a49128",
+      "term": "美国对伊朗发动大规模空袭",
+      "normalized": "美国对伊朗发动大规模空袭",
+      "score": 82.2,
+      "heatLabel": "34.8 万",
+      "category": "国际时事",
+      "explanation": "该话题进入微博热搜第 9 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 9 名。 公开热度为 34.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "美国对伊朗发动大规模空袭",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD%23",
+          "rank": 9,
+          "excerpt": "热搜标记：沸",
+          "hotness": "34.8 万"
+        }
+      ],
+      "rank": 21
+    },
+    {
+      "id": "5740b61e6a62",
+      "term": "新年启新程 开篇先清朗",
+      "normalized": "新年启新程开篇先清朗",
+      "score": 82.0,
+      "heatLabel": "685.0 万",
+      "category": "其他",
+      "explanation": "2026网络空间热闹的同时，部分虚假信息也伺机冒头。伪造车企召回短信骗局、P图编造骑手封号热搜、社保断缴清零……这些谣言容易误导大家、牵动情绪。京小清、京小澄提示：再逼真的图文，也要核实信息源头。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 11 名。 公开热度为 685.0 万。",
+      "status": "ongoing",
+      "rankDelta": 2,
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 2,
+      "history": [
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "新年启新程 开篇先清朗",
+          "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97",
+          "rank": 11,
+          "excerpt": "2026网络空间热闹的同时，部分虚假信息也伺机冒头。伪造车企召回短信骗局、P图编造骑手封号热搜、社保断缴清零……这些谣言容易误导大家、牵动情绪。京小清、京小澄提示：再逼真的图文，也要核实信息源头。",
+          "hotness": "685.0 万"
+        }
+      ],
+      "rank": 22
+    },
+    {
+      "id": "a007b427169f",
+      "term": "跨年晚会纯AI零真人",
+      "normalized": "跨年晚会纯ai零真人",
+      "score": 81.9,
+      "heatLabel": "1405.4 万",
+      "category": "科技数码",
+      "explanation": "该话题进入头条热榜第 6 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 6 名。 公开热度为 1405.4 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "跨年晚会纯AI零真人",
+          "url": "https://www.toutiao.com/trending/7725476269525303336/",
+          "rank": 6,
+          "excerpt": "",
+          "hotness": "1405.4 万"
+        }
+      ],
+      "rank": 23
+    },
+    {
+      "id": "8db55e147f0e",
+      "term": "睡眠时间过严或有损大脑",
+      "normalized": "睡眠时间过严或有损大脑",
+      "score": 80.4,
+      "heatLabel": "34.5 万",
+      "category": "生活健康",
+      "explanation": "该话题进入微博热搜第 10 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 10 名。 公开热度为 34.5 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "睡眠时间过严或有损大脑",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%9D%A1%E7%9C%A0%E6%97%B6%E9%97%B4%E8%BF%87%E4%B8%A5%E6%88%96%E6%9C%89%E6%8D%9F%E5%A4%A7%E8%84%91%23",
+          "rank": 10,
+          "excerpt": "热搜标记：新",
+          "hotness": "34.5 万"
+        }
+      ],
+      "rank": 24
+    },
+    {
+      "id": "c5072099e49b",
+      "term": "伊朗向以色列发射超30枚弹道导弹",
+      "normalized": "伊朗向以色列发射超30枚弹道导弹",
+      "score": 80.3,
+      "heatLabel": "1271.7 万",
+      "category": "其他",
+      "explanation": "该话题进入头条热榜第 7 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 7 名。 公开热度为 1271.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "伊朗向以色列发射超30枚弹道导弹",
+          "url": "https://www.toutiao.com/trending/7725579114631528448/",
+          "rank": 7,
+          "excerpt": "热榜标签：hot",
+          "hotness": "1271.7 万"
+        }
+      ],
+      "rank": 25
+    },
+    {
+      "id": "9531cbe5d928",
+      "term": "美国以色列再袭伊朗 为何是现在",
+      "normalized": "美国以色列再袭伊朗为何是现在",
+      "score": 80.2,
+      "heatLabel": "675.8 万",
+      "category": "国际时事",
+      "explanation": "伊朗2日发表声明称已启动“明确胜利”行动，对美以目标发动首轮反击。此前，特朗普称美对伊朗发动袭击并威胁报复。分析指出，美以此时打击旨在削弱伊朗军力、逼迫其让步，并赶在新国会就职前行动。但目前效果尚不明朗，存在扩大为地区战争及油价飙升风险。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列百度热搜第 12 名。 公开热度为 675.8 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "百度热搜",
+          "title": "美国以色列再袭伊朗 为何是现在",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E8%A2%AD%E4%BC%8A%E6%9C%97+%E4%B8%BA%E4%BD%95%E6%98%AF%E7%8E%B0%E5%9C%A8",
+          "rank": 12,
+          "excerpt": "伊朗2日发表声明称已启动“明确胜利”行动，对美以目标发动首轮反击。此前，特朗普称美对伊朗发动袭击并威胁报复。分析指出，美以此时打击旨在削弱伊朗军力、逼迫其让步，并赶在新国会就职前行动。但目前效果尚不明朗，存在扩大为地区战争及油价飙升风险。",
+          "hotness": "675.8 万"
+        }
+      ],
+      "rank": 26
+    },
+    {
+      "id": "3d774ea4b4e4",
+      "term": "哈梅内伊",
+      "normalized": "哈梅内伊",
+      "score": 78.7,
+      "heatLabel": "34.2 万",
+      "category": "其他",
+      "explanation": "该话题进入微博热搜第 11 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列微博热搜第 11 名。 公开热度为 34.2 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "weibo",
+          "name": "微博热搜",
+          "title": "哈梅内伊",
+          "url": "https://s.weibo.com/weibo?q=%E5%93%88%E6%A2%85%E5%86%85%E4%BC%8A",
+          "rank": 11,
+          "excerpt": "热搜标记：",
+          "hotness": "34.2 万"
+        }
+      ],
+      "rank": 27
+    },
+    {
+      "id": "892b7393349c",
+      "term": "日本三大经济团体拟3月访华",
+      "normalized": "日本三大经济团体拟3月访华",
+      "score": 78.7,
+      "heatLabel": "1150.7 万",
+      "category": "财经商业",
+      "explanation": "该话题进入头条热榜第 8 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "当前位列头条热榜第 8 名。 公开热度为 1150.7 万。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "toutiao",
+          "name": "头条热榜",
+          "title": "日本三大经济团体拟3月访华",
+          "url": "https://www.toutiao.com/trending/7725987072373768730/",
+          "rank": 8,
+          "excerpt": "热榜标签：new",
+          "hotness": "1150.7 万"
+        }
+      ],
+      "rank": 28
+    },
+    {
+      "id": "d319623b30ea",
+      "term": "在你首页上躺一会",
+      "normalized": "在你首页上躺一会",
+      "score": 72.0,
+      "heatLabel": "451.2 万 播放",
+      "category": "其他",
+      "explanation": "该话题进入B 站热门第 1 名，公开榜单暂未提供更完整的背景摘要。可展开原文，结合事件语境理解其含义。",
+      "explanationBasis": "source",
+      "whyTrending": "位列B 站热门第 1 名，处于当前榜单最前列。 公开热度为 451.2 万 播放。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "bilibili",
+          "name": "B 站热门",
+          "title": "在你首页上躺一会",
+          "url": "https://b23.tv/BV1Yw22znEgh",
+          "rank": 1,
+          "excerpt": "UP 主：逗比的雀巢。累死了，这样的话 今年也是14期。",
+          "hotness": "451.2 万 播放"
+        }
+      ],
+      "rank": 29
+    },
+    {
+      "id": "2deaefd0d725",
+      "term": "羊村第六季（1）",
+      "normalized": "羊村第六季1",
+      "score": 70.7,
+      "heatLabel": "435.9 万 播放",
+      "category": "科技数码",
+      "explanation": "UP 主：小潮院长。羊村6来啦！！大活真的真的太不容易了， 会加快更新，希望观众朋友喜欢本系列！ 游戏均为节目效果，请勿当真！ 感谢《蛋仔派对》对本节目的倾情赞助！ 感谢大家！祝大家天天开心！！",
+      "explanationBasis": "source",
+      "whyTrending": "位列B 站热门第 2 名，处于当前榜单最前列。 公开热度为 435.9 万 播放。",
+      "status": "new",
+      "rankDelta": null,
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 1,
+      "history": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "bilibili",
+          "name": "B 站热门",
+          "title": "羊村第六季（1）",
+          "url": "https://b23.tv/BV1Fr2rzJEni",
+          "rank": 2,
+          "excerpt": "UP 主：小潮院长。羊村6来啦！！大活真的真的太不容易了， 会加快更新，希望观众朋友喜欢本系列！ 游戏均为节目效果，请勿当真！ 感谢《蛋仔派对》对本节目的倾情赞助！ 感谢大家！祝大家天天开心！！",
+          "hotness": "435.9 万 播放"
+        }
+      ],
+      "rank": 30
+    },
+    {
+      "id": "e533dfa55100",
+      "term": "决定生孩子的人根本没准备好承担风险",
+      "normalized": "决定生孩子的人根本没准备好承担风险",
+      "score": 70.0,
+      "heatLabel": "4.6万 赞",
+      "category": "其他",
+      "explanation": "这是小红书推荐流中的公开笔记，标题关注“决定生孩子的人根本没准备好承担风险”。公开信息只包含标题、作者和互动数据，具体语境需查看原文。",
+      "explanationBasis": "source",
+      "whyTrending": "该笔记是小红书推荐流中的第 1 个样本，公开点赞为 4.6万 赞。推荐流会因账号而异，不等同于全站热榜。",
+      "status": "ongoing",
+      "rankDelta": 0,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 23,
+      "history": [
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "xiaohongshu",
+          "name": "小红书推荐",
+          "title": "决定生孩子的人根本没准备好承担风险",
+          "url": "https://www.xiaohongshu.com/explore/6af3de21000000002b033703?xsec_token=ABieq4n7a9gPYqQpfFvTUKCK4bA46RC4woXGl1G5QIArs%3D&xsec_source=",
+          "rank": 1,
+          "excerpt": "小红书图文笔记；作者：momo；公开点赞：4.6万",
+          "hotness": "4.6万 赞"
+        }
+      ],
+      "rank": 31
+    },
+    {
+      "id": "960c4c1456b1",
+      "term": "这是正经小动物乐团吗 孙膑宝宝",
+      "normalized": "这是正经小动物乐团吗孙膑宝宝",
+      "score": 68.7,
+      "heatLabel": "2.8万 赞",
+      "category": "文娱体育",
+      "explanation": "这是小红书推荐流中的公开笔记，标题关注“这是正经小动物乐团吗 孙膑宝宝”。公开信息只包含标题、作者和互动数据，具体语境需查看原文。",
+      "explanationBasis": "source",
+      "whyTrending": "该笔记是小红书推荐流中的第 2 个样本，公开点赞为 2.8万 赞。推荐流会因账号而异，不等同于全站热榜。",
+      "status": "ongoing",
+      "rankDelta": 0,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2027-01-02",
+      "appearanceCount": 23,
+      "history": [
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "id": "xiaohongshu",
+          "name": "小红书推荐",
+          "title": "这是正经小动物乐团吗 孙膑宝宝",
+          "url": "https://www.xiaohongshu.com/explore/6af91dde000000002a024205?xsec_token=ABTbqZ-Bjli_Xh5FaHLRNHfSVUSmd9N4REVIwKmCgEfo4%3D&xsec_source=",
+          "rank": 2,
+          "excerpt": "小红书视频笔记；作者：疯狂星期一；公开点赞：2.8万",
+          "hotness": "2.8万 赞"
+        }
+      ],
+      "rank": 32
+    }
+  ]
+}
